@@ -10,7 +10,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'Scripts'))
 
 from recalcular_correcao10 import notebook_scope, group_by_user
 
-src=Path(sys.argv[1]) if len(sys.argv)>1 else Path('../Logs')
+if len(sys.argv) != 2:
+    sys.exit("Uso: python Testes/testar_correcao10.py <pasta Logs anterior à Correção 10>")
+
+src = Path(sys.argv[1])
 pre=notebook_scope('Pré-Processamento.ipynb',[2],skip_model=True)
 sc=notebook_scope('calculosDeScore.ipynb',[2,3])
 

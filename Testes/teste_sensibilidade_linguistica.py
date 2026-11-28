@@ -19,6 +19,8 @@ from collections import defaultdict, Counter
 from pathlib import Path
 from typing import Any
 
+ROOT = Path(__file__).resolve().parents[1]
+
 WEIGHT_SENTIMENT = 8.0 / 15.0
 DEFAULTS = dict(
     length_min=2.0,
@@ -245,8 +247,8 @@ def markdown(result, validation):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--oficial", type=Path, default=Path("../Logs/indicadores_chat.json"))
-    ap.add_argument("--controle", type=Path, default=Path("../Logs/indicadores_chat_controle.json"))
+    ap.add_argument("--oficial", type=Path, default=ROOT / "Logs/indicadores_chat.json")
+    ap.add_argument("--controle", type=Path, default=ROOT / "Logs/indicadores_chat_controle.json")
     ap.add_argument("--scores", type=Path, default=None, help="arquivo opcional de scores oficiais para verificar reprodução")
     ap.add_argument("--saida", type=Path, default=Path("relatorio_sensibilidade_linguistica.md"))
     args = ap.parse_args()

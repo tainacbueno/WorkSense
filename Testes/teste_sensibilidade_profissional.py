@@ -18,6 +18,8 @@ import sys
 import types
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[1]
+
 PERIODS = {'baseline':('2026-05-01','2026-05-30'), 'reanalise':('2026-05-31','2026-06-14')}
 BASE_WEIGHTS={'workflowProgressionScore':.25,'deadlineScore':.4,'qualityScore':.35}
 MEMBERS={'member-perfil-a':'A','member-perfil-b':'B','member-perfil-c':'C','member-perfil-d':'D'}
@@ -93,13 +95,13 @@ def score_from_components(scope,metrics,deadline_weights=(.4,.4,.2),quality_weig
 
 
 def main():
-    parser=argparse.ArgumentParser()
-    parser.add_argument('--trello',type=Path,default=Path('trello_log_simulado_4perfis.json'))
-    parser.add_argument('--extrator',type=Path,default=Path('extrairInfosLogTrello.ipynb'))
-    parser.add_argument('--scores-notebook',type=Path,default=Path('calculosDeScore.ipynb'))
-    parser.add_argument('--oficial',type=Path,default=Path('professional_period_scores.json'))
-    parser.add_argument('--csv',type=Path,default=Path('sensibilidade_profissional_resultados.csv'))
-    args=parser.parse_args()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--trello', type=Path, default=ROOT / 'Logs/trello_log_simulado_4perfis.json')
+    parser.add_argument('--extrator', type=Path, default=ROOT / 'Scripts/extrairInfosLogTrello.ipynb')
+    parser.add_argument('--scores-notebook', type=Path, default=ROOT / 'Scripts/calculosDeScore.ipynb')
+    parser.add_argument('--oficial', type=Path, default=ROOT / 'Logs/professional_period_scores.json')
+    parser.add_argument('--csv', type=Path, default=Path('sensibilidade_profissional_resultados.csv'))
+    args = parser.parse_args()
     scope,metrics,events,stages=compile_cells(args.extrator,args.scores_notebook,args.trello)
     baseline=calculate(scope,metrics)
     official=json.loads(args.oficial.read_text(encoding='utf-8'))
