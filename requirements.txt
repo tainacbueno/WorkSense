@@ -1,0 +1,24 @@
+
+# Python 3.15.2
+
+# Natural Language Processing
+spacy==3.8.18
+pysentimiento==0.7.3
+sentence-transformers==6.3.0
+transformers==5.24.0
+torch==2.15.0
+
+# spaCy Portuguese language model
+pt-core-news-sm @ https://github.com/explosion/spacy-models/releases/download/pt_core_news_sm-3.8.0/pt_core_news_sm-3.8.0-py3-none-any.whl
+
+# Data processing and analysis
+pandas==3.1.1
+numpy==2.5.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+
+# Time zone support
+tzdata==2026.6
+
+# Jupyter
+ipykernel==7.4.0
