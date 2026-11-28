@@ -1,0 +1,37 @@
+{
+  "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "spacy": "3.8.18",
+    "pt_core_news_sm": "3.8.0",
+    "pysentimiento": "0.7.3",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.24.0",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "2.4.0",
+    "tzdata": "2026.6"
+  },
+  "models": {
+    "spacy": "pt_core_news_sm",
+    "sentiment": "pysentimiento task=sentiment lang=pt",
+    "semantic": "paraphrase-multilingual-MiniLM-L12-v2"
+  },
+  "model_identity": {
+    "spacy": {
+      "name": "core_news_sm",
+      "version": "3.8.0",
+      "lang": "pt"
+    },
+    "sentiment": {
+      "name_or_path": "pysentimiento/bertweet-pt-sentiment",
+      "commit_hash": null
+    },
+    "semantic": {
+      "name_or_path": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "commit_hash": null
+    }
+  }
+}
