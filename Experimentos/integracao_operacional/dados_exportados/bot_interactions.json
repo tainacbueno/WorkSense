@@ -1,0 +1,499 @@
+[
+  {
+    "id": 235,
+    "telegram_id": "1000000001",
+    "telegram_name": "Usuario Teste 01",
+    "trello_name": "trello_user_01",
+    "trello_member_id": "trello_member_01",
+    "direction": "trello",
+    "action": "criar_passo",
+    "user_message": "Título: Teste WS-001\nDescrição: Cartão criado para o teste preliminar de integração.",
+    "bot_response": "Passo criado em A FAZER",
+    "trello_card_id": "6b0b1055fe824994c0ac3ebb",
+    "trello_card_name": "Teste WS-001",
+    "trello_list_from": null,
+    "trello_list_to": "A FAZER",
+    "raw_payload": {
+      "id": "6b0b1055fe824994c0ac3ebb",
+      "due": null,
+      "pos": 140737488797696,
+      "url": "https://trello.com/c/wzuNbbC1/72-teste-ws-001",
+      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nCartão criado para o teste preliminar de integração.",
+      "name": "Teste WS-001",
+      "agent": null,
+      "cover": {
+        "size": "normal",
+        "color": null,
+        "idPlugin": null,
+        "yPosition": 0.5,
+        "brightness": "dark",
+        "idAttachment": null,
+        "idUploadedBackground": null
+      },
+      "email": null,
+      "start": null,
+      "badges": {
+        "due": null,
+        "start": null,
+        "votes": 0,
+        "fogbugz": "",
+        "comments": 0,
+        "location": false,
+        "checkItems": 0,
+        "subscribed": false,
+        "attachments": 0,
+        "description": true,
+        "dueComplete": false,
+        "externalSource": null,
+        "lastUpdatedByAi": false,
+        "attachmentsByType": {
+          "trello": {
+            "card": 0,
+            "board": 0
+          }
+        },
+        "checkItemsChecked": 0,
+        "viewingMemberVoted": false,
+        "maliciousAttachments": 0,
+        "checkItemsEarliestDue": null
+      },
+      "closed": false,
+      "idList": "6a062c534824aa141c9bda4f",
+      "labels": [],
+      "limits": {},
+      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6b0b1055fe824994c0ac3ebb",
+      "pinned": false,
+      "idBoard": "6a062c534824aa141c9bda36",
+      "idShort": 72,
+      "cardRole": null,
+      "descData": {
+        "emoji": {}
+      },
+      "idLabels": [],
+      "manifest": null,
+      "shortUrl": "https://trello.com/c/wzuNbbC1",
+      "stickers": [],
+      "idMembers": [
+        "trello_member_01"
+      ],
+      "shortLink": "wzuNbbC1",
+      "isTemplate": false,
+      "subscribed": false,
+      "attachments": [],
+      "dueComplete": false,
+      "dueReminder": null,
+      "idChecklists": [],
+      "idMembersVoted": [],
+      "mirrorSourceId": null,
+      "checkItemStates": [],
+      "dateLastActivity": "2026-11-28T17:33:09.152Z",
+      "idAttachmentCover": null,
+      "manualCoverAttachment": false,
+      "lastSummaryChangeEventAt": null
+    },
+    "created_at": "2026-11-28T17:33:09.760794"
+  },
+  {
+    "id": 236,
+    "telegram_id": "1000000001",
+    "telegram_name": "Usuario Teste 01",
+    "trello_name": "trello_user_01",
+    "trello_member_id": "trello_member_01",
+    "direction": "user",
+    "action": "criar_passos",
+    "user_message": "Título: Teste WS-001\nDescrição: Cartão criado para o teste preliminar de integração.",
+    "bot_response": null,
+    "trello_card_id": null,
+    "trello_card_name": null,
+    "trello_list_from": null,
+    "trello_list_to": null,
+    "raw_payload": {
+      "message": {
+        "chat": {
+          "id": 1000000001,
+          "type": "private",
+          "last_name": "Teste 01",
+          "first_name": "Usuario"
+        },
+        "date": 1795887188,
+        "from": {
+          "id": 1000000001,
+          "is_bot": false,
+          "last_name": "Teste 01",
+          "first_name": "Usuario",
+          "language_code": "pt-pt"
+        },
+        "text": "Título: Teste WS-001\nDescrição: Cartão criado para o teste preliminar de integração.",
+        "entities": [
+          {
+            "type": "pre",
+            "length": 84,
+            "offset": 0
+          }
+        ],
+        "message_id": 478
+      },
+      "update_id": 33927408
+    },
+    "created_at": "2026-11-28T17:33:09.77237"
+  },
+  {
+    "id": 237,
+    "telegram_id": "1000000001",
+    "telegram_name": "Usuario Teste 01",
+    "trello_name": null,
+    "trello_member_id": null,
+    "direction": "ai",
+    "action": "ai_response",
+    "user_message": "O que é um commit no Git?",
+    "bot_response": "Um **commit** no Git é o ato de criar uma nova versão da árvore de commits e registrar as alterações realizadas na sua linha de tempo (ou history). Cada commit:\n\n1. **Grava a história do código**: Armazena uma cópia das alterações feitas nos arquivos.\n2. **Cria um ponto de recuperação**: Cada commit cria um ponto no histórico do repositório, onde todas as versões anteriores estão armazenadas.\n3. **Gera um hash único**: Cada commit tem um hash único que o identifica.\n\n### Como funciona:\n\n1. **Criar uma Nova Versão de Código**:\n   - Você faz alterações nos arquivos do projeto (novo código, edições).\n   \n2. **Commitar as Alterações**:\n   - Faz um commit para registrar essas alterações.\n   - Isso cria um novo ponto na árvore de commits.\n\n3. **Histórico do Projeto**:\n   - O histórico do repositório é atualizado com esse novo commit, que inclui a lista dos arquivos modificados e as informações do autor da versão.\n   \n### Exemplo:\n\n1. Você edita um arquivo chamado `index.html`.\n2. Faz um commit:\n   ```bash\n   git add index.html  # Adiciona o arquivo ao staging area\n   git commit -m \"Adicionou uma nova tag para o HTML\"  # Registrar as alterações\n   ```\n3. O Git cria um novo ponto na árvore de commits e armazena a história.\n\n### Importância dos Commits:\n\n- **Contagem Histórica**: Permitem rastrear quaisquer mudanças feitas ao longo do tempo.\n- **Revertimento de Erros**: Permite desfazer as alterações usando o histórico.\n- **Backup e Recuperação**: Se algo sair errado, pode recolher-se a versão antiga.\n\n### Comandos Gerais:\n\n- `git commit`: Realiza um commit sem usar editor padrão (ideal para commits rápidos).\n- `git commit -v`: Realiza um commit com uso do editor padrão.\n- `git commit --amend`: Edita o último commit e salva como novo commit.\n\n### Exemplo de Script:\n\n```bash\n# Adiciona as alterações ao staging area\ngit add .\n\n# Executa um commit com uma mensagem de descrever o que foi feito\ngit commit -m \"Adicionar script para calcular soma dos números\"\n\n# Verifica a árvore de commits\ngit log\n\n# Visualiza as alterações mais recentes no commit atual\ngit show\n\n# Revertendo a última versão do arquivo index.html\ngit revert HEAD~1 --index  # Substituir HEAD~1 pelo número da versão desejada.\n```\n\n### Conclusão:\n\nUm commit é uma parte fundamental do Git, permitindo que você mantenha um histórico claro e organizado de todas as alterações feitas ao seu projeto.",
+    "trello_card_id": null,
+    "trello_card_name": null,
+    "trello_list_from": null,
+    "trello_list_to": null,
+    "raw_payload": {
+      "output": "Um **commit** no Git é o ato de criar uma nova versão da árvore de commits e registrar as alterações realizadas na sua linha de tempo (ou history). Cada commit:\n\n1. **Grava a história do código**: Armazena uma cópia das alterações feitas nos arquivos.\n2. **Cria um ponto de recuperação**: Cada commit cria um ponto no histórico do repositório, onde todas as versões anteriores estão armazenadas.\n3. **Gera um hash único**: Cada commit tem um hash único que o identifica.\n\n### Como funciona:\n\n1. **Criar uma Nova Versão de Código**:\n   - Você faz alterações nos arquivos do projeto (novo código, edições).\n   \n2. **Commitar as Alterações**:\n   - Faz um commit para registrar essas alterações.\n   - Isso cria um novo ponto na árvore de commits.\n\n3. **Histórico do Projeto**:\n   - O histórico do repositório é atualizado com esse novo commit, que inclui a lista dos arquivos modificados e as informações do autor da versão.\n   \n### Exemplo:\n\n1. Você edita um arquivo chamado `index.html`.\n2. Faz um commit:\n   ```bash\n   git add index.html  # Adiciona o arquivo ao staging area\n   git commit -m \"Adicionou uma nova tag para o HTML\"  # Registrar as alterações\n   ```\n3. O Git cria um novo ponto na árvore de commits e armazena a história.\n\n### Importância dos Commits:\n\n- **Contagem Histórica**: Permitem rastrear quaisquer mudanças feitas ao longo do tempo.\n- **Revertimento de Erros**: Permite desfazer as alterações usando o histórico.\n- **Backup e Recuperação**: Se algo sair errado, pode recolher-se a versão antiga.\n\n### Comandos Gerais:\n\n- `git commit`: Realiza um commit sem usar editor padrão (ideal para commits rápidos).\n- `git commit -v`: Realiza um commit com uso do editor padrão.\n- `git commit --amend`: Edita o último commit e salva como novo commit.\n\n### Exemplo de Script:\n\n```bash\n# Adiciona as alterações ao staging area\ngit add .\n\n# Executa um commit com uma mensagem de descrever o que foi feito\ngit commit -m \"Adicionar script para calcular soma dos números\"\n\n# Verifica a árvore de commits\ngit log\n\n# Visualiza as alterações mais recentes no commit atual\ngit show\n\n# Revertendo a última versão do arquivo index.html\ngit revert HEAD~1 --index  # Substituir HEAD~1 pelo número da versão desejada.\n```\n\n### Conclusão:\n\nUm commit é uma parte fundamental do Git, permitindo que você mantenha um histórico claro e organizado de todas as alterações feitas ao seu projeto."
+    },
+    "created_at": "2026-11-28T19:11:37.308849"
+  },
+  {
+    "id": 238,
+    "telegram_id": "1000000001",
+    "telegram_name": "Usuario Teste 01",
+    "trello_name": "trello_user_01",
+    "trello_member_id": "trello_member_01",
+    "direction": "user",
+    "action": "ai",
+    "user_message": "O que é um commit no Git?",
+    "bot_response": null,
+    "trello_card_id": null,
+    "trello_card_name": null,
+    "trello_list_from": null,
+    "trello_list_to": null,
+    "raw_payload": {
+      "message": {
+        "chat": {
+          "id": 1000000001,
+          "type": "private",
+          "last_name": "Teste 01",
+          "first_name": "Usuario"
+        },
+        "date": 1795892485,
+        "from": {
+          "id": 1000000001,
+          "is_bot": false,
+          "last_name": "Teste 01",
+          "first_name": "Usuario",
+          "language_code": "pt-pt"
+        },
+        "text": "O que é um commit no Git?",
+        "message_id": 480
+      },
+      "update_id": 33927409
+    },
+    "created_at": "2026-11-28T19:11:37.316395"
+  },
+  {
+    "id": 239,
+    "telegram_id": "1000000001",
+    "telegram_name": "Usuario Teste 01",
+    "trello_name": "trello_user_01",
+    "trello_member_id": "trello_member_01",
+    "direction": "user",
+    "action": "listar_execucao",
+    "user_message": "listar a fazer",
+    "bot_response": null,
+    "trello_card_id": null,
+    "trello_card_name": null,
+    "trello_list_from": null,
+    "trello_list_to": null,
+    "raw_payload": {
+      "message": {
+        "chat": {
+          "id": 1000000001,
+          "type": "private",
+          "last_name": "Teste 01",
+          "first_name": "Usuario"
+        },
+        "date": 1795896468,
+        "from": {
+          "id": 1000000001,
+          "is_bot": false,
+          "last_name": "Teste 01",
+          "first_name": "Usuario",
+          "language_code": "pt-pt"
+        },
+        "text": "listar a fazer",
+        "message_id": 482
+      },
+      "update_id": 33927410
+    },
+    "created_at": "2026-11-28T20:07:49.508648"
+  },
+  {
+    "id": 240,
+    "telegram_id": "1000000001",
+    "telegram_name": "Usuario Teste 01",
+    "trello_name": "trello_user_01",
+    "trello_member_id": "trello_member_01",
+    "direction": "trello",
+    "action": "criar_passo",
+    "user_message": "Título: Teste WS-002\nDescrição: Cartão criado no teste funcional TF05.",
+    "bot_response": "Passo criado em A FAZER",
+    "trello_card_id": "6b0b34ea6585c0521938c13a",
+    "trello_card_name": "Teste WS-002",
+    "trello_list_from": null,
+    "trello_list_to": "A FAZER",
+    "raw_payload": {
+      "id": "6b0b34ea6585c0521938c13a",
+      "due": null,
+      "pos": 140737488814080,
+      "url": "https://trello.com/c/BSK3zKFv/73-teste-ws-002",
+      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nCartão criado no teste funcional TF05.",
+      "name": "Teste WS-002",
+      "agent": null,
+      "cover": {
+        "size": "normal",
+        "color": null,
+        "idPlugin": null,
+        "yPosition": 0.5,
+        "brightness": "dark",
+        "idAttachment": null,
+        "idUploadedBackground": null
+      },
+      "email": null,
+      "start": null,
+      "badges": {
+        "due": null,
+        "start": null,
+        "votes": 0,
+        "fogbugz": "",
+        "comments": 0,
+        "location": false,
+        "checkItems": 0,
+        "subscribed": false,
+        "attachments": 0,
+        "description": true,
+        "dueComplete": false,
+        "externalSource": null,
+        "lastUpdatedByAi": false,
+        "attachmentsByType": {
+          "trello": {
+            "card": 0,
+            "board": 0
+          }
+        },
+        "checkItemsChecked": 0,
+        "viewingMemberVoted": false,
+        "maliciousAttachments": 0,
+        "checkItemsEarliestDue": null
+      },
+      "closed": false,
+      "idList": "6a062c534824aa141c9bda4f",
+      "labels": [],
+      "limits": {},
+      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6b0b34ea6585c0521938c13a",
+      "pinned": false,
+      "idBoard": "6a062c534824aa141c9bda36",
+      "idShort": 73,
+      "cardRole": null,
+      "descData": {
+        "emoji": {}
+      },
+      "idLabels": [],
+      "manifest": null,
+      "shortUrl": "https://trello.com/c/BSK3zKFv",
+      "stickers": [],
+      "idMembers": [
+        "trello_member_01"
+      ],
+      "shortLink": "BSK3zKFv",
+      "isTemplate": false,
+      "subscribed": false,
+      "attachments": [],
+      "dueComplete": false,
+      "dueReminder": null,
+      "idChecklists": [],
+      "idMembersVoted": [],
+      "mirrorSourceId": null,
+      "checkItemStates": [],
+      "dateLastActivity": "2026-11-28T20:09:14.702Z",
+      "idAttachmentCover": null,
+      "manualCoverAttachment": false,
+      "lastSummaryChangeEventAt": null
+    },
+    "created_at": "2026-11-28T20:09:15.285814"
+  },
+  {
+    "id": 241,
+    "telegram_id": "1000000001",
+    "telegram_name": "Usuario Teste 01",
+    "trello_name": "trello_user_01",
+    "trello_member_id": "trello_member_01",
+    "direction": "user",
+    "action": "criar_passos",
+    "user_message": "Título: Teste WS-002\nDescrição: Cartão criado no teste funcional TF05.",
+    "bot_response": null,
+    "trello_card_id": null,
+    "trello_card_name": null,
+    "trello_list_from": null,
+    "trello_list_to": null,
+    "raw_payload": {
+      "message": {
+        "chat": {
+          "id": 1000000001,
+          "type": "private",
+          "last_name": "Teste 01",
+          "first_name": "Usuario"
+        },
+        "date": 1795896554,
+        "from": {
+          "id": 1000000001,
+          "is_bot": false,
+          "last_name": "Teste 01",
+          "first_name": "Usuario",
+          "language_code": "pt-pt"
+        },
+        "text": "Título: Teste WS-002\nDescrição: Cartão criado no teste funcional TF05.",
+        "entities": [
+          {
+            "type": "pre",
+            "length": 70,
+            "offset": 0
+          }
+        ],
+        "message_id": 484
+      },
+      "update_id": 33927411
+    },
+    "created_at": "2026-11-28T20:09:15.290472"
+  },
+  {
+    "id": 242,
+    "telegram_id": "1000000001",
+    "telegram_name": "Usuario Teste 01",
+    "trello_name": "trello_user_01",
+    "trello_member_id": "trello_member_01",
+    "direction": "trello",
+    "action": "mover_card",
+    "user_message": "mover Teste WS-002 para em andamento",
+    "bot_response": "Card movido com sucesso",
+    "trello_card_id": "6b0b34ea6585c0521938c13a",
+    "trello_card_name": "Teste WS-002",
+    "trello_list_from": null,
+    "trello_list_to": "EM ANDAMENTO",
+    "raw_payload": {
+      "id": "6b0b34ea6585c0521938c13a",
+      "due": null,
+      "pos": 140737488814080,
+      "url": "https://trello.com/c/BSK3zKFv/73-teste-ws-002",
+      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nCartão criado no teste funcional TF05.",
+      "name": "Teste WS-002",
+      "agent": null,
+      "cover": {
+        "size": "normal",
+        "color": null,
+        "idPlugin": null,
+        "yPosition": 0.5,
+        "brightness": "dark",
+        "idAttachment": null,
+        "idUploadedBackground": null
+      },
+      "email": null,
+      "start": null,
+      "badges": {
+        "due": null,
+        "start": null,
+        "votes": 0,
+        "fogbugz": "",
+        "comments": 0,
+        "location": false,
+        "checkItems": 0,
+        "subscribed": false,
+        "attachments": 0,
+        "description": true,
+        "dueComplete": false,
+        "externalSource": null,
+        "lastUpdatedByAi": false,
+        "attachmentsByType": {
+          "trello": {
+            "card": 0,
+            "board": 0
+          }
+        },
+        "checkItemsChecked": 0,
+        "viewingMemberVoted": false,
+        "maliciousAttachments": 0,
+        "checkItemsEarliestDue": null
+      },
+      "closed": false,
+      "idList": "6a062c534824aa141c9bda50",
+      "labels": [],
+      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6b0b34ea6585c0521938c13a",
+      "pinned": false,
+      "idBoard": "6a062c534824aa141c9bda36",
+      "idShort": 73,
+      "cardRole": null,
+      "descData": {
+        "emoji": {}
+      },
+      "idLabels": [],
+      "manifest": null,
+      "shortUrl": "https://trello.com/c/BSK3zKFv",
+      "idMembers": [
+        "trello_member_01"
+      ],
+      "shortLink": "BSK3zKFv",
+      "isTemplate": false,
+      "subscribed": false,
+      "dueComplete": false,
+      "dueReminder": null,
+      "idChecklists": [],
+      "idMembersVoted": [],
+      "mirrorSourceId": null,
+      "checkItemStates": [],
+      "dateLastActivity": "2026-11-28T20:09:49.258Z",
+      "idAttachmentCover": null,
+      "manualCoverAttachment": false,
+      "lastSummaryChangeEventAt": null
+    },
+    "created_at": "2026-11-28T20:09:49.850129"
+  },
+  {
+    "id": 243,
+    "telegram_id": "1000000001",
+    "telegram_name": "Usuario Teste 01",
+    "trello_name": "trello_user_01",
+    "trello_member_id": "trello_member_01",
+    "direction": "user",
+    "action": "mover_card",
+    "user_message": "mover Teste WS-002 para em andamento",
+    "bot_response": null,
+    "trello_card_id": null,
+    "trello_card_name": null,
+    "trello_list_from": null,
+    "trello_list_to": null,
+    "raw_payload": {
+      "message": {
+        "chat": {
+          "id": 1000000001,
+          "type": "private",
+          "last_name": "Teste 01",
+          "first_name": "Usuario"
+        },
+        "date": 1795896588,
+        "from": {
+          "id": 1000000001,
+          "is_bot": false,
+          "last_name": "Teste 01",
+          "first_name": "Usuario",
+          "language_code": "pt-pt"
+        },
+        "text": "mover Teste WS-002 para em andamento",
+        "message_id": 486
+      },
+      "update_id": 33927412
+    },
+    "created_at": "2026-11-28T20:09:49.85598"
+  }
+]
