@@ -1,0 +1,474 @@
+{
+  "window": [
+    "2026-05-01",
+    "2026-05-30"
+  ],
+  "timezone": "America/Sao_Paulo",
+  "modules": {
+    "trello_funcoes_originais.py": "9cdad5aa00b30ce06365afc954ff1a7aed37648cb16fd7062b08acd6760ec424",
+    "score_funcoes_originais.py": "538418ddc5f4da60637420c1706601640b6f18c7720fdb8a4e74ba85ea157a19"
+  },
+  "tests": [
+    {
+      "test": "Logs\\trello_log_simulado_4perfis.json",
+      "sha256": "6f88d96c5ec8a6a55531dd4176047825f861296c25105bcc2abec5153d062f1f",
+      "actions_full": 659,
+      "actions_truncated": 363,
+      "profiles": 4,
+      "checks": {
+        "eventos_ate_corte": true,
+        "indicadores": true,
+        "scores": true
+      },
+      "passed": true
+    },
+    {
+      "test": "Gerador\\piloto\\profissional_v1\\para_analise\\trello_log.json",
+      "sha256": "2cad0dc2d00ac0ab8c6ea4dceb44fccf4baec7660f20bb5e0e14bff632a4fea3",
+      "actions_full": 1440,
+      "actions_truncated": 725,
+      "profiles": 12,
+      "checks": {
+        "eventos_ate_corte": true,
+        "indicadores": true,
+        "scores": true
+      },
+      "passed": true
+    },
+    {
+      "test": "entrega_futura",
+      "checks": {
+        "eventos_ate_corte": true,
+        "indicadores": true,
+        "scores": true
+      },
+      "positive_control": true,
+      "baseline_score_before": 72.5,
+      "baseline_score_after": 72.5,
+      "extended_metrics": {
+        "workflowProgression": {
+          "evaluatedCards": 2,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 2,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "fx-done",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "fx-open",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 2,
+          "deliveredCards": 2,
+          "deliveryRate": 1.0,
+          "onTimeCards": 1,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.5,
+          "avgLateHours": 33.0
+        },
+        "quality": {
+          "qualityObservedCards": 2,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 2,
+          "completedWithIncompleteChecklist": 2,
+          "checklistIssueRate": 1.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "test": "reabertura_futura",
+      "checks": {
+        "eventos_ate_corte": true,
+        "indicadores": true,
+        "scores": true
+      },
+      "positive_control": true,
+      "baseline_score_before": 72.5,
+      "baseline_score_after": 72.5,
+      "extended_metrics": {
+        "workflowProgression": {
+          "evaluatedCards": 1,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 1,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "fx-done",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 2,
+          "deliveredCards": 0,
+          "deliveryRate": 0.0,
+          "onTimeCards": 0,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 2,
+          "lateCards": 2,
+          "onTimeRate": 0.0,
+          "avgLateHours": 105.0
+        },
+        "quality": {
+          "qualityObservedCards": 1,
+          "reworkCards": 1,
+          "reopenedCards": 1,
+          "backwardWorkflowCards": 1,
+          "reworkRate": 1.0,
+          "completedWithChecklist": 1,
+          "completedWithIncompleteChecklist": 1,
+          "checklistIssueRate": 1.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "test": "prazo_futuro",
+      "checks": {
+        "eventos_ate_corte": true,
+        "indicadores": true,
+        "scores": true
+      },
+      "positive_control": true,
+      "baseline_score_before": 72.5,
+      "baseline_score_after": 72.5,
+      "extended_metrics": {
+        "workflowProgression": {
+          "evaluatedCards": 1,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 1,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "fx-done",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 1,
+          "deliveredCards": 1,
+          "deliveryRate": 1.0,
+          "onTimeCards": 1,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 1,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 1,
+          "completedWithIncompleteChecklist": 1,
+          "checklistIssueRate": 1.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "test": "responsavel_futuro",
+      "checks": {
+        "eventos_ate_corte": true,
+        "indicadores": true,
+        "scores": true
+      },
+      "positive_control": true,
+      "baseline_score_before": 72.5,
+      "baseline_score_after": 72.5,
+      "extended_metrics": {
+        "workflowProgression": {
+          "evaluatedCards": 1,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 1,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "fx-done",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 1,
+          "deliveredCards": 1,
+          "deliveryRate": 1.0,
+          "onTimeCards": 1,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 1,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 1,
+          "completedWithIncompleteChecklist": 1,
+          "checklistIssueRate": 1.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "test": "checklist_e_entrega_futuros",
+      "checks": {
+        "eventos_ate_corte": true,
+        "indicadores": true,
+        "scores": true
+      },
+      "positive_control": true,
+      "baseline_score_before": 72.5,
+      "baseline_score_after": 72.5,
+      "extended_metrics": {
+        "workflowProgression": {
+          "evaluatedCards": 2,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 2,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "fx-done",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "fx-open",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 2,
+          "deliveredCards": 2,
+          "deliveryRate": 1.0,
+          "onTimeCards": 1,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.5,
+          "avgLateHours": 33.1
+        },
+        "quality": {
+          "qualityObservedCards": 2,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 2,
+          "completedWithIncompleteChecklist": 1,
+          "checklistIssueRate": 0.5
+        }
+      },
+      "passed": true
+    },
+    {
+      "test": "ultimo_segundo_do_dia_local",
+      "included": true,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "fixture_baseline": {
+    "temporal-A": {
+      "userName": "Teste A",
+      "username": "teste_a",
+      "dates": [
+        "2026-05-28",
+        "2026-05-29"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 1,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 1,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "fx-done",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 2,
+          "deliveredCards": 1,
+          "deliveryRate": 0.5,
+          "onTimeCards": 1,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 1,
+          "lateCards": 1,
+          "onTimeRate": 1.0,
+          "avgLateHours": 33.0
+        },
+        "quality": {
+          "qualityObservedCards": 1,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 1,
+          "completedWithIncompleteChecklist": 1,
+          "checklistIssueRate": 1.0
+        }
+      }
+    }
+  }
+}

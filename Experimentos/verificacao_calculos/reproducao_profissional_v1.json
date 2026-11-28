@@ -1,0 +1,2177 @@
+{
+  "kind": "profissional",
+  "inputs": {
+    "indicators_sha256": "bd88f6cb9287ac5a62c6f6e17295920aaad89a272774e49365574c195d5d6b20",
+    "reference_sha256": "a378bb95e9f31b715355ba3980041635415f1d8c9edd64d6471f8fc94efb13a2"
+  },
+  "units": 24,
+  "comparisons": 216,
+  "exact": 216,
+  "max_difference": "0.00",
+  "outside_tolerance": 0,
+  "passed": true,
+  "example": null,
+  "rows": [
+    {
+      "userId": "PP001",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "50.0",
+      "independent": "50.00",
+      "original": "50.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "83.3320",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP001",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "93.3328",
+      "independent": "93.33",
+      "original": "93.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "80.0",
+      "independent": "80.00",
+      "original": "80.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "0",
+      "independent": "0.00",
+      "original": "0.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "65.3320",
+      "independent": "65.33",
+      "original": "65.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP002",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "86.1328",
+      "independent": "86.13",
+      "original": "86.13",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "87.500",
+      "independent": "87.50",
+      "original": "87.5",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "90.8320",
+      "independent": "90.83",
+      "original": "90.83",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "93.3320",
+      "independent": "93.33",
+      "original": "93.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "93.9990",
+      "independent": "94.00",
+      "original": "94.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "66.6700",
+      "independent": "66.67",
+      "original": "66.67",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "68.7500",
+      "independent": "68.75",
+      "original": "68.75",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "80.4180",
+      "independent": "80.42",
+      "original": "80.42",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP003",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "92.1672",
+      "independent": "92.17",
+      "original": "92.17",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "75.00",
+      "independent": "75.00",
+      "original": "75.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "88.3320",
+      "independent": "88.33",
+      "original": "88.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "95.3328",
+      "independent": "95.33",
+      "original": "95.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP004",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "87.500",
+      "independent": "87.50",
+      "original": "87.5",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "90.8320",
+      "independent": "90.83",
+      "original": "90.83",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "89.9980",
+      "independent": "90.00",
+      "original": "90.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "92.8321",
+      "independent": "92.83",
+      "original": "92.83",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP005",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "75.00",
+      "independent": "75.00",
+      "original": "75.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "88.3320",
+      "independent": "88.33",
+      "original": "88.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "95.3328",
+      "independent": "95.33",
+      "original": "95.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "60.0",
+      "independent": "60.00",
+      "original": "60.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "0",
+      "independent": "0.00",
+      "original": "0.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "57.3320",
+      "independent": "57.33",
+      "original": "57.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "80.0",
+      "independent": "80.00",
+      "original": "80.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "88.0",
+      "independent": "88.00",
+      "original": "88.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP006",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "78.7328",
+      "independent": "78.73",
+      "original": "78.73",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "89.9980",
+      "independent": "90.00",
+      "original": "90.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "96.4993",
+      "independent": "96.50",
+      "original": "96.5",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "50.0",
+      "independent": "50.00",
+      "original": "50.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "83.3320",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "93.3320",
+      "independent": "93.33",
+      "original": "93.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP007",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "90.9990",
+      "independent": "91.00",
+      "original": "91.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "87.500",
+      "independent": "87.50",
+      "original": "87.5",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "90.8320",
+      "independent": "90.83",
+      "original": "90.83",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "96.3328",
+      "independent": "96.33",
+      "original": "96.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "80.0",
+      "independent": "80.00",
+      "original": "80.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "0",
+      "independent": "0.00",
+      "original": "0.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "65.3320",
+      "independent": "65.33",
+      "original": "65.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP008",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "86.1328",
+      "independent": "86.13",
+      "original": "86.13",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "60.0",
+      "independent": "60.00",
+      "original": "60.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "0",
+      "independent": "0.00",
+      "original": "0.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "57.3320",
+      "independent": "57.33",
+      "original": "57.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP009",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "82.9328",
+      "independent": "82.93",
+      "original": "82.93",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "89.9980",
+      "independent": "90.00",
+      "original": "90.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "96.4993",
+      "independent": "96.50",
+      "original": "96.5",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP010",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "87.500",
+      "independent": "87.50",
+      "original": "87.5",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "90.8320",
+      "independent": "90.83",
+      "original": "90.83",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "96.3328",
+      "independent": "96.33",
+      "original": "96.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "75.00",
+      "independent": "75.00",
+      "original": "75.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "88.3320",
+      "independent": "88.33",
+      "original": "88.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP011",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "95.3328",
+      "independent": "95.33",
+      "original": "95.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "baseline",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "baseline",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "baseline",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "baseline",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "baseline",
+      "field": "deadlineScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "baseline",
+      "field": "reworkScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "baseline",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "baseline",
+      "field": "qualityScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "baseline",
+      "field": "score",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "reanalise",
+      "field": "workflowProgressionScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "reanalise",
+      "field": "deliveryScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "reanalise",
+      "field": "deadlineOnTimeScore",
+      "independent_unrounded": "66.6700",
+      "independent": "66.67",
+      "original": "66.67",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "reanalise",
+      "field": "deadlineLateSeverityScore",
+      "independent_unrounded": "62.500",
+      "independent": "62.50",
+      "original": "62.5",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "reanalise",
+      "field": "deadlineScore",
+      "independent_unrounded": "79.1680",
+      "independent": "79.17",
+      "original": "79.17",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "reanalise",
+      "field": "reworkScore",
+      "independent_unrounded": "83.3300",
+      "independent": "83.33",
+      "original": "83.33",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "reanalise",
+      "field": "checklistScore",
+      "independent_unrounded": "100",
+      "independent": "100.00",
+      "original": "100.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "reanalise",
+      "field": "qualityScore",
+      "independent_unrounded": "89.9980",
+      "independent": "90.00",
+      "original": "90.0",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "userId": "PP012",
+      "date_or_period": "reanalise",
+      "field": "score",
+      "independent_unrounded": "88.1665",
+      "independent": "88.17",
+      "original": "88.17",
+      "difference": "0.00",
+      "within_cent": true
+    }
+  ],
+  "manual_cases_groups": 5
+}

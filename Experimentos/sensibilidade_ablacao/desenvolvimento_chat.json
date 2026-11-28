@@ -1,0 +1,120 @@
+{
+  "dimension": "comunicacional",
+  "scores_sha256": "af16e91ea1db04bce9cbdf6d77b02c057628f16ccf2c8fb08693b252ecec609e",
+  "indicators_sha256": "22ee3a9ea9d432eb643e3cd5a2b9a38bcb42c337242f4b8ab938811d7eb219c7",
+  "script_sha256": "32137fa4d7faed52bfb089bca678bb76e66c4e3a413f457b33c70ddc6a8d22a9",
+  "modules_sha256": {
+    "score_funcoes_originais.py": "538418ddc5f4da60637420c1706601640b6f18c7720fdb8a4e74ba85ea157a19",
+    "avaliar_sinalizacoes.py": "b4d686736fcdb5661cdf61a1127c994c3bd0e3a78b85a53a136cedc9ed5491e7"
+  },
+  "profiles": {
+    "user-001": {
+      "composto": {
+        "reference": "68.003",
+        "comparison": "68.101",
+        "drop": "-0.098"
+      },
+      "pesos_iguais": {
+        "reference": "69.373",
+        "comparison": "69.488",
+        "drop": "-0.115"
+      },
+      "sentimento": {
+        "reference": "48.8415",
+        "comparison": "48.695",
+        "drop": "0.1465"
+      },
+      "linguistica": {
+        "reference": "89.9025",
+        "comparison": "90.281",
+        "drop": "-0.3785"
+      },
+      "mensagens": {
+        "reference": "6.65",
+        "comparison": "6.7",
+        "drop": "-0.05"
+      }
+    },
+    "user-002": {
+      "composto": {
+        "reference": "68.9245",
+        "comparison": "64.574",
+        "drop": "4.3505"
+      },
+      "pesos_iguais": {
+        "reference": "70.4425",
+        "comparison": "66.047",
+        "drop": "4.3955"
+      },
+      "sentimento": {
+        "reference": "47.667",
+        "comparison": "43.95",
+        "drop": "3.717"
+      },
+      "linguistica": {
+        "reference": "93.2195",
+        "comparison": "88.144",
+        "drop": "5.0755"
+      },
+      "mensagens": {
+        "reference": "6.9",
+        "comparison": "6.2",
+        "drop": "0.7"
+      }
+    },
+    "user-003": {
+      "composto": {
+        "reference": "67.3205",
+        "comparison": "66.697",
+        "drop": "0.6235"
+      },
+      "pesos_iguais": {
+        "reference": "68.6535",
+        "comparison": "68.032",
+        "drop": "0.6215"
+      },
+      "sentimento": {
+        "reference": "48.66",
+        "comparison": "47.99",
+        "drop": "0.67"
+      },
+      "linguistica": {
+        "reference": "88.648",
+        "comparison": "88.076",
+        "drop": "0.572"
+      },
+      "mensagens": {
+        "reference": "6.6",
+        "comparison": "6.8",
+        "drop": "-0.2"
+      }
+    },
+    "user-004": {
+      "composto": {
+        "reference": "67.0445",
+        "comparison": "62.004",
+        "drop": "5.0405"
+      },
+      "pesos_iguais": {
+        "reference": "68.4485",
+        "comparison": "63.305",
+        "drop": "5.1435"
+      },
+      "sentimento": {
+        "reference": "47.412",
+        "comparison": "43.768",
+        "drop": "3.644"
+      },
+      "linguistica": {
+        "reference": "89.484",
+        "comparison": "82.843",
+        "drop": "6.641"
+      },
+      "mensagens": {
+        "reference": "6.95",
+        "comparison": "6.1",
+        "drop": "0.85"
+      }
+    }
+  }
+}
