@@ -1,0 +1,8 @@
+{
+  "base": "calibracao",
+  "indicators_sha256": "9921c75703086e2f611858aa074fc9dc00188245120ed3b8fd6067cdf5417460",
+  "scores_sha256": "b360196ae2a03980b870fb6931484a12985b25c1addbd54f9d7be72b08852850",
+  "pln_record_sha256": "99489bd33ea80670c840eb89da9dbcba40d3ae81eaa33b04ce4f0e52d90facbb",
+  "freeze_sha256": "f7dea5cd2858d7368ac3daec328906d4e6ac2cc729043a07b35a18145f82882c",
+  "score_count": 1200
+}
