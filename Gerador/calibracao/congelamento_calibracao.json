@@ -1,0 +1,30 @@
+{
+  "stage": "calibracao",
+  "version": "pipeline_comunicacional_v1",
+  "tag": "gerador-calibracao-congelado",
+  "commit": "c222db5dff6f899a52c0c4d17725e47f72149a26",
+  "files": {
+    "Gerador/gerar_comunicacional_estilo_v4.py": "a5b1596ff3ec317c8275bda745a75a6eba6c915d2d341efbe08d6d453b66ce7e",
+    "Gerador/validar_base_estilo_v4.py": "f535ca74a544d4b83b7535f6688724c6af869b15bf160010214a5657411c9932",
+    "Gerador/gerar_comunicacional_definitivo.py": "3d2e9888489ededb685a060d5c93643b07c427b67f3ae949d0d252e9a03c58a4",
+    "Gerador/controle_comunicacional.py": "b23954f8b7fa547c787c6c6c67430be746b37b2293be364f5034793a55f79324",
+    "Gerador/validar_base_comunicacional_definitiva.py": "196f4ac921b5aa8f21e167be967655e784f0319c6a8b05f4fc6c473d6bb0e42b",
+    "Gerador/pln_funcoes_originais.py": "99d7b470e1674051143bd4dc12a610732100403526af40c54b9f91596ca5af1a",
+    "Gerador/preprocessar_comunicacional.py": "cf31e89ddf7108bf42593908e45c84740d027d8d0bb0d57bddf556b65222475a",
+    "Gerador/calcular_score_comunicacional.py": "20b37a536b8ed47ac87f2c8d3fb5a2a61bb368d8122782c1260c13fe47d0748a",
+    "Gerador/avaliar_sinalizacoes.py": "b4d686736fcdb5661cdf61a1127c994c3bd0e3a78b85a53a136cedc9ed5491e7",
+    "Gerador/avaliar_sinalizacoes_v2.py": "738bb4a4ab46d71997f0c45c0a62912e0192d7e5e15bf27c26822a2b4ac4b137",
+    "Gerador/preparar_experimento_v2.py": "8424a99cc3d64844662221b4f113350af303fa9a4afb68e43b9542ce3edff129",
+    "Gerador/score_funcoes_originais.py": "538418ddc5f4da60637420c1706601640b6f18c7720fdb8a4e74ba85ea157a19",
+    "Gerador/testar_gerador_estilo_v4.py": "7852e60e2860892fe3d52dc9e235b6a08265033939a12fd9e0b5ad8b017b233d",
+    "Gerador/testar_pipeline_comunicacional.py": "a61ea9dd7a613f67408bad496f060931d72763d2625914da24f22f54197e3df9",
+    "docs/protocolo_pipeline_comunicacional.md": "690fe83614ef1968f7f3ee967609afda8384b04ffb76be0eb344d80e93fafed0",
+    "docs/decisao_revisao_v4.md": "789076e3d7a9ec82defb0402c0cb36a5511701b9131590f7c7ebd3e285b8d0d5",
+    "docs/ambiente_pln_congelado.json": "f29456830235c29082a29bb1592cc756c845d3d18acc60e7891d593526b65eeb",
+    "requirements.txt": "3655618596720a4d9e5e15f5e64272aef9747b009895dac6e279f865662b8fa3",
+    "docs/protocolo_profissional_v2.md": "3ff3461d15afbaf19df812a46df07caf83717bd2ffa22c34ce2575480446122a"
+  },
+  "review": "docs/decisao_revisao_v4.md",
+  "environment": "docs/ambiente_pln_congelado.json",
+  "confirmed_review": true
+}
