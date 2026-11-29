@@ -1,0 +1,401 @@
+{
+  "userId": "CAL040",
+  "dates": [
+    "2026-05-07",
+    "2026-05-11",
+    "2026-05-22",
+    "2026-05-28",
+    "2026-06-02",
+    "2026-06-04",
+    "2026-06-10",
+    "2026-06-11"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL040-0018",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-07T08:02:00",
+      "text": "Na reunião de alinhamento, surgiram dúvidas sobre a prioridade dos pedidos de reposição de estoque. Você pode me mostrar a lista dos itens críticos que ainda não foram comprados?"
+    },
+    {
+      "messageId": "CAL040-0019",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-07T09:56:00",
+      "text": "Com base nessa lista, preciso reordenar as solicitações internas para atender primeiro os itens críticos. Qual seria a melhor sequência?"
+    },
+    {
+      "messageId": "CAL040-0020",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-07T14:39:00",
+      "text": "Já ajustei as prioridades no sistema, agora preciso que o relatório de status reflita essas mudanças antes do fechamento do dia."
+    },
+    {
+      "messageId": "CAL040-0021",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-07T17:02:00",
+      "text": "Vou enviar o relatório atualizado ao time de logística e aguardar feedback sobre possíveis ajustes."
+    },
+    {
+      "messageId": "CAL040-0027",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-11T08:02:00",
+      "text": "Bom dia, preciso confirmar se o pedido 4521 da fornecedor X já tem entrega programada; a planilha ainda mostra data em aberto."
+    },
+    {
+      "messageId": "CAL040-0028",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-11T10:09:00",
+      "text": "Vi que a resposta trouxe muita informação sobre o histórico do fornecedor, mas só preciso da data prevista de entrega, pode resumir?"
+    },
+    {
+      "messageId": "CAL040-0029",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-11T14:25:00",
+      "text": "Ok, já atualizei a coluna de entrega. Agora falta validar as notas fiscais que ainda não foram registradas; tem algum modelo que eu possa usar?"
+    },
+    {
+      "messageId": "CAL040-0030",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-11T16:33:00",
+      "text": "Aproveitando, o filtro de documentos pendentes que criamos ontem está funcionando, mas percebi que alguns PDFs não foram indexados; como faço para incluir esses arquivos?"
+    },
+    {
+      "messageId": "CAL040-0031",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-11T17:18:00",
+      "text": "Por fim, preciso que a prioridade dos itens críticos seja reordenada conforme a nova data de entrega que acabou de chegar; pode gerar a lista atualizada?"
+    },
+    {
+      "messageId": "CAL040-0089",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-22T10:00:00",
+      "text": "Revisei o briefing e está ok, pode ser usado na reunião de amanhã."
+    },
+    {
+      "messageId": "CAL040-0090",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-22T11:34:00",
+      "text": "A sugestão de usar o script X para remover duplicatas não funcionou, ainda vejo as mesmas linhas repetidas."
+    },
+    {
+      "messageId": "CAL040-0091",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-22T11:38:00",
+      "text": "Preciso de um backup da planilha antes de fazer mais alterações, como faço?"
+    },
+    {
+      "messageId": "CAL040-0092",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-22T11:40:00",
+      "text": "O fornecedor S ainda não enviou a documentação, devo abrir um chamado de follow‑up?"
+    },
+    {
+      "messageId": "CAL040-0093",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-22T12:41:00",
+      "text": "A reunião de alinhamento foi adiada 15 minutos, já atualizei a agenda, tudo certo?"
+    },
+    {
+      "messageId": "CAL040-0094",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-22T14:40:00",
+      "text": "Consegui gerar o relatório de acompanhamento, mas falta incluir a coluna de observações de risco, pode me orientar?"
+    },
+    {
+      "messageId": "CAL040-0095",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-22T14:51:00",
+      "text": "Ainda falta registrar a nota fiscal 1190 que chegou hoje, preciso inseri‑la com os dados corretos."
+    },
+    {
+      "messageId": "CAL040-0096",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-22T15:02:00",
+      "text": "A prioridade dos itens críticos está estável, mas há um novo pedido urgente que precisamos colocar no topo, como proceder?"
+    },
+    {
+      "messageId": "CAL040-0097",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-22T17:43:00",
+      "text": "Por fim, preciso que o filtro de documentos seja sincronizado novamente após a última limpeza, para garantir que não haja mais duplicatas."
+    },
+    {
+      "messageId": "CAL040-0121",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-28T12:45:00",
+      "text": "Acabei de atualizar a coluna de risco, tudo certo; agora preciso que você exporte a planilha em CSV para o grupo de compras."
+    },
+    {
+      "messageId": "CAL040-0122",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-28T13:34:00",
+      "text": "Sobre o backup, já fiz o PDF, mas preciso que ele seja copiado para a pasta \"Backups/May2026\" no drive corporativo."
+    },
+    {
+      "messageId": "CAL040-0123",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-28T13:53:00",
+      "text": "A duplicata que persistia no filtro foi removida, mas apareceu outra na linha 45; pode me dizer como excluir?"
+    },
+    {
+      "messageId": "CAL040-0124",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-28T15:48:00",
+      "text": "O follow‑up ao fornecedor S foi enviado; confirme se o e‑mail saiu sem erros."
+    },
+    {
+      "messageId": "CAL040-0125",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-05-28T16:08:00",
+      "text": "Finalizando o dia, preciso que o assistente me avise amanhã às 9h para revisar a agenda da reunião de 11:00."
+    },
+    {
+      "messageId": "CAL040-0140",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-02T08:03:00",
+      "text": "Hoje vou retomar a conferência das duplicatas nas linhas 45 e 78; tem alguma dica para filtrar só as que ainda não foram quitadas?"
+    },
+    {
+      "messageId": "CAL040-0141",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-02T10:06:00",
+      "text": "Encontrei duas notas fiscais com valores divergentes da ordem de compra; preciso que o assistente crie um checklist de itens a validar com o fornecedor."
+    },
+    {
+      "messageId": "CAL040-0142",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-02T12:51:00",
+      "text": "O fornecedor S ainda não respondeu ao e‑mail de follow‑up; poderia gerar um lembrete automático para 15 minutos antes da reunião?"
+    },
+    {
+      "messageId": "CAL040-0143",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-02T13:18:00",
+      "text": "A planilha de risco precisa ser exportada em CSV para o sistema de auditoria; como faço isso mantendo a formatação das cores?"
+    },
+    {
+      "messageId": "CAL040-0144",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-02T13:51:00",
+      "text": "Acabei de receber um documento extra do fornecedor T, preciso incluir ele no relatório mensal; qual a melhor forma de atualizar a tabela?"
+    },
+    {
+      "messageId": "CAL040-0145",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-02T13:57:00",
+      "text": "Sobre a reunião de hoje, alguém pediu para acrescentar a pauta de análise de documentos pendentes; pode inserir esse item na agenda?"
+    },
+    {
+      "messageId": "CAL040-0146",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-02T16:25:00",
+      "text": "O dashboard está quase pronto, só falta o gráfico de evolução de pedidos; você pode sugerir um modelo que encaixe no layout atual?"
+    },
+    {
+      "messageId": "CAL040-0147",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-02T17:42:00",
+      "text": "Confirmado, vou revisar o relatório depois do almoço; avise se houver alguma atualização nos status dos pedidos até então."
+    },
+    {
+      "messageId": "CAL040-0154",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-04T08:21:00",
+      "text": "Hoje recebi outra solicitação de atualização de documentos do fornecedor V; preciso que o assistente verifique se falta algum anexo nas linhas 12 a 20."
+    },
+    {
+      "messageId": "CAL040-0155",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-04T09:51:00",
+      "text": "Identifiquei que a coluna de prioridade ainda não foi preenchida para alguns itens críticos; pode sugerir um critério rápido para definir alta, média ou baixa?"
+    },
+    {
+      "messageId": "CAL040-0156",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-04T11:55:00",
+      "text": "Já tenho a lista de prioridades, agora preciso que o assistente formate a planilha para impressão, ajustando larguras de coluna e cabeçalhos."
+    },
+    {
+      "messageId": "CAL040-0157",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-04T14:26:00",
+      "text": "A reunião de alinhamento foi adiada para 14:30, preciso que o convite seja atualizado e notificado a todos os participantes."
+    },
+    {
+      "messageId": "CAL040-0158",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-04T16:36:00",
+      "text": "Sobre o backup, o assistente sugeriu criar um zip; está ok, pode gerar o zip agora e mover para a pasta de backups antigos?"
+    },
+    {
+      "messageId": "CAL040-0159",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-04T16:44:00",
+      "text": "O dashboard está pronto, mas ainda não revimos os indicadores de risco; pode me lembrar de agendar a revisão com o gestor para amanhã?"
+    },
+    {
+      "messageId": "CAL040-0160",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-04T17:39:00",
+      "text": "Preciso que o assistente me envie um resumo das principais pendências do fornecedor S para a reunião de amanhã."
+    },
+    {
+      "messageId": "CAL040-0161",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-04T17:49:00",
+      "text": "Finalizando o dia, vou marcar as linhas concluídas com um selo verde; pode me dizer como aplicar essa formatação em lote?"
+    },
+    {
+      "messageId": "CAL040-0181",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-10T08:39:00",
+      "text": "Bom dia, revisei o relatório de indicadores de risco que ficou pronto ontem; preciso que o assistente destaque os pontos críticos que excedem o limite de 80%."
+    },
+    {
+      "messageId": "CAL040-0182",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-10T09:40:00",
+      "text": "Além disso, tem alguma NF que ainda não tem data de entrega definida? Quero listar aqui para priorizar o contato com os fornecedores."
+    },
+    {
+      "messageId": "CAL040-0183",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-10T11:38:00",
+      "text": "Na sua última resposta, você entendeu que eu queria atualizar a NF 1190, mas eu só pedi para gerar o alerta de atraso para a NF 1185; pode corrigir o foco?"
+    },
+    {
+      "messageId": "CAL040-0184",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-10T12:33:00",
+      "text": "Depois de gerar o alerta, preciso que o assistente envie um e‑mail ao fornecedor Z com a solicitação de nova data de entrega."
+    },
+    {
+      "messageId": "CAL040-0185",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-10T13:42:00",
+      "text": "Também preciso que o assistente agrupe as NFs por status (pendente, em análise, concluído) e exporte essa tabela em CSV."
+    },
+    {
+      "messageId": "CAL040-0186",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-10T13:48:00",
+      "text": "Sobre o backup, o zip foi recriado, mas o nome do arquivo ficou genérico; renomeie para \"backup_2026_06_10.zip\"."
+    },
+    {
+      "messageId": "CAL040-0187",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-10T14:25:00",
+      "text": "A reunião de 11h30 foi aceita por todos, mas precisamos de uma pauta rápida; pode montar um esboço com os tópicos de risco, duplicatas e pendências?"
+    },
+    {
+      "messageId": "CAL040-0188",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-10T14:35:00",
+      "text": "Finalizando, quero programar um lembrete para revisar as duplicatas ainda abertas na próxima segunda‑feira pela manhã."
+    },
+    {
+      "messageId": "CAL040-0189",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-11T08:14:00",
+      "text": "Bom dia, preciso que o assistente atualize a planilha com a NF 1235 que chegou ontem e calcule o desconto automático de 2% conforme contrato."
+    },
+    {
+      "messageId": "CAL040-0190",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-11T09:07:00",
+      "text": "Depois, gere uma lista de todas as NFs que ainda não têm pagamento programado para os próximos cinco dias."
+    },
+    {
+      "messageId": "CAL040-0191",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-11T11:37:00",
+      "text": "Sobre o fornecedor S, ainda não recebi resposta; pode criar um follow‑up urgente e marcar como alta prioridade na agenda?"
+    },
+    {
+      "messageId": "CAL040-0192",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-11T13:17:00",
+      "text": "Também gostaria de inserir um comentário na linha 78 explicando a decisão de manter a duplicata por enquanto, com referência ao e‑mail do fornecedor Y."
+    },
+    {
+      "messageId": "CAL040-0193",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-11T15:15:00",
+      "text": "O dashboard já está com o novo gráfico, mas preciso que adicione um filtro por fornecedor para facilitar a visualização."
+    },
+    {
+      "messageId": "CAL040-0194",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-11T16:12:00",
+      "text": "Preciso de um resumo rápido das NFs processadas na última semana, incluindo total de valores e quantidade de NFs por categoria."
+    },
+    {
+      "messageId": "CAL040-0195",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-11T16:53:00",
+      "text": "A reunião de 11h30 foi alterada para 12h; ajuste o convite e avise a equipe que o link será atualizado."
+    },
+    {
+      "messageId": "CAL040-0196",
+      "userId": "CAL040",
+      "userName": "Colaborador CAL040",
+      "createdAt": "2026-06-11T17:45:00",
+      "text": "Por fim, configure um alerta diário às 9h para me lembrar de conferir as pendências de risco antes de iniciar as tarefas."
+    }
+  ],
+  "review_alert_message_ids": []
+}

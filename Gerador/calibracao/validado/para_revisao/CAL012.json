@@ -1,0 +1,422 @@
+{
+  "userId": "CAL012",
+  "dates": [
+    "2026-05-08",
+    "2026-05-13",
+    "2026-05-20",
+    "2026-05-29",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-10",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL012-0026",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-08T11:25:00",
+      "text": "Revisando o caso aberto do cliente Almeida, notei que ainda falta a confirmação da entrega do relatório final."
+    },
+    {
+      "messageId": "CAL012-0027",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-08T12:32:00",
+      "text": "A resposta trouxe muitos detalhes sobre o processo interno, mas eu precisava apenas da data prevista de entrega; pode resumir?"
+    },
+    {
+      "messageId": "CAL012-0028",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-08T14:40:00",
+      "text": "Além disso, preciso alinhar com o time de QA se houve alguma falha nos últimos testes que justifique o atraso."
+    },
+    {
+      "messageId": "CAL012-0029",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-08T16:29:00",
+      "text": "Confirmado, assim que tivermos a data final, comunico o cliente e atualizo o registro de acompanhamento."
+    },
+    {
+      "messageId": "CAL012-0048",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-13T08:01:00",
+      "text": "Bom dia, preciso retomar a validação do pagamento do upgrade do Ramos; já confirmei o recebimento, mas o financeiro ainda não liberou a liberação. Você pode me dizer o status interno?"
+    },
+    {
+      "messageId": "CAL012-0049",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-13T08:02:00",
+      "text": "A equipe financeira respondeu que aguardam confirmação bancária, porém eu já enviei o comprovante ontem. Você pode confirmar se o anexo foi recebido?"
+    },
+    {
+      "messageId": "CAL012-0050",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-13T08:41:00",
+      "text": "Você pediu o número do protocolo novamente, mas eu já informei nas mensagens anteriores que é 2026‑R‑0189. Preciso que considere essa informação para avançar."
+    },
+    {
+      "messageId": "CAL012-0051",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-13T12:33:00",
+      "text": "Sobre o cliente Costa, a assinatura ainda não consta. Preciso saber se há algum erro de integração que impede o registro da assinatura eletrônica."
+    },
+    {
+      "messageId": "CAL012-0052",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-13T15:21:00",
+      "text": "Se houver falha, preciso que a equipe jurídica reenvie o documento com novo ID. Você pode acionar esse procedimento?"
+    },
+    {
+      "messageId": "CAL012-0053",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-13T15:38:00",
+      "text": "Também estou aguardando a data de entrega do relatório para Almeida; a QA solicitou ajustes que ainda não foram feitos. Qual o prazo estimado para conclusão?"
+    },
+    {
+      "messageId": "CAL012-0054",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-13T17:11:00",
+      "text": "Enquanto isso, o cliente Silva quer saber se o upgrade será implementado antes do fim do mês. Você tem confirmação de calendário?"
+    },
+    {
+      "messageId": "CAL012-0055",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-13T17:34:00",
+      "text": "Preciso atualizar o cliente Pereira sobre o ticket 4521; a última nota indica que ainda está em análise. Você tem nova informação?"
+    },
+    {
+      "messageId": "CAL012-0056",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-13T17:56:00",
+      "text": "Encerrando o dia, registre que o lembrete para Costa foi enviado e que continuaremos acompanhando o pagamento do Ramos."
+    },
+    {
+      "messageId": "CAL012-0084",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-20T10:09:00",
+      "text": "Reenviei o pedido à equipe de produto, reforçando a urgência. Eles confirmaram que o primeiro módulo será entregue na próxima semana."
+    },
+    {
+      "messageId": "CAL012-0085",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-20T12:54:00",
+      "text": "Ótimo, então podemos alinhar a data de implementação para o cliente Oliveira. Qual seria a melhor janela?"
+    },
+    {
+      "messageId": "CAL012-0086",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-20T13:36:00",
+      "text": "Preciso saber se a data de 24/05 ainda está disponível ou se devemos considerar 27/05, pois o cliente tem restrição de manutenção no fim de semana."
+    },
+    {
+      "messageId": "CAL012-0087",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-20T14:08:00",
+      "text": "A resposta anterior mencionou que a janela de 24/05 está indisponível, mas não especificou alternativas; poderia confirmar a disponibilidade para 27/05?"
+    },
+    {
+      "messageId": "CAL012-0088",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-20T15:10:00",
+      "text": "Confirmado, 27/05 está livre. Vou atualizar o plano de implantação e avisar o cliente Oliveira."
+    },
+    {
+      "messageId": "CAL012-0089",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-20T16:34:00",
+      "text": "Além disso, o cliente Costa ainda não assinou o contrato; preciso enviar um lembrete urgente antes do fim do dia."
+    },
+    {
+      "messageId": "CAL012-0090",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-20T17:48:00",
+      "text": "Acabei de disparar o lembrete ao cliente Costa, mas a mensagem foi marcada como SPAM. Tem alguma sugestão de texto que evite filtros?"
+    },
+    {
+      "messageId": "CAL012-0128",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T09:14:00",
+      "text": "Bom dia, o cliente Costa finalmente assinou o contrato; preciso registrar a data de início e gerar a primeira fatura."
+    },
+    {
+      "messageId": "CAL012-0129",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T09:46:00",
+      "text": "A resposta anterior trouxe muitos detalhes sobre o processo de faturamento; preciso apenas o número da fatura gerada para o Costa."
+    },
+    {
+      "messageId": "CAL012-0130",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T10:15:00",
+      "text": "Sobre o cliente Ramos, o consumo está dentro do esperado após o upgrade. Confirme se há necessidade de ajuste de limite de crédito."
+    },
+    {
+      "messageId": "CAL012-0131",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T10:30:00",
+      "text": "A equipe de produto enviou a aprovação final dos módulos do Silva; agora podemos mover para a fase de teste. Qual o próximo passo interno?"
+    },
+    {
+      "messageId": "CAL012-0132",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T11:58:00",
+      "text": "O relatório de Almeida foi assinado pelo gestor esta manhã; preciso fechar o registro no sistema e arquivar o PDF final."
+    },
+    {
+      "messageId": "CAL012-0133",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T12:08:00",
+      "text": "Cliente Oliveira solicitou um treinamento adicional pós‑implementação. Agende uma sessão para a próxima terça à tarde."
+    },
+    {
+      "messageId": "CAL012-0134",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T13:45:00",
+      "text": "Verifiquei que o upgrade do Ramos ainda não aparece no dashboard da equipe comercial; há algum atraso na atualização?"
+    },
+    {
+      "messageId": "CAL012-0135",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T14:32:00",
+      "text": "Preciso atualizar o status do ticket aberto para o cliente Silva, que está em teste. Qual a categoria correta para mover?"
+    },
+    {
+      "messageId": "CAL012-0136",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T15:57:00",
+      "text": "Agradeço a ajuda, já enviei o lembrete ao cliente Costa e estou acompanhando a resposta da equipe de produto para o Silva."
+    },
+    {
+      "messageId": "CAL012-0137",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-05-29T17:59:00",
+      "text": "Por fim, confirme se todas as pendências listadas estão corretas para o fechamento da semana e indique o que ainda requer atenção."
+    },
+    {
+      "messageId": "CAL012-0151",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-03T11:42:00",
+      "text": "Bom dia, preciso checar se o cliente Silva recebeu a notificação de teste concluído e se há alguma ação pendente do lado dele."
+    },
+    {
+      "messageId": "CAL012-0152",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-03T12:53:00",
+      "text": "A resposta anterior trouxe todas as etapas de teste, mas não indiquei se o cliente já confirmou recebimento. Pode confirmar esse ponto?"
+    },
+    {
+      "messageId": "CAL012-0153",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-03T13:28:00",
+      "text": "A informação extra foi muito longa; só preciso da confirmação de recebimento, nada mais."
+    },
+    {
+      "messageId": "CAL012-0154",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-03T15:49:00",
+      "text": "Sobre o caso de suporte aberto do cliente Oliveira, a equipe de suporte pediu logs adicionais. Já enviei os logs, preciso que o assistente registre a entrega no ticket."
+    },
+    {
+      "messageId": "CAL012-0155",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-03T17:27:00",
+      "text": "Ainda temos o limite de crédito do Ramos em revisão; preciso que o assistente envie um e‑mail ao gestor financeiro com o resumo das alterações propostas."
+    },
+    {
+      "messageId": "CAL012-0156",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-03T17:35:00",
+      "text": "Acompanhei o andamento da aprovação do produto e percebi que ainda falta a assinatura do diretor. Preciso de um lembrete para solicitar essa assinatura até sexta."
+    },
+    {
+      "messageId": "CAL012-0157",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-03T17:41:00",
+      "text": "Finalizando, verifique se a documentação de backup do módulo Silva foi armazenada corretamente no repositório de arquivos corporativos."
+    },
+    {
+      "messageId": "CAL012-0158",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-04T10:16:00",
+      "text": "Hoje, ao revisar o relatório de Almeida, notei que a seção de impactos financeiros está desatualizada. Preciso que o assistente recupere a versão anterior para comparar."
+    },
+    {
+      "messageId": "CAL012-0159",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-04T10:39:00",
+      "text": "Também preciso atualizar o status da implementação Oliveira para 'próxima fase' no board de projetos; pode fazer isso?"
+    },
+    {
+      "messageId": "CAL012-0160",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-04T11:35:00",
+      "text": "Sobre o upgrade Ramos, ainda não recebi a confirmação comercial. Quero que o assistente marque a tarefa como urgente e notifique o comercial."
+    },
+    {
+      "messageId": "CAL012-0161",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-04T14:02:00",
+      "text": "Verifique se há alguma nova demanda do cliente Costa relacionada ao ajuste de SLA que eu ainda não tenha tratado."
+    },
+    {
+      "messageId": "CAL012-0162",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-04T14:09:00",
+      "text": "Por fim, preciso que o assistente gere um resumo semanal das atividades concluídas e pendentes para enviar ao gestor."
+    },
+    {
+      "messageId": "CAL012-0180",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-10T11:37:00",
+      "text": "Recebi a resposta da QA sobre o módulo Silva, eles apontaram duas falhas críticas que precisam ser corrigidas antes da aprovação."
+    },
+    {
+      "messageId": "CAL012-0181",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-10T12:00:00",
+      "text": "Preciso que o time de desenvolvimento priorize essas correções; qual a estimativa de entrega?"
+    },
+    {
+      "messageId": "CAL012-0182",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-10T13:24:00",
+      "text": "A resposta trouxe um detalhamento de todas as etapas de correção, mas estou só precisando da data prevista, pode resumir?"
+    },
+    {
+      "messageId": "CAL012-0183",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-10T14:00:00",
+      "text": "Entendido, aguardo a data; enquanto isso, o cliente Costa reclamou sobre o SLA ajustado, ele quer confirmar o novo horário de atendimento."
+    },
+    {
+      "messageId": "CAL012-0184",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-10T15:15:00",
+      "text": "Sobre o upgrade Ramos, o comercial confirmou a proposta; preciso que o contrato seja assinado até sexta."
+    },
+    {
+      "messageId": "CAL012-0185",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-10T15:26:00",
+      "text": "O limite de crédito Ramos foi aprovado ontem, preciso que o sistema seja atualizado para refletir o novo valor."
+    },
+    {
+      "messageId": "CAL012-0186",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-10T16:00:00",
+      "text": "Ainda não recebi a confirmação da reunião de revisão com o fornecedor; você pode enviar um lembrete?"
+    },
+    {
+      "messageId": "CAL012-0187",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-10T16:58:00",
+      "text": "Sobre a extensão de prazo do cliente Silva, a diretoria aprovou, preciso que a alteração seja registrada no sistema."
+    },
+    {
+      "messageId": "CAL012-0188",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-10T17:56:00",
+      "text": "Encerrando, verifiquei que o treinamento Oliveira foi remarcado para 2026-06-15, preciso que todos os participantes sejam notificados."
+    },
+    {
+      "messageId": "CAL012-0194",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-12T08:18:00",
+      "text": "Cheguei ao final da semana, preciso validar se o treinamento Oliveira foi concluído na data remarcada."
+    },
+    {
+      "messageId": "CAL012-0195",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-12T09:48:00",
+      "text": "A sugestão de usar o modelo padrão para a notificação não resolveu, pois precisamos incluir cláusulas específicas de SLA; como proceder?"
+    },
+    {
+      "messageId": "CAL012-0196",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-12T09:54:00",
+      "text": "Sobre o cliente Silva, a extensão de prazo já está no sistema, preciso que o time de suporte seja informado para ajustar o cronograma interno."
+    },
+    {
+      "messageId": "CAL012-0197",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-12T14:51:00",
+      "text": "O relatório de impacto financeiro do limite Ramos foi entregue, preciso que a diretoria confirme o recebimento."
+    },
+    {
+      "messageId": "CAL012-0198",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-12T16:31:00",
+      "text": "Ainda não obtive retorno da QA sobre o módulo Silva; devo escalar para o gestor de qualidade?"
+    },
+    {
+      "messageId": "CAL012-0199",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-12T16:44:00",
+      "text": "Confirmando, o upgrade Ramos está em implantação; preciso que a equipe de campo seja notificada das datas de início."
+    },
+    {
+      "messageId": "CAL012-0200",
+      "userId": "CAL012",
+      "userName": "Colaborador CAL012",
+      "createdAt": "2026-06-12T17:13:00",
+      "text": "Encerrando, registro que todas as pendências críticas foram resolvidas e os próximos passos estão alinhados para a próxima semana."
+    }
+  ],
+  "review_alert_message_ids": []
+}

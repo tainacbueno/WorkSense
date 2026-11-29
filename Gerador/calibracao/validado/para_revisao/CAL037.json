@@ -1,0 +1,366 @@
+{
+  "userId": "CAL037",
+  "dates": [
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-22",
+    "2026-05-29",
+    "2026-06-02",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL037-0034",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-08T08:37:00",
+      "text": "Bom dia, preciso que o assistente verifique se o cliente da conta 3344 recebeu a notificação de renovação que enviamos ontem."
+    },
+    {
+      "messageId": "CAL037-0035",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-08T10:33:00",
+      "text": "Já enviei a data de renovação e o número do ticket (58792), não preciso repeti‑la novamente; só confirma se está tudo registrado."
+    },
+    {
+      "messageId": "CAL037-0036",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-08T10:54:00",
+      "text": "Tem um chamado de falha no pagamento que ficou em espera, verifica se há atualização do gateway de pagamento."
+    },
+    {
+      "messageId": "CAL037-0037",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-08T11:32:00",
+      "text": "Se houver bloqueio por fraude, me diz como proceder para liberar a transação."
+    },
+    {
+      "messageId": "CAL037-0038",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-08T11:58:00",
+      "text": "Também preciso que atualize a planilha de status com a coluna de prioridade reajustada para alta nos casos críticos."
+    },
+    {
+      "messageId": "CAL037-0039",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-08T13:29:00",
+      "text": "Existe um cliente que quer saber se o suporte 24h está incluído no plano atual, confirma a cobertura."
+    },
+    {
+      "messageId": "CAL037-0040",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-08T13:47:00",
+      "text": "Aproveitando, verifica se o relatório de uso mensal foi enviado ao cliente da conta 5599."
+    },
+    {
+      "messageId": "CAL037-0041",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-08T13:49:00",
+      "text": "Se precisar de algum dado adicional, eu já tenho acesso ao dashboard de métricas."
+    },
+    {
+      "messageId": "CAL037-0042",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-08T16:54:00",
+      "text": "Quando terminar, me avisa para eu fechar as atividades pendentes e planejar a próxima semana."
+    },
+    {
+      "messageId": "CAL037-0043",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-11T08:27:00",
+      "text": "Bom dia, preciso confirmar o status do ticket 3421 que está aberto para o cliente da empresa Alpha, ainda não recebi feedback da equipe de infraestrutura."
+    },
+    {
+      "messageId": "CAL037-0044",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-11T10:16:00",
+      "text": "A sugestão que você deu não resolveu a dúvida, o campo que eu precisava preencher ainda está vazio e o cliente vai ficar sem resposta."
+    },
+    {
+      "messageId": "CAL037-0045",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-11T13:12:00",
+      "text": "Também preciso que você verifique se a aprovação da mudança de plano do contrato 7789 foi concluída, ainda não tenho sinal de aprovação."
+    },
+    {
+      "messageId": "CAL037-0046",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-11T14:12:00",
+      "text": "Sobre o incidente 502 que está em aberto, poderia me atualizar o tempo estimado de resolução? Preciso alinhar com o cliente antes do fim do dia."
+    },
+    {
+      "messageId": "CAL037-0047",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-11T16:11:00",
+      "text": "Aproveitando, envie o relatório de uso mensal para o cliente 5599, mas só depois que eu confirmar o número de acessos que você vai gerar no PDF."
+    },
+    {
+      "messageId": "CAL037-0048",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-11T17:25:00",
+      "text": "Por fim, verifique se o SLA crítico está dentro do limite para esta semana e me avise se houver risco de descumprimento."
+    },
+    {
+      "messageId": "CAL037-0097",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T09:42:00",
+      "text": "Ajustei as permissões do plano 7789, agora o sistema aceita a atualização, mas o cliente ainda vê o plano antigo."
+    },
+    {
+      "messageId": "CAL037-0098",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T09:50:00",
+      "text": "A sugestão de reiniciar o serviço não resolveu, o cliente ainda não vê a mudança."
+    },
+    {
+      "messageId": "CAL037-0099",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T10:38:00",
+      "text": "Então, precisamos forçar a sincronização dos dados de plano com o backend; pode executar essa ação?"
+    },
+    {
+      "messageId": "CAL037-0100",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T11:16:00",
+      "text": "Sobre o ticket 3421, o cliente confirmou o fechamento, pode fechar oficialmente o registro?"
+    },
+    {
+      "messageId": "CAL037-0101",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T11:24:00",
+      "text": "O relatório SLA da semana ficou pronto, mas falta incluir o tempo de resposta do ticket 6732; adiciona isso."
+    },
+    {
+      "messageId": "CAL037-0102",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T11:44:00",
+      "text": "Reenviei o relatório ao cliente 5599 com a marca d’água, ele agradeceu, mas pediu o arquivo em PDF/A."
+    },
+    {
+      "messageId": "CAL037-0103",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T16:45:00",
+      "text": "Ainda não recebi a aprovação final da mudança de plano 7789 do gestor, tem como checar se há pendência?"
+    },
+    {
+      "messageId": "CAL037-0104",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T16:46:00",
+      "text": "Vamos revisar o processo de geração de PDFs amanhã às 10h, confirme a sala de reunião."
+    },
+    {
+      "messageId": "CAL037-0105",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T17:46:00",
+      "text": "Preciso que o assistente monitore o SLA crítico e me avise se houver novo alerta até o fim do expediente."
+    },
+    {
+      "messageId": "CAL037-0106",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-22T17:56:00",
+      "text": "Por fim, deixa anotado que o contrato 1122 está ativo no portal e que a assinatura foi coletada ontem."
+    },
+    {
+      "messageId": "CAL037-0137",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-29T08:28:00",
+      "text": "Bom dia, o assistente pediu a data de abertura do ticket 6732, que já foi informada antes; a data é 2026-05-20."
+    },
+    {
+      "messageId": "CAL037-0138",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-29T08:31:00",
+      "text": "Já enviei essa informação, então só preciso que continue com a atualização do relatório."
+    },
+    {
+      "messageId": "CAL037-0139",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-29T09:59:00",
+      "text": "A aprovação da mudança do plano 7789 ainda não chegou; preciso saber se devo escalar para o gestor senior agora."
+    },
+    {
+      "messageId": "CAL037-0140",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-29T10:02:00",
+      "text": "Sobre o contrato 1122, o cliente quer saber se há possibilidade de renovação automática; pode verificar a política?"
+    },
+    {
+      "messageId": "CAL037-0141",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-29T12:52:00",
+      "text": "O monitoramento do SLA crítico ainda mostra um incidente aberto; preciso de um plano de ação para fechar até fim do dia."
+    },
+    {
+      "messageId": "CAL037-0142",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-29T16:15:00",
+      "text": "Também preciso confirmar se a planilha de acompanhamento foi compartilhada com a equipe de operação ontem."
+    },
+    {
+      "messageId": "CAL037-0143",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-05-29T17:20:00",
+      "text": "Encerrando, me avise se houver alguma pendência que eu deva tratar antes do final da semana."
+    },
+    {
+      "messageId": "CAL037-0148",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-02T09:28:00",
+      "text": "Oi, consegui a confirmação do número do cliente do ticket 6732, agora preciso que o assistente gere o resumo de atividades para o relatório final."
+    },
+    {
+      "messageId": "CAL037-0149",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-02T13:52:00",
+      "text": "Também gostaria de saber se a revisão do contrato 1122 tem alguma objeção pendente antes da renovação."
+    },
+    {
+      "messageId": "CAL037-0150",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-02T14:55:00",
+      "text": "O assistente trouxe uma planilha com dados incompletos da sincronização do plano 7789; preciso dos dados completos para enviar ao gestor."
+    },
+    {
+      "messageId": "CAL037-0151",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-02T16:16:00",
+      "text": "Tem como validar se o incidente do SLA crítico tem alguma ação pendente ou se já está concluído?"
+    },
+    {
+      "messageId": "CAL037-0152",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-02T16:21:00",
+      "text": "Preciso que a equipe de compliance receba a cópia do contrato 1122 para revisão, pode encaminhar?"
+    },
+    {
+      "messageId": "CAL037-0153",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-02T17:39:00",
+      "text": "Por fim, verifica se há alguma nova solicitação de cliente que precise de resposta imediata antes do fim do dia."
+    },
+    {
+      "messageId": "CAL037-0168",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-05T11:10:00",
+      "text": "Bom dia, o PDF do relatório do ticket 6732 já está pronto, pode enviá-lo ao cliente e ao meu gestor?"
+    },
+    {
+      "messageId": "CAL037-0169",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-05T15:22:00",
+      "text": "O assistente pediu novamente a data de vencimento do contrato 1122, mas já informei que é 2027-06-30."
+    },
+    {
+      "messageId": "CAL037-0170",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-05T16:10:00",
+      "text": "Preciso que o assistente atualize a checklist da sincronização do plano 7789 com a última atividade concluída hoje."
+    },
+    {
+      "messageId": "CAL037-0171",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-05T17:29:00",
+      "text": "Por fim, confirme se o incidente do SLA crítico foi resolvido e registre o fechamento no sistema."
+    },
+    {
+      "messageId": "CAL037-0172",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-08T08:12:00",
+      "text": "Bom dia, preciso checar o status da checklist de sincronização que ficou pendente ontem, tem como me trazer o último andamento?"
+    },
+    {
+      "messageId": "CAL037-0173",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-08T08:42:00",
+      "text": "Entendi, mas o detalhe que você trouxe está além do que preciso agora, só me confirma se está tudo ok até o passo 3."
+    },
+    {
+      "messageId": "CAL037-0174",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-08T12:32:00",
+      "text": "Ok, então vamos avançar: preciso que você abra um lembrete para a aprovação do plano 7789 para amanhã de manhã."
+    },
+    {
+      "messageId": "CAL037-0175",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-08T12:35:00",
+      "text": "Perfeito, já deixei anotado. Agora, dá uma olhada no ticket 7124, o cliente quer saber se o prazo de entrega mudou."
+    },
+    {
+      "messageId": "CAL037-0197",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-12T08:43:00",
+      "text": "Recebi o relatório final, mas a sugestão de incluir o gráfico de desempenho não resolveu a minha dúvida sobre a tendência de uso."
+    },
+    {
+      "messageId": "CAL037-0198",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-12T10:42:00",
+      "text": "Preciso de uma análise mais focada nos picos de acesso nos últimos 7 dias, sem o gráfico geral."
+    },
+    {
+      "messageId": "CAL037-0199",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-12T15:13:00",
+      "text": "Além disso, confirma se o lembrete da aprovação do plano 7789 foi enviado ontem à tarde."
+    },
+    {
+      "messageId": "CAL037-0200",
+      "userId": "CAL037",
+      "userName": "Colaborador CAL037",
+      "createdAt": "2026-06-12T17:30:00",
+      "text": "Por fim, agenda a revisão da checklist de sincronização para a próxima segunda‑feira, às 10h."
+    }
+  ],
+  "review_alert_message_ids": []
+}

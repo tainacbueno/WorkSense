@@ -1,0 +1,387 @@
+{
+  "userId": "CAL014",
+  "dates": [
+    "2026-05-04",
+    "2026-05-11",
+    "2026-05-20",
+    "2026-05-27",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-09",
+    "2026-06-11"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL014-0001",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-04T11:55:00",
+      "text": "Bom dia, preciso gerar um relatório consolidado das solicitações de suporte recebidas ontem, filtrado por cliente premium e status aberto, para encaminhar ao time de atendimento."
+    },
+    {
+      "messageId": "CAL014-0002",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-04T13:30:00",
+      "text": "Observei que a última resposta incluiu também tickets resolvidos; por favor, restrinja a extração apenas aos casos ainda pendentes, conforme solicitado anteriormente."
+    },
+    {
+      "messageId": "CAL014-0003",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-04T15:08:00",
+      "text": "Além do relatório, poderia listar os prazos de SLA associados a cada ticket, para que possamos priorizar adequadamente?"
+    },
+    {
+      "messageId": "CAL014-0004",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-04T16:20:00",
+      "text": "Aguardo a confirmação de que os dados foram filtrados corretamente antes de prosseguir com a comunicação ao cliente."
+    },
+    {
+      "messageId": "CAL014-0005",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-04T17:07:00",
+      "text": "Confirmado, por favor inclua no anexo um resumo executivo com os principais indicadores de desempenho para a reunião de fim de semana."
+    },
+    {
+      "messageId": "CAL014-0036",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-11T08:37:00",
+      "text": "Boa tarde, preciso atualizar o status do fluxo multicanal para o cliente Y; verifique se há pendências de documentação e indique quais etapas ainda necessitam de aprovação."
+    },
+    {
+      "messageId": "CAL014-0037",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-11T08:44:00",
+      "text": "Agradeço a resposta, mas poderia resumir ao ponto principal? O detalhe excedente não é necessário neste momento."
+    },
+    {
+      "messageId": "CAL014-0038",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-11T09:23:00",
+      "text": "Além disso, solicito a extração do histórico de interações do cliente Y nos últimos 30 dias para revisão de conformidade."
+    },
+    {
+      "messageId": "CAL014-0039",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-11T10:19:00",
+      "text": "Confirmado que o relatório NPS regional está em fase de validação; preciso que o assistente verifique a última versão enviada ao time de análise."
+    },
+    {
+      "messageId": "CAL014-0040",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-11T13:52:00",
+      "text": "Há um ticket aberto (4729) que ainda não foi classificado como incidente crítico; preciso que o assistente inicie o registro de incidente com prioridade alta."
+    },
+    {
+      "messageId": "CAL014-0041",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-11T15:49:00",
+      "text": "Por favor, gere um resumo das solicitações pendentes para o dia de hoje, destacando prazos e responsáveis."
+    },
+    {
+      "messageId": "CAL014-0042",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-11T16:08:00",
+      "text": "Aguardo a consolidação das informações para encaminhar ao gestor de operações."
+    },
+    {
+      "messageId": "CAL014-0087",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-20T08:16:00",
+      "text": "Bom dia, preciso que o assistente consolide os feedbacks recebidos dos clientes sobre o novo portal de auto‑serviço para elaborar um plano de melhoria."
+    },
+    {
+      "messageId": "CAL014-0088",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-20T08:50:00",
+      "text": "Aguardo a lista de requisitos técnicos para a integração do chatbot ao fluxo multicanal; preciso dos detalhes de API e autenticação."
+    },
+    {
+      "messageId": "CAL014-0089",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-20T10:23:00",
+      "text": "A resposta anterior trouxe detalhes excessivos sobre a arquitetura de backend que não são necessários neste momento; foque apenas nos endpoints a serem consumidos."
+    },
+    {
+      "messageId": "CAL014-0090",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-20T13:03:00",
+      "text": "Solicito a extração dos últimos três tickets críticos que apresentaram falha semelhante ao incidente 4729 para análise comparativa."
+    },
+    {
+      "messageId": "CAL014-0091",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-20T13:40:00",
+      "text": "Preciso de um resumo executivo das métricas de NPS por região, já com a inclusão das métricas de churn solicitada ontem."
+    },
+    {
+      "messageId": "CAL014-0092",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-20T16:36:00",
+      "text": "Sobre a atualização da FAQ, preciso que o assistente indique quais perguntas ainda não têm resposta aceita pelos clientes premium."
+    },
+    {
+      "messageId": "CAL014-0093",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-20T17:39:00",
+      "text": "Finalize a agenda da reunião de sexta‑feira, incluindo a hora de início, tópicos prioritários e a lista de participantes confirmados."
+    },
+    {
+      "messageId": "CAL014-0121",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-27T09:27:00",
+      "text": "Recebi o relatório de churn atualizado, mas notei que a segmentação geográfica está invertida; ajuste a classificação para refletir as regiões corretas."
+    },
+    {
+      "messageId": "CAL014-0122",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-27T09:45:00",
+      "text": "Além disso, preciso que o assistente valide se o webhook de notificações está ativo para o cliente Y, enviando um teste de mensagem de exemplo."
+    },
+    {
+      "messageId": "CAL014-0123",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-27T10:25:00",
+      "text": "A interpretação anterior indicou que o cliente Y já havia aprovado o canal WhatsApp, porém essa informação está incorreta; confirme que ainda falta a assinatura do termo."
+    },
+    {
+      "messageId": "CAL014-0124",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-27T13:11:00",
+      "text": "Solicito a criação de um ticket de suporte para o caso 8392, que apresenta falha intermitente no carregamento de arquivos no portal cliente."
+    },
+    {
+      "messageId": "CAL014-0125",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-27T13:45:00",
+      "text": "Preciso que o assistente verifique a disponibilidade de slots para treinamento da equipe de atendimento, preferencialmente nas manhãs de 2026-06-05 a 2026-06-07."
+    },
+    {
+      "messageId": "CAL014-0126",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-27T15:16:00",
+      "text": "Atualize a matriz RACI do projeto multicanal, assegurando que a responsabilidade de comunicação externa esteja atribuída ao coordenador de marketing."
+    },
+    {
+      "messageId": "CAL014-0127",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-27T15:34:00",
+      "text": "Confirme se a campanha de reengajamento programada para o segmento C foi pausada conforme a decisão da diretoria ontem."
+    },
+    {
+      "messageId": "CAL014-0128",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-27T17:31:00",
+      "text": "Verifique se há pendências de licenças de software que possam impactar a entrega das novas funcionalidades previstas para o próximo sprint."
+    },
+    {
+      "messageId": "CAL014-0129",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-05-27T17:45:00",
+      "text": "Finalize o resumo executivo para a reunião de alinhamento de estratégias, incluindo os indicadores de performance revisados nesta semana."
+    },
+    {
+      "messageId": "CAL014-0142",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-01T08:19:00",
+      "text": "Bom dia, preciso que você verifique o status do ticket 8392 e extraia os últimos três registros de interação para incluir no relatório de acompanhamento."
+    },
+    {
+      "messageId": "CAL014-0143",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-01T17:11:00",
+      "text": "Agradeço a informação, porém a resposta trouxe detalhes que excedem o escopo solicitado; poderia resumir apenas os campos de data, agente e resumo da interação?"
+    },
+    {
+      "messageId": "CAL014-0144",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-01T17:22:00",
+      "text": "Confirmado, aguardo o resumo resumido para inserção no documento. Também preciso que você atualize o webhook de notificação para o endpoint novo que foi definido ontem."
+    },
+    {
+      "messageId": "CAL014-0145",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-01T17:29:00",
+      "text": "Obrigado, assim que receber o webhook atualizado, farei o teste de envio e confirmarei a operação bem‑sucedida."
+    },
+    {
+      "messageId": "CAL014-0146",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-02T08:02:00",
+      "text": "Revisando o relatório NPS, notei que ainda faltam as métricas de churn do último trimestre; poderia gerar a tabela consolidada com as porcentagens por segmento?"
+    },
+    {
+      "messageId": "CAL014-0147",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-02T08:05:00",
+      "text": "Além disso, preciso que você prepare um checklist para a inclusão dos canais SMS e WhatsApp no fluxo multicanal do cliente Y, destacando as dependências técnicas."
+    },
+    {
+      "messageId": "CAL014-0148",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-02T08:07:00",
+      "text": "Aproveitando, poderia validar se a integração com o provedor de SMS está configurada com a chave de API correta?"
+    },
+    {
+      "messageId": "CAL014-0149",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-02T10:16:00",
+      "text": "Preciso também de um resumo das pendências de assinatura dos termos de consentimento, indicando quais clientes ainda não enviaram o documento assinado."
+    },
+    {
+      "messageId": "CAL014-0150",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-02T14:19:00",
+      "text": "Por favor, agende uma reunião de alinhamento de estratégias para o dia 2026-06-03, incluindo os participantes da equipe de produto e suporte, e envie o convite com agenda prévia."
+    },
+    {
+      "messageId": "CAL014-0151",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-02T15:46:00",
+      "text": "Finalize a preparação da pauta da reunião, inserindo os tópicos de NPS, multicanal e ajustes de webhook, e confirme se há material adicional a ser revisado."
+    },
+    {
+      "messageId": "CAL014-0173",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-09T09:37:00",
+      "text": "Precisamos analisar o impacto financeiro dos feedbacks coletados; por favor, consolide os valores de churn estimado por segmento e apresente em tabela CSV."
+    },
+    {
+      "messageId": "CAL014-0174",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-09T09:49:00",
+      "text": "Além da análise financeira, solicito que inclua a variação percentual comparada ao mês anterior para cada segmento de cliente."
+    },
+    {
+      "messageId": "CAL014-0175",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-09T10:20:00",
+      "text": "Confirme se todos os contratos de consentimento pendentes foram assinados; caso contrário, indique os clientes que ainda não completaram o processo."
+    },
+    {
+      "messageId": "CAL014-0176",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-09T12:41:00",
+      "text": "Com base nos dados de consentimento, gere uma lista de prioridades para o envio de lembretes segmentados, considerando a data de último contato."
+    },
+    {
+      "messageId": "CAL014-0177",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-09T14:22:00",
+      "text": "Preciso que você agende o disparo da campanha multicanal para o início de 2026‑06‑07, garantindo que os filtros de segmentação estejam aplicados corretamente."
+    },
+    {
+      "messageId": "CAL014-0178",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-09T14:45:00",
+      "text": "Verifique se há conflitos de horário entre a campanha planejada e a manutenção de servidores programada para 2026‑06‑08; caso haja, sugira ajuste de horário."
+    },
+    {
+      "messageId": "CAL014-0179",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-09T17:29:00",
+      "text": "Por fim, envie um resumo executivo das ações definidas hoje para que eu possa revisar antes da reunião de encerramento da semana."
+    },
+    {
+      "messageId": "CAL014-0187",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-11T08:39:00",
+      "text": "Revisitei a estratégia de lembrete segmentado; preciso que você ajuste o modelo de priorização com base nas últimas interações de suporte registradas."
+    },
+    {
+      "messageId": "CAL014-0188",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-11T09:24:00",
+      "text": "Atualize a lista de clientes que ainda não assinaram os termos de consentimento, incluindo o contato telefônico mais recente para cada um."
+    },
+    {
+      "messageId": "CAL014-0189",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-11T11:12:00",
+      "text": "Confirme se a assinatura eletrônica foi integrada ao fluxo de onboarding para novos clientes a partir de 2026‑06‑01."
+    },
+    {
+      "messageId": "CAL014-0190",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-11T11:43:00",
+      "text": "Solicito a geração de um relatório de NPS final, incorporando as métricas de churn que foram consolidadas ontem, e formatado em PDF para distribuição interna."
+    },
+    {
+      "messageId": "CAL014-0191",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-11T13:29:00",
+      "text": "Verifique se há divergências entre o relatório de NPS e os indicadores de satisfação coletados nas pesquisas de CSAT; caso existam, destaque-as para revisão."
+    },
+    {
+      "messageId": "CAL014-0192",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-11T13:59:00",
+      "text": "Preciso que você programe uma reunião de revisão de indicadores para a próxima terça‑feira, enviando convites a todos os stakeholders relevantes."
+    },
+    {
+      "messageId": "CAL014-0193",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-11T15:39:00",
+      "text": "Adicionalmente, inclua na agenda a discussão sobre a implementação de um webhook de notificação em tempo real para alertas críticos de SLA."
+    },
+    {
+      "messageId": "CAL014-0194",
+      "userId": "CAL014",
+      "userName": "Colaborador CAL014",
+      "createdAt": "2026-06-11T16:01:00",
+      "text": "Por fim, confirme se a campanha multicanal iniciada ontem está gerando os volumes de engajamento esperados, apresentando métricas de abertura e cliques."
+    }
+  ],
+  "review_alert_message_ids": []
+}

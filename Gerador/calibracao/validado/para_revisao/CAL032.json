@@ -1,0 +1,422 @@
+{
+  "userId": "CAL032",
+  "dates": [
+    "2026-05-05",
+    "2026-05-12",
+    "2026-05-22",
+    "2026-05-26",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-08",
+    "2026-06-09"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL032-0007",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-05T10:19:00",
+      "text": "Acabei de receber um novo chamado #4530, parece ser um problema de permissão no módulo de tickets. Pode listar as regras de ACL atuais?"
+    },
+    {
+      "messageId": "CAL032-0008",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-05T10:20:00",
+      "text": "Vi a lista, mas notei que falta a regra para o grupo \"Suporte Nível 2\". Inclui essa regra e me confirma?"
+    },
+    {
+      "messageId": "CAL032-0009",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-05T12:39:00",
+      "text": "Pronto, regra adicionada. Agora preciso que você verifique se o usuário j.silva tem a permissão correta após a atualização."
+    },
+    {
+      "messageId": "CAL032-0010",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-05T15:27:00",
+      "text": "Tudo certo, podemos seguir para a atualização do pacote de correção que será deploy amanhã."
+    },
+    {
+      "messageId": "CAL032-0033",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-12T09:05:00",
+      "text": "Sobre o rollback, já tenho o script de revert, só preciso que ele rode em sequência com o backup de ontem."
+    },
+    {
+      "messageId": "CAL032-0034",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-12T09:37:00",
+      "text": "Pode criar um resumo das dependências que o módulo de SLA tem com outros serviços? Quero confirmar se o deploy pode impactar algo mais."
+    },
+    {
+      "messageId": "CAL032-0035",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-12T09:53:00",
+      "text": "Encontrei uma inconsistência nos relatórios de tempo médio; o cálculo parece ignorar tickets fechados fora do horário comercial."
+    },
+    {
+      "messageId": "CAL032-0036",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-12T12:50:00",
+      "text": "Preciso de um ajuste no query: filtrar por status != 'cancelado' antes de agrupar por prioridade."
+    },
+    {
+      "messageId": "CAL032-0037",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-12T16:38:00",
+      "text": "Depois de ajustar, testa novamente com o conjunto de dados da semana passada e me diz se o SLA ficou dentro da meta de 95%."
+    },
+    {
+      "messageId": "CAL032-0038",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-12T17:00:00",
+      "text": "Ah, e lembra de atualizar a assinatura digital nos PDFs gerados; o certificado expirou ontem."
+    },
+    {
+      "messageId": "CAL032-0039",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-12T17:24:00",
+      "text": "Por fim, gera um pequeno script para enviar um email automático ao time de QA quando o deploy entrar em fase de teste."
+    },
+    {
+      "messageId": "CAL032-0076",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-22T10:10:00",
+      "text": "Revisamos os mocks com QA e eles aprovaram, porém ainda falta validar a exportação no Power BI; pode me orientar como fazer a importação correta?"
+    },
+    {
+      "messageId": "CAL032-0077",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-22T10:44:00",
+      "text": "A sugestão de usar a função \"Get Data\" não resolveu, o Power BI ainda não reconhece o delimitador ponto e vírgula; tem outra alternativa?"
+    },
+    {
+      "messageId": "CAL032-0078",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-22T13:09:00",
+      "text": "Além disso, preciso que o script inclua um cabeçalho padrão com codificação explícita, para evitar esse tipo de problema."
+    },
+    {
+      "messageId": "CAL032-0079",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-22T14:10:00",
+      "text": "Se for preciso, podemos gerar um pequeno wrapper em Python para converter o CSV antes da importação."
+    },
+    {
+      "messageId": "CAL032-0080",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-22T15:52:00",
+      "text": "Assim que tiver a solução, vou atualizar o ticket de deploy e fechar com os logs anexos."
+    },
+    {
+      "messageId": "CAL032-0081",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-22T16:58:00",
+      "text": "Confirmado, assim que a validação estiver ok eu dou o OK final para o release."
+    },
+    {
+      "messageId": "CAL032-0089",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-26T10:58:00",
+      "text": "Acabei de testar o script com o delimitador ; e ainda vejo registros nulos aparecendo; tem como ajustar a função de tratamento?"
+    },
+    {
+      "messageId": "CAL032-0090",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-26T13:28:00",
+      "text": "O resumo de chamadas falhas ficou muito grande, poderia limitar a 20 linhas mais relevantes?"
+    },
+    {
+      "messageId": "CAL032-0091",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-26T15:18:00",
+      "text": "Os filtros de região do SLA precisam estar no formato ISO‑8601; você pode converter antes de aplicar?"
+    },
+    {
+      "messageId": "CAL032-0092",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-26T17:15:00",
+      "text": "No Power BI a coluna de data está vindo como texto; preciso de um passo de transformação para datetime."
+    },
+    {
+      "messageId": "CAL032-0093",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-26T17:31:00",
+      "text": "Sobre o deploy, o time de infra pediu para confirmar se todos os mocks de API foram validados; já finalizei?"
+    },
+    {
+      "messageId": "CAL032-0094",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-05-26T17:58:00",
+      "text": "Se houver algum bloqueio, avisa pra eu abrir o ticket de suporte imediatamente."
+    },
+    {
+      "messageId": "CAL032-0135",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T08:06:00",
+      "text": "A revisão de código de ontem foi aprovada, porém o assistente sugeriu mudar a lógica de fallback para nulos, o que não era o objetivo."
+    },
+    {
+      "messageId": "CAL032-0136",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T09:44:00",
+      "text": "Ajustei o fallback conforme o plano original, mas ainda preciso confirmar se os relatórios exibem valores corretos agora."
+    },
+    {
+      "messageId": "CAL032-0137",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T10:12:00",
+      "text": "O assistente interpretou incorretamente a solicitação e mudou a regra de filtragem regional para excluir a região Norte; preciso que mantenha todas as regiões."
+    },
+    {
+      "messageId": "CAL032-0138",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T10:52:00",
+      "text": "Reverifique o filtro regional e garanta que ele inclua Norte, Sul, Leste e Oeste."
+    },
+    {
+      "messageId": "CAL032-0139",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T11:14:00",
+      "text": "Sobre os alertas automáticos, já configurei a frequência, mas o assistente ainda não mostrou o trecho de código que mencionei anteriormente."
+    },
+    {
+      "messageId": "CAL032-0140",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T11:26:00",
+      "text": "Preciso que o log detalhado do endpoint /update seja habilitado apenas em modo debug, não em produção."
+    },
+    {
+      "messageId": "CAL032-0141",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T14:42:00",
+      "text": "O CSV exportado agora tem as datas corretas, mas o separador ainda está como vírgula; altere para tabulação como definido."
+    },
+    {
+      "messageId": "CAL032-0142",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T14:46:00",
+      "text": "Por favor, gere novamente o resumo de falhas incluindo incidentes de nível médio e crítico, e exporte em CSV para revisão."
+    },
+    {
+      "messageId": "CAL032-0143",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T15:34:00",
+      "text": "Também preciso que o assistente agende a reunião de deploy para sexta às 10h, confirmando a presença de todos os stakeholders."
+    },
+    {
+      "messageId": "CAL032-0144",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-03T17:31:00",
+      "text": "Finalmente, revise a checklist de aprovação e indique quais itens ainda precisam de assinatura."
+    },
+    {
+      "messageId": "CAL032-0145",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-04T09:56:00",
+      "text": "A reunião de deploy foi confirmada para sexta às 10h, mas preciso garantir que o ambiente de produção esteja com a versão correta antes do rollout."
+    },
+    {
+      "messageId": "CAL032-0146",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-04T10:17:00",
+      "text": "Verifiquei o log do endpoint /update; ainda vejo mensagens de erro intermitente, preciso de mais detalhes para isolar o problema."
+    },
+    {
+      "messageId": "CAL032-0147",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-04T11:04:00",
+      "text": "Sobre os alertas, o assistente enviou a configuração completa, mas preciso apenas da parte que trata da frequência, pode filtrar?"
+    },
+    {
+      "messageId": "CAL032-0148",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-04T13:38:00",
+      "text": "Consegui validar o CSV com tabulação; agora preciso que o assistente compare o resultado com a versão anterior para identificar diferenças."
+    },
+    {
+      "messageId": "CAL032-0149",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-04T14:57:00",
+      "text": "O resumo de falhas ficou bom, porém falta incluir a contagem total de incidentes; adicione esse campo ao relatório final."
+    },
+    {
+      "messageId": "CAL032-0150",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-04T15:28:00",
+      "text": "Ainda não recebi a aprovação final do deploy; poderia gerar um lembrete automático para o gestor responsável?"
+    },
+    {
+      "messageId": "CAL032-0151",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-04T16:53:00",
+      "text": "Preciso que o assistente verifique se há dependências pendentes que possam impactar o rollout nesta sexta."
+    },
+    {
+      "messageId": "CAL032-0152",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-04T17:00:00",
+      "text": "A documentação de release está pronta, só falta inserir o número do build gerado hoje; pode atualizar?"
+    },
+    {
+      "messageId": "CAL032-0153",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-04T17:28:00",
+      "text": "Por fim, confirme se o fallback de nulos está ativo em todos os módulos críticos do sistema."
+    },
+    {
+      "messageId": "CAL032-0164",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-08T08:12:00",
+      "text": "Boa tarde, preciso gerar o CSV dos tickets filtrados por região Norte e status 'em andamento', usando tabulação e incluindo a coluna de tempo de resposta médio."
+    },
+    {
+      "messageId": "CAL032-0165",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-08T08:29:00",
+      "text": "Na verdade, o arquivo que você gerou tem a coluna de prioridade ao invés da de tempo de resposta; poderia trocar isso?"
+    },
+    {
+      "messageId": "CAL032-0166",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-08T09:09:00",
+      "text": "Ok, ajusta aí e me devolve o link para download."
+    },
+    {
+      "messageId": "CAL032-0167",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-08T09:39:00",
+      "text": "Recebi o arquivo, mas notei que ainda tem linhas vazias no final; poderia remover essas linhas antes de exportar?"
+    },
+    {
+      "messageId": "CAL032-0168",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-08T09:44:00",
+      "text": "Legal, já está melhor. Agora preciso que o script rode automaticamente às 2 h da manhã; dá pra agendar isso?"
+    },
+    {
+      "messageId": "CAL032-0169",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-08T13:47:00",
+      "text": "Confirma se a agenda foi criada e se o log vai registrar eventuais falhas."
+    },
+    {
+      "messageId": "CAL032-0170",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-08T13:50:00",
+      "text": "Outra coisa, o endpoint /update ainda está em debug; garante que ele vai ficar em production sem impactar?"
+    },
+    {
+      "messageId": "CAL032-0171",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-08T17:33:00",
+      "text": "Só pra fechar, me avisa quando o deploy for aprovado e a documentação estiver assinada."
+    },
+    {
+      "messageId": "CAL032-0172",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-09T08:12:00",
+      "text": "Bom dia, acabei de validar os filtros regionais e tudo parece correto, mas o relatório de SLA ainda mostra valores discrepantes para a região Sul."
+    },
+    {
+      "messageId": "CAL032-0173",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-09T10:43:00",
+      "text": "Pode checar se o cálculo está considerando os tickets fechados fora do horário comercial?"
+    },
+    {
+      "messageId": "CAL032-0174",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-09T11:58:00",
+      "text": "Se houver necessidade, ajuste a lógica para excluir esses casos antes de calcular a média."
+    },
+    {
+      "messageId": "CAL032-0175",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-09T12:40:00",
+      "text": "Depois de ajustar, gera novamente o CSV e me envia o link."
+    },
+    {
+      "messageId": "CAL032-0176",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-09T13:17:00",
+      "text": "Também preciso que o alerta automático de 15 min inclua o ID do ticket na notificação, pode atualizar?"
+    },
+    {
+      "messageId": "CAL032-0177",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-09T13:18:00",
+      "text": "Teste o alerta criando um ticket de teste e veja se o ID vem na mensagem."
+    },
+    {
+      "messageId": "CAL032-0178",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-09T13:25:00",
+      "text": "Os testes ficaram bons, só falta validar se o alerta funciona em produção nas próximas 24 h."
+    },
+    {
+      "messageId": "CAL032-0179",
+      "userId": "CAL032",
+      "userName": "Colaborador CAL032",
+      "createdAt": "2026-06-09T17:21:00",
+      "text": "Deixa registrado que o endpoint /update está sem erros recorrentes, mas ainda em debug; vamos planejar a transição."
+    }
+  ],
+  "review_alert_message_ids": []
+}

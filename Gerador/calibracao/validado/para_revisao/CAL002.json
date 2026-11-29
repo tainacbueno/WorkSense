@@ -1,0 +1,1438 @@
+{
+  "userId": "CAL002",
+  "dates": [
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-25",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL002-0001",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-04T08:42:00",
+      "text": "Bom dia, preciso obter o número de protocolo da solicitação X12345 para consultar o histórico de atendimento do cliente João Silva."
+    },
+    {
+      "messageId": "CAL002-0002",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-04T12:11:00",
+      "text": "A sugestão apresentada não esclareceu a dúvida sobre a localização do campo de protocolo; poderia indicar precisamente onde encontrá‑lo na interface?"
+    },
+    {
+      "messageId": "CAL002-0003",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-04T14:28:00",
+      "text": "Entendo, então verificarei se o cliente já recebeu resposta padrão. Caso não, preciso que o assistente gere um modelo de e‑mail de follow‑up com tom conciliador."
+    },
+    {
+      "messageId": "CAL002-0004",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-04T14:44:00",
+      "text": "Confirmo que o cliente ainda não recebeu retorno; a prioridade deve ser alta, pois há SLA de 24h. Poderia listar as etapas pendentes para esse caso?"
+    },
+    {
+      "messageId": "CAL002-0005",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-04T15:04:00",
+      "text": "Além disso, gostaria de saber se há registro de tentativas de contato anteriores que eu possa incluir na resposta ao cliente."
+    },
+    {
+      "messageId": "CAL002-0006",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-04T15:49:00",
+      "text": "Agradeço a lista de etapas; observo que a etapa de validação de dados está marcada como concluída, porém não há indicação de quem a realizou. Poderia detalhar o responsável?"
+    },
+    {
+      "messageId": "CAL002-0007",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-04T16:01:00",
+      "text": "Com base nas informações, planejo encaminhar o caso ao time de suporte técnico. Preciso do contato direto do responsável pela fila de incidentes críticos."
+    },
+    {
+      "messageId": "CAL002-0008",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-04T16:06:00",
+      "text": "Confirmado o contato, gostaria de agendar a transferência da solicitação para às 14h00, considerando a carga de trabalho da equipe. O assistente pode registrar esse agendamento?"
+    },
+    {
+      "messageId": "CAL002-0009",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-04T17:17:00",
+      "text": "Por fim, solicito a geração de um relatório resumido das interações com o cliente nos últimos três dias para anexar ao ticket."
+    },
+    {
+      "messageId": "CAL002-0010",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-05T11:08:00",
+      "text": "Bom dia, verifiquei que o cliente Maria Oliveira abriu uma nova demanda referente ao erro 502 no portal de pagamentos; preciso confirmar se há manutenção programada que explique a instabilidade."
+    },
+    {
+      "messageId": "CAL002-0011",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-05T12:34:00",
+      "text": "A manutenção programada não foi encontrada nos logs; poderia cruzar com a agenda de deploys da equipe de infraestrutura para o período das 10h às 12h?"
+    },
+    {
+      "messageId": "CAL002-0012",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-05T12:45:00",
+      "text": "Após cruzamento, identifiquei que houve um deploy de atualização de API às 11h30. Preciso saber se essa alteração inclui alterações nos códigos de resposta HTTP que justifiquem o erro 502."
+    },
+    {
+      "messageId": "CAL002-0013",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-05T13:15:00",
+      "text": "Caso a atualização seja a causa, solicito a abertura de um incidente interno para correção urgente e a comunicação ao cliente com prazo estimado de resolução."
+    },
+    {
+      "messageId": "CAL002-0014",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-05T17:15:00",
+      "text": "Além disso, preciso que o assistente elabore um comunicado técnico resumido, destacando que a falha está sendo tratada e que não há impacto nas demais funcionalidades."
+    },
+    {
+      "messageId": "CAL002-0015",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-05T17:18:00",
+      "text": "Por fim, registro que a prioridade deste caso deve ser alta, visto que afeta transações financeiras; aguardo a confirmação de abertura do incidente."
+    },
+    {
+      "messageId": "CAL002-0016",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-06T11:36:00",
+      "text": "Bom dia, revisitei o caso do cliente Pedro Santos, que solicitou a reativação de conta desativada por inatividade; o cliente já enviou a documentação necessária."
+    },
+    {
+      "messageId": "CAL002-0017",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-06T11:39:00",
+      "text": "Preciso confirmar se a documentação foi validada e se a conta pode ser reativada imediatamente; caso haja restrição, indique quais são as pendências restantes."
+    },
+    {
+      "messageId": "CAL002-0018",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-06T12:18:00",
+      "text": "A solicitação de informação já foi fornecida anteriormente; poderia consultar o registro de validação e confirmar o status sem solicitar novamente os mesmos dados?"
+    },
+    {
+      "messageId": "CAL002-0019",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-06T12:48:00",
+      "text": "Considerando que a conta está apta à reativação, solicito a geração de um comunicado de confirmação para o cliente, incluindo instruções de login seguro."
+    },
+    {
+      "messageId": "CAL002-0020",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-06T13:38:00",
+      "text": "Além disso, gostaria de registrar a conclusão deste caso como resolvido e atualizar o KPI de tempo médio de resposta."
+    },
+    {
+      "messageId": "CAL002-0021",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T08:46:00",
+      "text": "Bom dia, identifiquei que há cinco tickets em aberto relacionados a falhas de integração com o sistema legado; preciso priorizar aqueles que impactam clientes premium."
+    },
+    {
+      "messageId": "CAL002-0022",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T08:49:00",
+      "text": "Para isso, preciso da lista de tickets classificados como alta prioridade e vinculados a clientes premium, com status atual e responsável designado."
+    },
+    {
+      "messageId": "CAL002-0023",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T11:48:00",
+      "text": "Com base na lista, pretendo reatribuir o ticket 78901 ao analista Carlos Mendes, pois ele possui experiência com integrações críticas; poderia atualizar a atribuição?"
+    },
+    {
+      "messageId": "CAL002-0024",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T12:15:00",
+      "text": "Confirmada a reatribuição, solicito que o assistente agende uma reunião de acompanhamento às 15h30 de hoje com a equipe de desenvolvimento para revisar os bloqueios técnicos."
+    },
+    {
+      "messageId": "CAL002-0025",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T12:31:00",
+      "text": "Além da reunião, preciso que seja gerado um resumo dos principais pontos de bloqueio já identificados, para facilitar a discussão."
+    },
+    {
+      "messageId": "CAL002-0026",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T14:39:00",
+      "text": "Observando que o cliente Alpha relatou atraso na entrega de relatório, preciso verificar se há dependência de algum dos tickets em aberto que justifique o atraso."
+    },
+    {
+      "messageId": "CAL002-0027",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T14:53:00",
+      "text": "Caso haja dependência, solicito a comunicação ao cliente Alpha informando o prazo revisado, mantendo a transparência sobre o status dos tickets vinculados."
+    },
+    {
+      "messageId": "CAL002-0028",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T16:23:00",
+      "text": "Também gostaria de saber se há atualizações de versão do módulo de integração que possam ser implantadas para mitigar futuros incidentes."
+    },
+    {
+      "messageId": "CAL002-0029",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T17:03:00",
+      "text": "Se houver atualização, preciso do plano de rollout, incluindo datas, responsáveis e critérios de validação antes da produção."
+    },
+    {
+      "messageId": "CAL002-0030",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-07T17:23:00",
+      "text": "Por fim, registre que o KPI de tempo de resolução deve ser monitorado diariamente nesta semana, e solicito a geração de um dashboard resumido para acompanhamento."
+    },
+    {
+      "messageId": "CAL002-0031",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-08T11:56:00",
+      "text": "Bom dia, revisitei o caso da cliente Carla Mendes, que reportou dificuldades ao acessar a área de documentos; a solução proposta anteriormente não resolveu o problema."
+    },
+    {
+      "messageId": "CAL002-0032",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-08T12:02:00",
+      "text": "A resposta fornecida continha detalhes excessivos sobre a arquitetura do sistema, o que não era necessário; poderia resumir a orientação focando apenas nos passos de verificação de permissões e cache?"
+    },
+    {
+      "messageId": "CAL002-0033",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-08T17:12:00",
+      "text": "Além do resumo, preciso que o assistente verifique se há registros recentes de alteração de perfil que possam ter revogado o acesso da cliente."
+    },
+    {
+      "messageId": "CAL002-0034",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-08T17:30:00",
+      "text": "Caso a alteração seja confirmada, solicito a restauração imediata das permissões corretas e a notificação ao cliente com instruções de teste."
+    },
+    {
+      "messageId": "CAL002-0035",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-08T17:44:00",
+      "text": "Encerrando, registre que o caso está em fase de monitoramento e que devo confirmar a resolução com a cliente até o final do dia."
+    },
+    {
+      "messageId": "CAL002-0036",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-11T08:49:00",
+      "text": "Bom dia, preciso confirmar se a integração da API de pagamentos foi validada após a última atualização de segurança; o relatório indica que ainda não há registro de teste concluído."
+    },
+    {
+      "messageId": "CAL002-0037",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-11T11:00:00",
+      "text": "A sugestão anterior de usar o endpoint de teste não atendeu à necessidade, pois o problema persiste ao consultar o status da transação; preciso de outra abordagem para diagnosticar o erro 502 que ainda não foi aberto."
+    },
+    {
+      "messageId": "CAL002-0038",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-11T11:19:00",
+      "text": "Além disso, o caso da cliente Carla Mendes permanece sem solução; poderia indicar se há alguma movimentação recente no ticket que eu deva comunicar ao cliente?"
+    },
+    {
+      "messageId": "CAL002-0039",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-11T15:52:00",
+      "text": "Por fim, solicito orientação sobre a documentação de reativação de conta que deve ser validada antes de enviar ao cliente, especialmente quanto aos campos obrigatórios de compliance."
+    },
+    {
+      "messageId": "CAL002-0040",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-12T11:17:00",
+      "text": "Continuando a revisão das integrações críticas, preciso que o assistente verifique se o log de auditoria da última mudança está disponível no ambiente de homologação."
+    },
+    {
+      "messageId": "CAL002-0041",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-12T11:40:00",
+      "text": "Também gostaria de saber se há alguma atualização na agenda da reunião de desenvolvimento; o convite ainda não foi aceito pelos participantes de backend."
+    },
+    {
+      "messageId": "CAL002-0042",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-12T15:10:00",
+      "text": "Sobre o monitoramento do caso da Carla Mendes, foi registrado um novo comentário interno que preciso incluir no histórico; pode me indicar como anexar essa nota ao ticket?"
+    },
+    {
+      "messageId": "CAL002-0043",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-12T15:53:00",
+      "text": "Por fim, confirmo que os tickets de alta prioridade foram reatribuídos, mas preciso de confirmação de que o responsável recebeu a notificação de transferência."
+    },
+    {
+      "messageId": "CAL002-0044",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-13T12:46:00",
+      "text": "Retomando a análise do erro 502, preciso que o assistente verifique se o alerta de abertura de incidente já foi disparado no sistema de monitoramento, pois não localizei registro recente."
+    },
+    {
+      "messageId": "CAL002-0045",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-13T13:55:00",
+      "text": "Caso ainda não tenha sido aberto, solicito orientação passo a passo para registrar o incidente com prioridade alta, incluindo campos de descrição e impacto ao cliente."
+    },
+    {
+      "messageId": "CAL002-0046",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-13T16:30:00",
+      "text": "A resposta anterior solicita novamente o número do ticket que já foi informado na mensagem anterior; reitero que o ticket em questão é 45219, referente ao erro 502 mencionado."
+    },
+    {
+      "messageId": "CAL002-0047",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-13T17:34:00",
+      "text": "Além disso, preciso confirmar se a validação da documentação de reativação de conta pode ser concluída hoje, considerando que a equipe de compliance ainda não revisou o último anexo enviado."
+    },
+    {
+      "messageId": "CAL002-0048",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-14T08:13:00",
+      "text": "Bom dia, gostaria de saber se há alguma atualização sobre as permissões de acesso que foram solicitadas para a conta do usuário interno; o pedido foi encaminhado ontem."
+    },
+    {
+      "messageId": "CAL002-0049",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-14T08:35:00",
+      "text": "Em relação ao caso da cliente Carla Mendes, recebi retorno da equipe de suporte indicando que o problema está relacionado à sincronização de dados; preciso de um plano de ação para resolver essa dependência."
+    },
+    {
+      "messageId": "CAL002-0050",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-14T10:14:00",
+      "text": "Sobre a integração de pagamentos, o teste de sandbox apresentou falha ao gerar token; poderia sugerir logs específicos a serem analisados para identificar a origem?"
+    },
+    {
+      "messageId": "CAL002-0051",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-14T10:53:00",
+      "text": "Também preciso confirmar se a reunião de desenvolvimento foi reprogramada para a próxima semana, pois o convite original conflita com outro compromisso de sprint."
+    },
+    {
+      "messageId": "CAL002-0052",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-14T11:40:00",
+      "text": "A sugestão anterior de revisar a configuração de firewall não solucionou a falha de token; talvez seja necessário validar as credenciais de API novamente."
+    },
+    {
+      "messageId": "CAL002-0053",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-14T12:06:00",
+      "text": "Quanto ao incidente 502, ainda não obtive confirmação de abertura; poderia verificar se há algum bloqueio interno que impede o registro automático?"
+    },
+    {
+      "messageId": "CAL002-0054",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-14T14:21:00",
+      "text": "A equipe de compliance enviou uma observação sobre o campo de consentimento na documentação de reativação; preciso saber como atualizar o modelo para atender ao requisito."
+    },
+    {
+      "messageId": "CAL002-0055",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-14T15:15:00",
+      "text": "Reitero a necessidade de validar as permissões de acesso antes do fim do dia, pois a equipe de suporte dependerá delas para concluir o diagnóstico da sincronização."
+    },
+    {
+      "messageId": "CAL002-0056",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-14T17:40:00",
+      "text": "Por fim, solicito um resumo das ações pendentes listadas hoje para garantir que nenhuma tarefa crítica seja perdida até o próximo turno."
+    },
+    {
+      "messageId": "CAL002-0057",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T08:45:00",
+      "text": "Bom dia, preciso atualizar o status do ticket 45219 com a última informação da equipe de suporte; a mudança deve refletir a solução parcial encontrada ontem."
+    },
+    {
+      "messageId": "CAL002-0058",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T10:55:00",
+      "text": "A interpretação anterior do meu pedido parece ter confundido a prioridade da atualização de documentação; reitero que a revisão deve ser concluída hoje, não adiada para a próxima semana."
+    },
+    {
+      "messageId": "CAL002-0059",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T11:45:00",
+      "text": "Sobre o incidente 502, o assistente sugeriu abrir um novo ticket, porém já temos um aberto com número 98765; preciso apenas da confirmação de sua progressão."
+    },
+    {
+      "messageId": "CAL002-0060",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T12:02:00",
+      "text": "Ainda aguardamos a liberação das permissões de acesso solicitadas na quarta-feira; poderia verificar se há algum impedimento administrativo que ainda não foi resolvido?"
+    },
+    {
+      "messageId": "CAL002-0061",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T12:49:00",
+      "text": "Em relação à integração de pagamentos, o teste de produção está novamente falhando ao validar o callback; preciso de orientação sobre ajustes na URL de retorno."
+    },
+    {
+      "messageId": "CAL002-0062",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T13:37:00",
+      "text": "A reunião de desenvolvimento foi confirmada para segunda-feira às 10h; preciso que o assistente envie lembrete aos participantes com a agenda atualizada."
+    },
+    {
+      "messageId": "CAL002-0063",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T15:15:00",
+      "text": "Quanto ao caso da cliente Carla Mendes, o cliente solicitou um prazo de resolução até sexta-feira; preciso que eu tenha um plano de comunicação claro para gerenciar as expectativas."
+    },
+    {
+      "messageId": "CAL002-0064",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T15:29:00",
+      "text": "A documentação de reativação de conta recebeu aprovação preliminar; preciso saber quais são os próximos passos para publicar a versão final no portal interno."
+    },
+    {
+      "messageId": "CAL002-0065",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T17:42:00",
+      "text": "Ainda não recebi feedback sobre a validação das credenciais de API; poderia solicitar ao time de segurança uma resposta até o final do dia?"
+    },
+    {
+      "messageId": "CAL002-0066",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-15T17:58:00",
+      "text": "Por fim, resumo as ações: monitorar incidente 502, concluir integração de pagamentos, finalizar permissões de acesso, comunicar cliente Carla e publicar documentação. Confirmo que esses itens permanecem em andamento."
+    },
+    {
+      "messageId": "CAL002-0067",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-18T09:30:00",
+      "text": "Bom dia, preciso confirmar o status do incidente 502 que ainda está em monitoramento e, se possível, obter o último registro de atualização para comunicar ao cliente afetado."
+    },
+    {
+      "messageId": "CAL002-0068",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-18T09:54:00",
+      "text": "Agradeço a informação, porém o detalhamento excedeu o necessário; poderia resumir apenas o tempo estimado de resolução?"
+    },
+    {
+      "messageId": "CAL002-0069",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-18T10:18:00",
+      "text": "Entendo, agora preciso encaminhar a ocorrência de falha na integração de pagamentos para a equipe de desenvolvimento, com a prioridade alta indicada na última reunião."
+    },
+    {
+      "messageId": "CAL002-0070",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-18T11:58:00",
+      "text": "Confirmado, a equipe recebeu a solicitação. Gostaria de saber se há algum impedimento para avançar com a validação das permissões de acesso dos novos usuários."
+    },
+    {
+      "messageId": "CAL002-0071",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-18T14:33:00",
+      "text": "A validação foi iniciada, porém identifiquei que alguns perfis ainda não apresentam os níveis corretos; preciso de orientação sobre a política de herança de papéis."
+    },
+    {
+      "messageId": "CAL002-0072",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-18T15:08:00",
+      "text": "Obrigado pela orientação. Também preciso atualizar a cliente Carla Mendes sobre o prazo até sexta‑feira; poderia gerar um resumo executivo para enviar por e‑mail?"
+    },
+    {
+      "messageId": "CAL002-0073",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-18T15:18:00",
+      "text": "Resumo pronto, envio em anexo. Aproveito para solicitar a publicação da documentação de reativação de conta, que ainda está pendente na intranet."
+    },
+    {
+      "messageId": "CAL002-0074",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-18T16:00:00",
+      "text": "A publicação foi agendada para amanhã. Por fim, confirmo a presença na reunião de desenvolvimento da próxima segunda‑feira e solicito a pauta finalizada."
+    },
+    {
+      "messageId": "CAL002-0075",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-18T16:55:00",
+      "text": "Aguardo a pauta e, caso haja alguma alteração de horário, por favor me avise imediatamente."
+    },
+    {
+      "messageId": "CAL002-0076",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-19T09:00:00",
+      "text": "Iniciei a revisão dos logs do incidente 502; encontrei duas ocorrências novas que podem estar correlacionadas ao problema de pagamento."
+    },
+    {
+      "messageId": "CAL002-0077",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-19T10:46:00",
+      "text": "Preciso que o assistente extraia os eventos críticos dos últimos 48 horas para facilitar a análise conjunta com a equipe de suporte."
+    },
+    {
+      "messageId": "CAL002-0078",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-19T12:22:00",
+      "text": "Os eventos foram listados, mas notei que falta o identificador da transação falha; poderia incluir esse campo na exportação?"
+    },
+    {
+      "messageId": "CAL002-0079",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-19T16:33:00",
+      "text": "Com o identificador incluído, estou pronto para abrir o ticket de correção de integração junto ao time de backend."
+    },
+    {
+      "messageId": "CAL002-0080",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-19T17:18:00",
+      "text": "Por favor, registre o ticket com prioridade crítica e informe o prazo estimado de deploy para a correção, considerando a janela de manutenção da sexta‑feira."
+    },
+    {
+      "messageId": "CAL002-0081",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-20T08:41:00",
+      "text": "A equipe de backend retornou indicando que a correção está em fase de testes; preciso saber se há dependências pendentes para o release."
+    },
+    {
+      "messageId": "CAL002-0082",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-20T09:43:00",
+      "text": "Não foram identificadas dependências adicionais, porém solicito ao assistente uma checklist de validação pós‑deploy para evitar regressões."
+    },
+    {
+      "messageId": "CAL002-0083",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-20T13:29:00",
+      "text": "A checklist já foi fornecida anteriormente; poderia reutilizar a mesma lista ao invés de gerar nova?"
+    },
+    {
+      "messageId": "CAL002-0084",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-20T13:45:00",
+      "text": "Entendido, utilizarei a checklist existente. Enquanto isso, preciso atualizar a cliente Carla Mendes sobre o status da correção, enfatizando o prazo de sexta‑feira."
+    },
+    {
+      "messageId": "CAL002-0085",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-20T16:34:00",
+      "text": "A atualização foi enviada; aguardo confirmação de recebimento antes de avançar para a publicação da documentação de reativação."
+    },
+    {
+      "messageId": "CAL002-0086",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-21T11:42:00",
+      "text": "Recebi feedback de que a cliente Carla Mendes não visualizou o e‑mail; poderia verificar se há bloqueio de entrega ou filtro de spam?"
+    },
+    {
+      "messageId": "CAL002-0087",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-21T14:34:00",
+      "text": "A análise mostrou que o e‑mail foi entregue, porém a caixa de entrada está configurada para agrupar mensagens de sistema; sugiro reenviar com assunto diferenciado."
+    },
+    {
+      "messageId": "CAL002-0088",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-21T14:38:00",
+      "text": "Assunto alterado e e‑mail reenviado. Paralelamente, preciso avançar com a validação das permissões de acesso que ainda apresenta inconsistências em alguns perfis."
+    },
+    {
+      "messageId": "CAL002-0089",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-21T15:47:00",
+      "text": "Para as inconsistências, preciso de um comparativo entre a configuração atual e a política de segurança oficial, a fim de identificar desvios."
+    },
+    {
+      "messageId": "CAL002-0090",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-21T15:50:00",
+      "text": "Comparativo pronto, identifiquei três perfis com excesso de privilégios. Solicito a remoção desses privilégios e a documentação das alterações."
+    },
+    {
+      "messageId": "CAL002-0091",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-21T16:00:00",
+      "text": "A remoção foi solicitada ao time de identidade; aguardo confirmação antes de encerrar a atividade de validação de permissões."
+    },
+    {
+      "messageId": "CAL002-0092",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-22T08:13:00",
+      "text": "O assistente sugeriu atualizar a documentação de reativação de conta usando o modelo padrão; porém, a sugestão não resolve a necessidade de incluir o novo fluxo de verificação de identidade."
+    },
+    {
+      "messageId": "CAL002-0093",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-22T08:40:00",
+      "text": "A proposta apresentada não atendeu à inclusão requerida; preciso que o assistente incorpore a etapa de verificação biométrica ao documento antes da publicação."
+    },
+    {
+      "messageId": "CAL002-0094",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-22T10:48:00",
+      "text": "Com a nova etapa incluída, solicito revisão final da documentação para garantir conformidade com a política de segurança atualizada."
+    },
+    {
+      "messageId": "CAL002-0095",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-22T11:13:00",
+      "text": "A revisão está em andamento; enquanto isso, preciso confirmar se o incidente 502 ainda apresenta novas ocorrências após a última verificação."
+    },
+    {
+      "messageId": "CAL002-0096",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-22T13:33:00",
+      "text": "Não foram detectadas novas ocorrências; portanto, o incidente pode ser considerado estabilizado, porém permanecemos em observação até o fim do dia."
+    },
+    {
+      "messageId": "CAL002-0097",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-22T15:50:00",
+      "text": "Também preciso confirmar a data de entrega da correção de integração de pagamentos para alinhar com o cliente afetado."
+    },
+    {
+      "messageId": "CAL002-0098",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-22T15:58:00",
+      "text": "A correção está programada para a janela de manutenção de sexta‑feira, conforme comunicado anteriormente; informarei o cliente assim que houver confirmação final."
+    },
+    {
+      "messageId": "CAL002-0099",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-22T16:49:00",
+      "text": "Por fim, solicito ao assistente gerar um resumo consolidado das pendências remanescentes para a reunião de desenvolvimento de segunda‑feira."
+    },
+    {
+      "messageId": "CAL002-0100",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-22T17:20:00",
+      "text": "Resumo gerado, revisarei antes da reunião e retornarei caso haja necessidade de ajustes adicionais."
+    },
+    {
+      "messageId": "CAL002-0101",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-25T09:27:00",
+      "text": "Bom dia, preciso atualizar o status do incidente 502 após a observação de ontem e registrar que permanece estável sob monitoramento, sem novas anomalias detectadas."
+    },
+    {
+      "messageId": "CAL002-0102",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-25T11:07:00",
+      "text": "Agradeço a resposta anterior, porém os detalhes fornecidos excederam o necessário para a atualização; poderia resumir apenas a informação de estabilidade?"
+    },
+    {
+      "messageId": "CAL002-0103",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-25T12:28:00",
+      "text": "Além disso, gostaria de confirmar se a janela de manutenção da sexta‑feira ainda está confirmada para a correção da integração de pagamentos, considerando as últimas alterações de escopo."
+    },
+    {
+      "messageId": "CAL002-0104",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-25T12:56:00",
+      "text": "Por fim, solicito que seja gerado um resumo breve para inclusão no relatório semanal, contendo os pontos críticos mencionados até o momento."
+    },
+    {
+      "messageId": "CAL002-0105",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-26T08:25:00",
+      "text": "Boa tarde, verifiquei a solicitação de reativação de conta do cliente Luiz Ferreira e preciso que o assistente valide se o novo fluxo biométrico está corretamente configurado na base de dados."
+    },
+    {
+      "messageId": "CAL002-0106",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-26T12:16:00",
+      "text": "Caso a validação esteja positiva, favor atualizar a documentação interna com a data de implementação e notificar a equipe de suporte ao cliente."
+    },
+    {
+      "messageId": "CAL002-0107",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-26T13:54:00",
+      "text": "Também necessito de um checklist de itens a serem verificados antes da liberação final ao usuário, para garantir conformidade com a política de segurança."
+    },
+    {
+      "messageId": "CAL002-0108",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-26T14:01:00",
+      "text": "Encontrei um caso em que a permissão de acesso parece ter sido revertida; preciso que o assistente confirme se o ajuste foi aplicado ao perfil correto."
+    },
+    {
+      "messageId": "CAL002-0109",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-26T15:04:00",
+      "text": "Se houver divergência, solicito orientação sobre o procedimento de correção em ambiente de produção sem impactar usuários ativos."
+    },
+    {
+      "messageId": "CAL002-0110",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-26T17:45:00",
+      "text": "Aguardo a confirmação dos itens acima para prosseguir com a comunicação ao cliente Carla Mendes, que ainda não recebeu o aviso final."
+    },
+    {
+      "messageId": "CAL002-0111",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-27T08:22:00",
+      "text": "Bom dia, estou acompanhando o caso aberto da cliente Ana Souza, que ainda aguarda definição de prazo para a correção de bug na geração de relatórios PDF."
+    },
+    {
+      "messageId": "CAL002-0112",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-27T10:27:00",
+      "text": "Preciso que o assistente verifique o status da correção na fila de desenvolvimento e informe se há impedimento técnico que justifique a demora."
+    },
+    {
+      "messageId": "CAL002-0113",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-27T11:07:00",
+      "text": "Notei que a última resposta solicitou novamente o número do ticket, embora eu já tenha informado que se trata do incidente 317; poderia confirmar a informação já disponível?"
+    },
+    {
+      "messageId": "CAL002-0114",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-27T12:35:00",
+      "text": "Com base na atualização, gostaria de saber se há necessidade de escalar o caso para a gerência de produto, considerando o impacto ao cliente."
+    },
+    {
+      "messageId": "CAL002-0115",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-27T16:25:00",
+      "text": "Caso a escalada seja recomendada, por favor indique os passos formais e a pessoa de contato responsável."
+    },
+    {
+      "messageId": "CAL002-0116",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-27T17:34:00",
+      "text": "Aguardo o retorno para definir se encaminho uma comunicação externa ao cliente ou mantenho o acompanhamento interno."
+    },
+    {
+      "messageId": "CAL002-0117",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-28T10:26:00",
+      "text": "Iniciei a revisão da documentação de reativação de conta; identifiquei que a seção sobre o fluxo biométrico carece de exemplos práticos para o suporte de nível 1."
+    },
+    {
+      "messageId": "CAL002-0118",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-28T10:44:00",
+      "text": "Solicito que o assistente forneça três exemplos de fluxos de captura facial que atendam aos requisitos de conformidade, para inserção no manual."
+    },
+    {
+      "messageId": "CAL002-0119",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-28T13:40:00",
+      "text": "Além disso, preciso validar se o procedimento de ajuste de permissões está alinhado com a nova política de controle de acesso, especialmente nas áreas de faturamento."
+    },
+    {
+      "messageId": "CAL002-0120",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-28T14:05:00",
+      "text": "Confirme, por favor, se a política recente foi incorporada ao modelo de permissões que usamos nas rotinas diárias."
+    },
+    {
+      "messageId": "CAL002-0121",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-28T14:41:00",
+      "text": "A equipe de desenvolvimento informou que a janela de manutenção da sexta‑feira foi adiada para a segunda‑feira; preciso atualizar o cronograma interno e notificar as partes interessadas."
+    },
+    {
+      "messageId": "CAL002-0122",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-28T15:03:00",
+      "text": "Gostaria de saber se há disponibilidade de recurso para testar a integração de pagamentos antes da manutenção, a fim de reduzir risco de retrocesso."
+    },
+    {
+      "messageId": "CAL002-0123",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-28T15:46:00",
+      "text": "Caso haja necessidade de ambiente de teste adicional, indique os passos para provisionamento e as credenciais temporárias necessárias."
+    },
+    {
+      "messageId": "CAL002-0124",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-28T15:56:00",
+      "text": "Também preciso de um resumo das alterações de código previstas para a correção, para inclusão na comunicação de mudança de serviço ao cliente final."
+    },
+    {
+      "messageId": "CAL002-0125",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-28T17:45:00",
+      "text": "Por fim, solicito que o assistente gere um lembrete automático para a reunião de desenvolvimento que ocorre na próxima segunda‑feira, com link da agenda."
+    },
+    {
+      "messageId": "CAL002-0126",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-29T08:33:00",
+      "text": "Bom dia, após a atualização da documentação, verifiquei que o cliente Marcos Lima ainda apresenta dificuldades ao usar o novo fluxo biométrico para reativar a conta."
+    },
+    {
+      "messageId": "CAL002-0127",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-29T09:20:00",
+      "text": "A sugestão anterior de ajustar o tempo de timeout não resolveu o problema; preciso de outra abordagem que contemple a variação de qualidade da câmera nos dispositivos móveis."
+    },
+    {
+      "messageId": "CAL002-0128",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-29T10:35:00",
+      "text": "Considerando isso, poderia o assistente propor um procedimento de diagnóstico passo a passo que inclua verificação de drivers e configuração de parâmetros avançados?"
+    },
+    {
+      "messageId": "CAL002-0129",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-29T10:54:00",
+      "text": "Além disso, preciso que seja revisado o registro de incidentes recentes para identificar se há padrão de falha semelhante em outros usuários."
+    },
+    {
+      "messageId": "CAL002-0130",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-29T12:54:00",
+      "text": "Se houver padrão, solicito a criação de um ticket coletivo para a equipe de engenharia, com prioridade alta, visto que afeta múltiplos clientes."
+    },
+    {
+      "messageId": "CAL002-0131",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-29T14:00:00",
+      "text": "Também gostaria de confirmar se a comunicação ao cliente Carla Mendes, já reenviada, foi efetivamente recebida e lida, para evitar duplicidade de mensagens."
+    },
+    {
+      "messageId": "CAL002-0132",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-29T15:21:00",
+      "text": "Em paralelo, preciso alinhar com a equipe de suporte a agenda de treinamento sobre o novo fluxo biométrico, prevista para a próxima quinzena."
+    },
+    {
+      "messageId": "CAL002-0133",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-29T15:22:00",
+      "text": "Peço ao assistente que elabore um agenda detalhada com tópicos, duração e responsáveis, a ser distribuída internamente."
+    },
+    {
+      "messageId": "CAL002-0134",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-05-29T16:20:00",
+      "text": "Encerrando, aguardo a consolidação das informações acima para atualizar o painel de métricas de atendimento da semana."
+    },
+    {
+      "messageId": "CAL002-0135",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-01T08:38:00",
+      "text": "Bom dia, preciso atualizar o status da correção da integração de pagamentos prevista para segunda‑feira e confirmar se há alguma pendência adicional antes do início da operação."
+    },
+    {
+      "messageId": "CAL002-0136",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-01T09:48:00",
+      "text": "Observei que a resposta anterior do assistente pareceu interpretar erroneamente a minha solicitação sobre a documentação de reativação com fluxo biométrico; preciso esclarecer que o documento já está finalizado e apenas aguardo a assinatura da equipe de compliance."
+    },
+    {
+      "messageId": "CAL002-0137",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-01T10:34:00",
+      "text": "Além disso, solicito a verificação do incidente 502 para confirmar se permanece estável após a última correção aplicada ontem."
+    },
+    {
+      "messageId": "CAL002-0138",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-01T12:58:00",
+      "text": "Gostaria de saber se já há previsão de início para o diagnóstico do problema de timeout em dispositivos móveis, considerando as prioridades atuais."
+    },
+    {
+      "messageId": "CAL002-0139",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-01T14:25:00",
+      "text": "Por favor, registre a criação do ticket coletivo para falhas biométricas recorrentes e informe o número de protocolo para acompanhamento interno."
+    },
+    {
+      "messageId": "CAL002-0140",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-01T15:25:00",
+      "text": "A reunião de desenvolvimento foi remarcada para a próxima terça‑feira; preciso que o assistente envie convite aos participantes e anexe a pauta atualizada."
+    },
+    {
+      "messageId": "CAL002-0141",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-01T16:21:00",
+      "text": "Confirmo a agenda do treinamento interno e solicito que o assistente envie lembrete aos instrutores com a lista de tópicos a serem abordados."
+    },
+    {
+      "messageId": "CAL002-0142",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-01T16:36:00",
+      "text": "Encerro o registro de hoje aguardando as confirmações solicitadas e mantendo a atenção nas atividades pendentes."
+    },
+    {
+      "messageId": "CAL002-0143",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-02T09:33:00",
+      "text": "Continuando a análise, preciso que o assistente confirme se o cliente X recebeu a notificação de sucesso da integração de pagamentos e, em caso negativo, reenviar a comunicação."
+    },
+    {
+      "messageId": "CAL002-0144",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-02T10:23:00",
+      "text": "Também é necessário validar se a equipe de suporte já recebeu o ticket coletivo de falhas biométricas e qual o prazo estimado para a primeira triagem."
+    },
+    {
+      "messageId": "CAL002-0145",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-02T11:52:00",
+      "text": "Solicito a extração de relatório de chamados abertos relacionados ao timeout em dispositivos móveis nas últimas 48 horas para subsidiar o diagnóstico."
+    },
+    {
+      "messageId": "CAL002-0146",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-02T12:59:00",
+      "text": "Por fim, peço que o assistente atualize a planilha de prioridades, movendo o acompanhamento do incidente 502 para a coluna de \"Em monitoramento\"."
+    },
+    {
+      "messageId": "CAL002-0147",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-03T10:32:00",
+      "text": "Retomei a verificação do incidente 502; preciso confirmar se houve algum novo registro de falha que indique regressão da estabilidade recente."
+    },
+    {
+      "messageId": "CAL002-0148",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-03T11:10:00",
+      "text": "Agradeço a confirmação anterior, porém o assistente solicitou novamente o número do protocolo do ticket coletivo de falhas biométricas, informação que já forneci na mensagem do dia‑01; reitero que o protocolo é TB-2026-06-001."
+    },
+    {
+      "messageId": "CAL002-0149",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-03T11:45:00",
+      "text": "Além disso, gostaria de receber orientação sobre como priorizar o diagnóstico de timeout em dispositivos móveis diante das demandas de integração de pagamentos que se aproximam da data de início."
+    },
+    {
+      "messageId": "CAL002-0150",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-03T13:21:00",
+      "text": "Preciso também de um resumo das pendências de documentação que ainda exigem revisão jurídica antes da liberação final."
+    },
+    {
+      "messageId": "CAL002-0151",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-03T14:49:00",
+      "text": "Solicito ao assistente que agende uma sessão de alinhamento rápido com a equipe de desenvolvimento para discutir possíveis impactos da correção de pagamentos nas rotinas de suporte."
+    },
+    {
+      "messageId": "CAL002-0152",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-03T14:51:00",
+      "text": "Confirmo a disponibilidade para a reunião de treinamento interno na quarta‑feira às 14h, conforme agenda compartilhada."
+    },
+    {
+      "messageId": "CAL002-0153",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-03T16:35:00",
+      "text": "Encaminho ao assistente a lista de clientes que solicitaram atualização de status sobre o incidente 502 para que possamos comunicar avanços de forma proativa."
+    },
+    {
+      "messageId": "CAL002-0154",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-04T08:14:00",
+      "text": "Recebi a pauta da reunião de desenvolvimento; preciso que o assistente destaque os itens referentes à integração de pagamentos e aos testes de biometria para revisão prévia."
+    },
+    {
+      "messageId": "CAL002-0155",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-04T09:08:00",
+      "text": "Também solicito a inclusão de um item sobre a estratégia de comunicação externa caso o incidente 502 apresente nova instabilidade."
+    },
+    {
+      "messageId": "CAL002-0156",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-04T09:39:00",
+      "text": "Preciso que o assistente verifique se o relatório de chamados de timeout em dispositivos móveis já foi entregue ao time de análise de desempenho."
+    },
+    {
+      "messageId": "CAL002-0157",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-04T13:42:00",
+      "text": "Aguardo confirmação de que o ticket coletivo de falhas biométricas foi encaminhado ao setor de engenharia para início da investigação."
+    },
+    {
+      "messageId": "CAL002-0158",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-04T15:49:00",
+      "text": "Solicito atualização da planilha de progresso, inserindo a data de conclusão prevista para a correção da integração de pagamentos."
+    },
+    {
+      "messageId": "CAL002-0159",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-04T16:39:00",
+      "text": "Por fim, peço ao assistente que envie um lembrete aos gestores sobre a necessidade de aprovação da documentação de reativação antes do fim da semana."
+    },
+    {
+      "messageId": "CAL002-0160",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-05T09:16:00",
+      "text": "Iniciei o dia revisando as respostas recebidas; notei que o assistente forneceu detalhes extensivos sobre o processo de diagnóstico de timeout em dispositivos móveis, excedendo o necessário para a minha consulta atual."
+    },
+    {
+      "messageId": "CAL002-0161",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-05T09:57:00",
+      "text": "Considerando a sobreabundância de informação, peço que a próxima resposta seja resumida ao ponto central, destacando apenas os próximos passos imediatos e prazos estimados."
+    },
+    {
+      "messageId": "CAL002-0162",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-05T10:36:00",
+      "text": "Confirmo que a reunião de desenvolvimento está confirmada para terça‑feira e preciso que o assistente compartilhe a versão final da apresentação com a equipe de suporte."
+    },
+    {
+      "messageId": "CAL002-0163",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-05T13:13:00",
+      "text": "Além disso, solicito a atualização do status do incidente 502, indicando se há novas ocorrências registradas nas últimas 12 horas."
+    },
+    {
+      "messageId": "CAL002-0164",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-05T14:44:00",
+      "text": "Preciso que o assistente reforce a necessidade de fechamento do ticket coletivo de falhas biométricas até o final da semana, alinhando com a agenda de engenharia."
+    },
+    {
+      "messageId": "CAL002-0165",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-05T14:54:00",
+      "text": "Peço também a geração de um resumo executivo para a diretoria, contendo progresso da integração de pagamentos, status do incidente 502 e plano de ação para timeout em dispositivos móveis."
+    },
+    {
+      "messageId": "CAL002-0166",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-05T15:02:00",
+      "text": "Solicito ao assistente que verifique se há alguma pendência de assinatura na documentação de reativação com fluxo biométrico que ainda não foi atendida."
+    },
+    {
+      "messageId": "CAL002-0167",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-05T15:08:00",
+      "text": "Aguardo a confirmação do envio do lembrete aos gestores e a inclusão da data de aprovação na planilha de controle."
+    },
+    {
+      "messageId": "CAL002-0168",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-05T15:34:00",
+      "text": "Encerrando as atividades de hoje, permaneço atento a quaisquer atualizações emergenciais e mantenho a prioridade nas demandas acima citadas."
+    },
+    {
+      "messageId": "CAL002-0169",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T08:14:00",
+      "text": "Bom dia, preciso atualizar o status da integração de pagamentos; a última versão foi enviada ao time de QA e aguardo a aprovação antes de liberar para produção."
+    },
+    {
+      "messageId": "CAL002-0170",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T10:08:00",
+      "text": "Observei que a resposta anterior não capturou a necessidade de incluir o parâmetro de timeout nas chamadas de API; poderia ajustar a consulta para considerar esse campo?"
+    },
+    {
+      "messageId": "CAL002-0171",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T10:25:00",
+      "text": "Além disso, gostaria de saber se há alguma pendência na documentação de reativação com fluxo biométrico que ainda precise de assinatura da área de compliance."
+    },
+    {
+      "messageId": "CAL002-0172",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T14:26:00",
+      "text": "Confirmo que o incidente 502 permanece estável; poderia gerar um relatório resumido dos últimos 48 horas para incluirmos na reunião de monitoramento?"
+    },
+    {
+      "messageId": "CAL002-0173",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T14:40:00",
+      "text": "Sobre o diagnóstico de timeout em dispositivos móveis, o relatório foi entregue, mas preciso de um resumo executivo para compartilhar com a diretoria."
+    },
+    {
+      "messageId": "CAL002-0174",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T14:51:00",
+      "text": "O ticket coletivo de falhas biométricas foi encaminhado à engenharia; há previsão de atualização do prazo de fechamento antes da sexta‑feira?"
+    },
+    {
+      "messageId": "CAL002-0175",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T15:31:00",
+      "text": "Nas solicitações de clientes, notei que alguns relataram dificuldade de acesso ao portal de suporte; poderia verificar se há restrição de IPs que esteja afetando esses casos?"
+    },
+    {
+      "messageId": "CAL002-0176",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T17:04:00",
+      "text": "Planejo participar da reunião de desenvolvimento na próxima semana; preciso da pauta finalizada para preparar os pontos de discussão sobre a nova funcionalidade de alertas."
+    },
+    {
+      "messageId": "CAL002-0177",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T17:19:00",
+      "text": "Agradeço a informação sobre a estabilidade do incidente 502; gostaria de acrescentar ao acompanhamento a métrica de tempo médio de resolução para compararmos com períodos anteriores."
+    },
+    {
+      "messageId": "CAL002-0178",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-08T17:42:00",
+      "text": "Por fim, solicito a geração de um checklist de verificações pré‑lançamento para a integração de pagamentos, a fim de garantir que todos os critérios de aceitação estejam cobertos."
+    },
+    {
+      "messageId": "CAL002-0179",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-09T08:02:00",
+      "text": "Revisitei o caso do cliente que reportou falha ao registrar biometria; o log indica tentativa de gravação fora do horário de manutenção, poderia confirmar se a janela está correta?"
+    },
+    {
+      "messageId": "CAL002-0180",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-09T13:15:00",
+      "text": "Aguardando a confirmação da engenharia sobre o ajuste de timeout; poderia me atualizar assim que houver progresso?"
+    },
+    {
+      "messageId": "CAL002-0181",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-09T15:43:00",
+      "text": "Preciso de um resumo das ações tomadas nas últimas 24 horas referentes ao incidente 502, para registrar no relatório de continuidade de serviço."
+    },
+    {
+      "messageId": "CAL002-0182",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-09T17:07:00",
+      "text": "Por último, gostaria de alinhar a agenda da sessão de treinamento interno, verificando se o horário proposto não conflita com a demonstração de integração de pagamentos."
+    },
+    {
+      "messageId": "CAL002-0183",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-10T09:46:00",
+      "text": "Retomei o acompanhamento do ticket de falhas biométricas; a última atualização indica que a equipe de engenharia está analisando a causa raiz, poderia detalhar o próximo passo planejado?"
+    },
+    {
+      "messageId": "CAL002-0184",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-10T11:17:00",
+      "text": "Em relação à documentação de reativação, o último anexo foi assinado, mas preciso confirmar se o fluxo de aprovação está completo para publicação."
+    },
+    {
+      "messageId": "CAL002-0185",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-10T11:35:00",
+      "text": "A sugestão anterior de usar um script de validação automático não resolveu a inconsistência encontrada nos logs de timeout; poderia propor outra abordagem?"
+    },
+    {
+      "messageId": "CAL002-0186",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-10T14:08:00",
+      "text": "Além disso, verifiquei que alguns clientes ainda não receberam a notificação de manutenção programada; poderia gerar uma lista filtrada por região para reenviar as comunicações?"
+    },
+    {
+      "messageId": "CAL002-0187",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-10T14:21:00",
+      "text": "Sobre a integração de pagamentos, o ambiente de teste apresentou um erro de autenticação inesperado; preciso de orientação para revisar as credenciais de serviço."
+    },
+    {
+      "messageId": "CAL002-0188",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-10T14:51:00",
+      "text": "A reunião de desenvolvimento foi confirmada para terça‑feira; poderia enviar um convite com a agenda detalhada para todos os participantes?"
+    },
+    {
+      "messageId": "CAL002-0189",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-10T15:28:00",
+      "text": "Observei que o monitoramento do incidente 502 ainda exibe picos intermitentes; poderia analisar se há correlação com picos de tráfego nos horários de pico?"
+    },
+    {
+      "messageId": "CAL002-0190",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-10T17:23:00",
+      "text": "Encerrando o dia, gostaria de garantir que o checklist de pré‑lançamento esteja atualizado com as verificações de segurança de dados."
+    },
+    {
+      "messageId": "CAL002-0191",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-11T13:03:00",
+      "text": "Recebi a resposta da engenharia sobre o ticket de falhas biométricas; o prazo de fechamento foi mantido para sexta‑feira, mas gostaria de saber se há risco de extensão."
+    },
+    {
+      "messageId": "CAL002-0192",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-11T14:58:00",
+      "text": "Confirmo que a documentação de reativação está pronta para publicação; preciso apenas da aprovação final da área de segurança da informação."
+    },
+    {
+      "messageId": "CAL002-0193",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-11T17:00:00",
+      "text": "No acompanhamento do incidente 502, identifiquei um padrão de falhas relacionadas a um serviço externo; poderia sugerir um plano de contingência temporário?"
+    },
+    {
+      "messageId": "CAL002-0194",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-11T17:48:00",
+      "text": "Por fim, estou preparando a apresentação para a sessão de treinamento interno; poderia revisar os slides referentes ao fluxo biométrico para garantir precisão técnica?"
+    },
+    {
+      "messageId": "CAL002-0195",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-12T08:27:00",
+      "text": "Agradeço a atualização sobre o prazo do ticket de falhas biométricas; mantendo o acompanhamento diário, por favor, notifique-me imediatamente caso haja mudança."
+    },
+    {
+      "messageId": "CAL002-0196",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-12T08:32:00",
+      "text": "Notei que a resposta anterior incluiu detalhes extensos sobre a configuração de rede que excedem o escopo da minha solicitação; poderia resumir apenas os parâmetros críticos necessários?"
+    },
+    {
+      "messageId": "CAL002-0197",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-12T12:15:00",
+      "text": "Sobre a integração de pagamentos, o time de QA devolveu um feedback de que o teste de carga ainda não foi concluído; preciso de um cronograma revisado para o próximo sprint."
+    },
+    {
+      "messageId": "CAL002-0198",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-12T13:30:00",
+      "text": "Em relação ao diagnóstico de timeout em dispositivos móveis, a diretoria requisitou um resumo de alto nível; poderia gerar um documento de duas páginas com os principais achados?"
+    },
+    {
+      "messageId": "CAL002-0199",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-12T15:37:00",
+      "text": "A documentação de reativação será publicada amanhã; confirmo que todas as revisões foram incorporadas e aguardo apenas a liberação formal."
+    },
+    {
+      "messageId": "CAL002-0200",
+      "userId": "CAL002",
+      "userName": "Colaborador CAL002",
+      "createdAt": "2026-06-12T16:13:00",
+      "text": "Encerrando a semana, solicito a agenda final das reuniões de desenvolvimento e treinamento interno para organizar meus compromissos da próxima semana."
+    }
+  ],
+  "review_alert_message_ids": []
+}

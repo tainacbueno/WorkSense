@@ -1,0 +1,366 @@
+{
+  "userId": "CAL028",
+  "dates": [
+    "2026-05-06",
+    "2026-05-13",
+    "2026-05-22",
+    "2026-05-28",
+    "2026-06-01",
+    "2026-06-05",
+    "2026-06-09",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL028-0014",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-06T10:03:00",
+      "text": "Bom dia, a infra finalmente respondeu que o problema era um filtro de firewall e já liberou o tráfego; o timeout desapareceu e o relatório de SLA está gerando novamente."
+    },
+    {
+      "messageId": "CAL028-0015",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-06T10:30:00",
+      "text": "Com o SLA funcionando, preciso focar na correção dos valores duplicados do relatório de desempenho; a query que você sugeriu ainda está retornando linhas a mais."
+    },
+    {
+      "messageId": "CAL028-0016",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-06T12:56:00",
+      "text": "Notei que a interpretação da minha solicitação foi errada: você sugeriu usar um LEFT JOIN, mas eu preciso de um INNER JOIN para garantir exclusão de registros órfãos."
+    },
+    {
+      "messageId": "CAL028-0017",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-06T13:53:00",
+      "text": "Então, reformulei a query usando INNER JOIN e adicionei a cláusula DISTINCT; ainda assim aparece um registro inesperado na coluna \"cliente_id\"."
+    },
+    {
+      "messageId": "CAL028-0018",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-06T14:27:00",
+      "text": "Pode me indicar como depurar esse registro extra? Talvez seja necessário um sub‑select para filtrar antes do join."
+    },
+    {
+      "messageId": "CAL028-0019",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-06T14:30:00",
+      "text": "Também preciso atualizar a documentação do endpoint /api/v1/report; tem algum template que eu possa importar para manter consistência?"
+    },
+    {
+      "messageId": "CAL028-0020",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-06T16:33:00",
+      "text": "Aguardando sua confirmação sobre o template e a solução do registro extra antes de fechar o dia."
+    },
+    {
+      "messageId": "CAL028-0043",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-13T08:24:00",
+      "text": "Testei o patch de remoção de registros legados como inativo e tudo parece ok nos logs de auditoria."
+    },
+    {
+      "messageId": "CAL028-0044",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-13T11:28:00",
+      "text": "Agora preciso validar se o endpoint de exportação está retornando o formato CSV correto depois da mudança de charset."
+    },
+    {
+      "messageId": "CAL028-0045",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-13T12:22:00",
+      "text": "Você entendeu que eu pedi para validar o charset UTF‑8, mas parece que o assistente considerou o ISO‑8859‑1. O arquivo ainda está com acentos incorretos."
+    },
+    {
+      "messageId": "CAL028-0046",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-13T13:41:00",
+      "text": "Vou gerar um arquivo de exemplo e comparar manualmente; enquanto isso, pode me passar a lista de parâmetros que o endpoint aceita?"
+    },
+    {
+      "messageId": "CAL028-0047",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-13T16:35:00",
+      "text": "Depois da comparação, volto aqui para confirmar se precisamos de um ajuste de conversão ou se o problema está em outro lugar."
+    },
+    {
+      "messageId": "CAL028-0090",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-22T08:26:00",
+      "text": "Acabei de checar o patch da duplicação no relatório; parece que a correção foi aplicada, mas ainda vejo registros repetidos em algumas páginas."
+    },
+    {
+      "messageId": "CAL028-0091",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-22T09:30:00",
+      "text": "A interpretação da minha solicitação ficou meio deslocada: eu pedi para validar a consistência após o patch, mas a resposta focou só no status da aplicação."
+    },
+    {
+      "messageId": "CAL028-0092",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-22T13:28:00",
+      "text": "Preciso que o assistente verifique especificamente se a chave primária está sendo respeitada nas novas consultas geradas."
+    },
+    {
+      "messageId": "CAL028-0093",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-22T16:43:00",
+      "text": "Se tudo estiver ok, vamos fechar essa demanda e planejar a próxima fase de monitoramento de regressões."
+    },
+    {
+      "messageId": "CAL028-0118",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-28T08:19:00",
+      "text": "Implementamos a chave composta (pedido, nota_fiscal) na rotina de deduplicação e os testes locais ficaram ok; o relatório não mostra mais linhas duplicadas."
+    },
+    {
+      "messageId": "CAL028-0119",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-28T10:38:00",
+      "text": "No entanto, o cache de consultas parece estar servindo uma versão antiga da view; como forçar a atualização do cache após a alteração?"
+    },
+    {
+      "messageId": "CAL028-0120",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-28T12:06:00",
+      "text": "Sobre o arredondamento, descobri que o problema ocorre quando usamos a função ROUND com parâmetro de precisão negativo; preciso alterar para precisão positiva."
+    },
+    {
+      "messageId": "CAL028-0121",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-28T12:45:00",
+      "text": "Já alterei a função, mas ainda vejo diferença em alguns relatórios que rodam em horário de pico; pode ser efeito de concorrência no cálculo?"
+    },
+    {
+      "messageId": "CAL028-0122",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-28T13:33:00",
+      "text": "Preciso de um plano de testes de carga para validar se a nova lógica de arredondamento aguenta o volume esperado."
+    },
+    {
+      "messageId": "CAL028-0123",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-28T16:29:00",
+      "text": "Também gostaria de saber se há alguma configuração de cache de nível de aplicação que possamos ajustar para reduzir esses efeitos de concorrência."
+    },
+    {
+      "messageId": "CAL028-0124",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-28T16:53:00",
+      "text": "Sobre a otimização de consultas, finalizei o particionamento mensal e estou revisando as estatísticas das tabelas; alguma recomendação de frequência de atualização?"
+    },
+    {
+      "messageId": "CAL028-0125",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-05-28T17:56:00",
+      "text": "Vou programar a geração de estatísticas após cada release maior e monitorar o impacto nas consultas críticas."
+    },
+    {
+      "messageId": "CAL028-0134",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-01T08:32:00",
+      "text": "Bom dia, preciso que você me ajude a validar o cálculo de desconto no sandbox, usando a mesma regra de arredondamento positivo que foi publicada na release. Quero comparar o resultado com o que está rodando em produção."
+    },
+    {
+      "messageId": "CAL028-0135",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-01T09:36:00",
+      "text": "Na verdade, a resposta anterior entendeu que eu queria validar no ambiente de produção; eu precisava mesmo do sandbox, pode refazer o passo a passo?"
+    },
+    {
+      "messageId": "CAL028-0136",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-01T11:04:00",
+      "text": "Ok, então vamos usar o dataset de teste que está em /data/sandbox/discounts.csv e aplicar a função apply_discount_round(). Depois me diz se o total bate com a planilha que eu anexei."
+    },
+    {
+      "messageId": "CAL028-0137",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-01T16:51:00",
+      "text": "Acabei de rodar o script e o total ficou 2,3 % abaixo do esperado. Vou abrir um chamado para investigar a diferença, mas preciso que você verifique se há algum parâmetro de taxa que ainda esteja hard‑coded."
+    },
+    {
+      "messageId": "CAL028-0160",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-05T09:50:00",
+      "text": "Confirmado o convite, a equipe de QA recebeu o convite e vai participar. Preciso que você prepare um checklist de validação para a reunião."
+    },
+    {
+      "messageId": "CAL028-0161",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-05T11:00:00",
+      "text": "A sugestão de usar um checklist genérico não ajuda; preciso de itens específicos para validar o arredondamento positivo, a consistência do cache e a integridade dos relatórios pós‑release."
+    },
+    {
+      "messageId": "CAL028-0162",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-05T11:51:00",
+      "text": "Além do checklist, preciso que você me envie um resumo das métricas de regressão coletadas nas últimas 12 h, para apresentar na reunião."
+    },
+    {
+      "messageId": "CAL028-0163",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-05T17:54:00",
+      "text": "Por fim, gostaria de saber se há alguma pendência aberta que ainda não tenha sido endereçada antes da próxima release planejada para a próxima semana."
+    },
+    {
+      "messageId": "CAL028-0170",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T08:35:00",
+      "text": "Acabei de rodar o script de limpeza de cache, mas ainda aparece um registro stale no relatório de performance."
+    },
+    {
+      "messageId": "CAL028-0171",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T10:47:00",
+      "text": "Será que o problema pode estar no materialized view? Preciso de um comando para refrescar apenas aquela view."
+    },
+    {
+      "messageId": "CAL028-0172",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T12:03:00",
+      "text": "Outra coisa, o alerta de regressão que configuramos está disparando de forma intermitente; parece que a métrica de 0,5 % está piscando."
+    },
+    {
+      "messageId": "CAL028-0173",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T12:13:00",
+      "text": "Pode me lembrar como ajustar o threshold de alerta para evitar falsos positivos?"
+    },
+    {
+      "messageId": "CAL028-0174",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T12:26:00",
+      "text": "Além disso, o checklist QA está pronto, mas falta validar a integração com o módulo de pagamentos."
+    },
+    {
+      "messageId": "CAL028-0175",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T13:24:00",
+      "text": "Preciso de um exemplo de payload que o módulo de pagamentos aceita para testar a nova API."
+    },
+    {
+      "messageId": "CAL028-0176",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T14:37:00",
+      "text": "Sobre o chamado de taxa de juros divergente, já consegui reproduzir o erro em dev, mas não sei se o fix que sugeri vai cobrir todos os casos."
+    },
+    {
+      "messageId": "CAL028-0177",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T15:16:00",
+      "text": "Você pode me mostrar onde colocar a validação de intervalo de juros no código de cálculo?"
+    },
+    {
+      "messageId": "CAL028-0178",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T15:36:00",
+      "text": "Também notei que o relatório de SLA está mostrando tempos negativos em alguns tickets; parece um bug de timezone."
+    },
+    {
+      "messageId": "CAL028-0179",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-09T16:25:00",
+      "text": "Qual seria a forma mais segura de ajustar o cálculo de tempo sem mexer nos logs históricos?"
+    },
+    {
+      "messageId": "CAL028-0193",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-12T09:29:00",
+      "text": "Teste de carga finalizado, mas a latência ainda está acima do SLA em picos de 200 ms; a sugestão anterior não resolveu."
+    },
+    {
+      "messageId": "CAL028-0194",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-12T11:24:00",
+      "text": "Acho que a solução que você propôs não cobriu o gargalo na camada de rede; preciso de outra abordagem."
+    },
+    {
+      "messageId": "CAL028-0195",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-12T11:29:00",
+      "text": "Além disso, o chamado de taxa de juros divergente está pronto para fechar, só falta a aprovação da gerência."
+    },
+    {
+      "messageId": "CAL028-0196",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-12T12:13:00",
+      "text": "Você pode gerar um resumo executivo do que foi corrigido para anexar ao ticket?"
+    },
+    {
+      "messageId": "CAL028-0197",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-12T12:34:00",
+      "text": "Também precisamos finalizar a limpeza de cache nos servidores de produção antes do fim do dia."
+    },
+    {
+      "messageId": "CAL028-0198",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-12T13:18:00",
+      "text": "Qual seria a melhor janela para rodar o script sem impactar os usuários?"
+    },
+    {
+      "messageId": "CAL028-0199",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-12T15:02:00",
+      "text": "Atualizei a documentação com os novos códigos de erro, mas ainda falta a seção de exemplos de uso."
+    },
+    {
+      "messageId": "CAL028-0200",
+      "userId": "CAL028",
+      "userName": "Colaborador CAL028",
+      "createdAt": "2026-06-12T17:13:00",
+      "text": "Pode me sugerir um exemplo de chamada que inclua o novo código 452 – \"Taxa fora do intervalo permitido\"?"
+    }
+  ],
+  "review_alert_message_ids": []
+}

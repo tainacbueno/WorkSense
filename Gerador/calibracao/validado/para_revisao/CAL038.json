@@ -1,0 +1,380 @@
+{
+  "userId": "CAL038",
+  "dates": [
+    "2026-05-07",
+    "2026-05-11",
+    "2026-05-21",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-04",
+    "2026-06-09",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL038-0018",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-07T08:33:00",
+      "text": "Bom dia, preciso alinhar as solicitações internas com a equipe de logística para definir os horários de coleta."
+    },
+    {
+      "messageId": "CAL038-0019",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-07T08:51:00",
+      "text": "A planilha de horários ainda não inclui a janela de entrega para o fornecedor QRS; poderia acrescentar a faixa das 14h às 16h?"
+    },
+    {
+      "messageId": "CAL038-0020",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-07T10:13:00",
+      "text": "Após atualizar a janela, notei que o pedido 45231 tem conflito de data com o pedido 45232; precisamos ajustar um deles."
+    },
+    {
+      "messageId": "CAL038-0021",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-07T10:52:00",
+      "text": "Você pode gerar um comparativo rápido entre os dois pedidos para identificar a melhor data de ajuste?"
+    },
+    {
+      "messageId": "CAL038-0022",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-07T12:23:00",
+      "text": "Ok, com base no comparativo, vamos mover o pedido 45232 para o dia 2026-05-10 e avisar o fornecedor."
+    },
+    {
+      "messageId": "CAL038-0023",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-07T17:52:00",
+      "text": "Por fim, preciso que o assistente registre a mudança no sistema e envie a notificação ao fornecedor envolvido."
+    },
+    {
+      "messageId": "CAL038-0028",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-11T08:20:00",
+      "text": "Bom dia, preciso atualizar a planilha de acompanhamento dos pedidos 45231 e 45232 com as novas datas de entrega que a logística acabou de confirmar."
+    },
+    {
+      "messageId": "CAL038-0029",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-11T09:19:00",
+      "text": "Na resposta anterior o assistente entendeu que eu queria mudar a quantidade dos itens, mas o que eu preciso é apenas ajustar as datas nos registros existentes."
+    },
+    {
+      "messageId": "CAL038-0030",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-11T09:57:00",
+      "text": "Além disso, preciso que o relatório semanal inclua a coluna de status de documentos recebidos, porque ainda faltam alguns PDFs dos fornecedores."
+    },
+    {
+      "messageId": "CAL038-0031",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-11T10:01:00",
+      "text": "Você pode gerar o modelo de tabela com essas colunas e já pré‑preencher os campos que temos até agora?"
+    },
+    {
+      "messageId": "CAL038-0032",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-11T12:17:00",
+      "text": "Acabei de receber o PDF do fornecedor XYZ, confirme se ele está anexado ao pedido 45230."
+    },
+    {
+      "messageId": "CAL038-0033",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-11T12:34:00",
+      "text": "Ótimo, obrigada. Agora, poderia validar se o prazo de 15 dias para o pedido 45233 está alinhado com o contrato?"
+    },
+    {
+      "messageId": "CAL038-0034",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-11T16:34:00",
+      "text": "A equipe de logística me avisou que haverá atraso na coleta de 45231; preciso comunicar o fornecedor QRS novamente com a nova data."
+    },
+    {
+      "messageId": "CAL038-0035",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-11T17:12:00",
+      "text": "Já enviei a notificação, mas preciso de um texto de follow‑up caso eles não respondam até amanhã."
+    },
+    {
+      "messageId": "CAL038-0036",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-11T17:34:00",
+      "text": "Finalizando o dia, lembro que ainda falta revisar o relatório final antes de fechar a semana."
+    },
+    {
+      "messageId": "CAL038-0086",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-21T08:44:00",
+      "text": "Acompanhei a entrega parcial do fornecedor Y, mas ainda faltam 200 unidades; preciso registrar essa diferença na planilha."
+    },
+    {
+      "messageId": "CAL038-0087",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-21T11:17:00",
+      "text": "Pode gerar um alerta automático para o responsável de estoque quando o estoque cair abaixo de 500 unidades?"
+    },
+    {
+      "messageId": "CAL038-0088",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-21T11:54:00",
+      "text": "Além disso, preciso de um resumo da comunicação interna enviada ontem sobre o novo procedimento de aprovação de documentos."
+    },
+    {
+      "messageId": "CAL038-0089",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-21T15:08:00",
+      "text": "Confirme se o resumo inclui a data de envio e os principais pontos de mudança, e me avise quando estiver pronto."
+    },
+    {
+      "messageId": "CAL038-0130",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-29T08:03:00",
+      "text": "Chegou a resposta da LMN, mas o assistente interpretou que a assinatura seria necessária apenas para QRS."
+    },
+    {
+      "messageId": "CAL038-0131",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-29T08:37:00",
+      "text": "Na verdade, a LMN também precisa assinar o contrato 45238; preciso que a planilha reflita essa assinatura pendente."
+    },
+    {
+      "messageId": "CAL038-0132",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-29T09:32:00",
+      "text": "Atualizei a planilha com a nova data de entrega do pedido 45241 (2026‑06‑07); preciso que o assistente verifique se há conflito de datas com outros compromissos."
+    },
+    {
+      "messageId": "CAL038-0133",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-29T12:16:00",
+      "text": "Também quero incluir no relatório mensal a coluna de observações sobre assinaturas pendentes, destacando LMN e QRS."
+    },
+    {
+      "messageId": "CAL038-0134",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-29T14:55:00",
+      "text": "Pode gerar um alerta automático para a equipe de compras quando a data de entrega do próximo pedido ultrapassar 10 dias da data atual?"
+    },
+    {
+      "messageId": "CAL038-0135",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-05-29T16:15:00",
+      "text": "Confirmado o alerta, já posso fechar a tarefa de atualização da planilha e agendar a revisão final para a próxima semana."
+    },
+    {
+      "messageId": "CAL038-0136",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-01T09:08:00",
+      "text": "Bom dia, preciso atualizar o status dos pedidos 45240 e 45241, confirmar as datas de entrega e registrar no relatório de acompanhamento."
+    },
+    {
+      "messageId": "CAL038-0137",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-01T10:02:00",
+      "text": "Na resposta anterior, parece que você entendeu que a data de entrega do 45241 seria 2026‑06‑10, mas na verdade a data confirmada é 2026‑06‑12; poderia ajustar?"
+    },
+    {
+      "messageId": "CAL038-0138",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-01T10:08:00",
+      "text": "Além disso, preciso que os documentos da LMN e da QRS estejam listados como pendentes de assinatura até o fim da semana."
+    },
+    {
+      "messageId": "CAL038-0139",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-01T10:13:00",
+      "text": "Você poderia gerar um resumo rápido dos itens que ainda estão aguardando aprovação interna?"
+    },
+    {
+      "messageId": "CAL038-0140",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-01T11:16:00",
+      "text": "Acabei de receber um e‑mail da equipe de compras solicitando prioridade ao pedido 45242; inclua isso na planilha de prioridades."
+    },
+    {
+      "messageId": "CAL038-0141",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-01T11:37:00",
+      "text": "Sobre o relatório mensal, ainda falta agrupar por fornecedor; tem algum modelo que eu possa adaptar?"
+    },
+    {
+      "messageId": "CAL038-0142",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-01T12:42:00",
+      "text": "Agradeço o modelo, já inseri, mas preciso ajustar a coluna de alertas de datas críticas para destacar entregas antes de 2026‑06‑15."
+    },
+    {
+      "messageId": "CAL038-0143",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-01T13:12:00",
+      "text": "Confirmando, o follow‑up de 2026‑05‑29 permanece ativo; devo agendar nova reunião ou apenas monitorar?"
+    },
+    {
+      "messageId": "CAL038-0144",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-01T14:29:00",
+      "text": "Por fim, pode me lembrar de enviar o comunicado interno sobre as novas políticas de assinatura de documentos até sexta?"
+    },
+    {
+      "messageId": "CAL038-0158",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-04T09:02:00",
+      "text": "Hoje estou verificando pendências de assinatura; falta apenas a confirmação da LMN que ainda está em revisão."
+    },
+    {
+      "messageId": "CAL038-0159",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-04T09:50:00",
+      "text": "Você poderia gerar um alerta automático para documentos que permanecem sem assinatura por mais de três dias?"
+    },
+    {
+      "messageId": "CAL038-0160",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-04T10:11:00",
+      "text": "Também preciso que o assistente me lembre de revisar o relatório antes de enviá‑lo ao gestor amanhã."
+    },
+    {
+      "messageId": "CAL038-0161",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-04T13:15:00",
+      "text": "Sobre o pedido 45242, a entrega foi adiada para 2026‑06‑15; registre a mudança e ajuste a prioridade."
+    },
+    {
+      "messageId": "CAL038-0162",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-04T16:36:00",
+      "text": "Por fim, confirme se todas as tarefas de follow‑up estão programadas para a próxima semana."
+    },
+    {
+      "messageId": "CAL038-0174",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-09T11:03:00",
+      "text": "Oi, o relatório mensal ainda falta agrupar os pedidos por fornecedor. Pode me lembrar a estrutura que usamos na planilha?"
+    },
+    {
+      "messageId": "CAL038-0175",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-09T12:40:00",
+      "text": "A estrutura tem as colunas: fornecedor, número do pedido, data prevista, status. Está correto?"
+    },
+    {
+      "messageId": "CAL038-0176",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-09T13:48:00",
+      "text": "Sim, exatamente. Também preciso inserir o gráfico de prazos críticos que ficou pendente."
+    },
+    {
+      "messageId": "CAL038-0177",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-09T14:01:00",
+      "text": "Sobre o pedido 45241, a data está confirmada, mas preciso do contato do responsável da parte externa."
+    },
+    {
+      "messageId": "CAL038-0178",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-09T15:55:00",
+      "text": "Você tem o e‑mail do contato da QRS? O documento está em revisão e precisamos alinhar a data de retorno."
+    },
+    {
+      "messageId": "CAL038-0179",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-09T17:25:00",
+      "text": "Ainda não recebi o feedback da revisão da QRS, poderia me avisar assim que chegar?"
+    },
+    {
+      "messageId": "CAL038-0180",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-09T17:26:00",
+      "text": "Por fim, a comunicação interna programada para 07/06 foi adiada; preciso reagendar para 14/06, pode atualizar?"
+    },
+    {
+      "messageId": "CAL038-0195",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-12T11:00:00",
+      "text": "Bom dia, preciso que o assistente gere o resumo executivo do relatório mensal para enviar ao gestor."
+    },
+    {
+      "messageId": "CAL038-0196",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-12T11:16:00",
+      "text": "Na resposta anterior entendi que você queria o resumo, mas acabou incluindo detalhes dos pedidos individuais, não era isso."
+    },
+    {
+      "messageId": "CAL038-0197",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-12T11:40:00",
+      "text": "Então, por favor, foque apenas nos indicadores principais: total de pedidos, média de prazos e itens críticos."
+    },
+    {
+      "messageId": "CAL038-0198",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-12T13:13:00",
+      "text": "Também preciso que o resumo seja formatado em PDF e com a capa padrão da empresa."
+    },
+    {
+      "messageId": "CAL038-0199",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-12T14:56:00",
+      "text": "Aguarde, o assistente parece ter interpretado que eu queria incluir o gráfico novamente; esclareço que o gráfico já está no anexo."
+    },
+    {
+      "messageId": "CAL038-0200",
+      "userId": "CAL038",
+      "userName": "Colaborador CAL038",
+      "createdAt": "2026-06-12T17:55:00",
+      "text": "Confirmado, apenas o resumo executivo em PDF, sem anexos adicionais. Pode gerar e salvar na pasta \"Relatórios/2026\"?"
+    }
+  ],
+  "review_alert_message_ids": []
+}

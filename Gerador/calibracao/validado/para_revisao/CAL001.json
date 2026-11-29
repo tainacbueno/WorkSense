@@ -1,0 +1,415 @@
+{
+  "userId": "CAL001",
+  "dates": [
+    "2026-05-07",
+    "2026-05-12",
+    "2026-05-19",
+    "2026-05-26",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-09",
+    "2026-06-11"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL001-0021",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-07T09:42:00",
+      "text": "Confirme se o cliente recebeu a última comunicação sobre a correção de bug na funcionalidade de upload de arquivos."
+    },
+    {
+      "messageId": "CAL001-0022",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-07T11:35:00",
+      "text": "Precisamos de um alinhamento com a equipe de desenvolvimento sobre o prazo de implementação da nova feature solicitada."
+    },
+    {
+      "messageId": "CAL001-0023",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-07T11:45:00",
+      "text": "Solicito a geração de um ticket interno para rastrear a falha recorrente no módulo de geração de relatórios."
+    },
+    {
+      "messageId": "CAL001-0024",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-07T15:12:00",
+      "text": "Aguardo a confirmação de que o treinamento programado para a equipe de suporte foi reagendado para a próxima semana."
+    },
+    {
+      "messageId": "CAL001-0025",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-07T16:59:00",
+      "text": "Por favor, atualize a planilha de acompanhamento com o status atual das demandas prioritárias listadas ontem."
+    },
+    {
+      "messageId": "CAL001-0043",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-12T08:20:00",
+      "text": "Revisei a lista de tickets pendentes e identifiquei que o ticket 58732 está aguardando aprovação de orçamento; atualize o status para 'em análise'."
+    },
+    {
+      "messageId": "CAL001-0044",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-12T08:27:00",
+      "text": "O assistente sugeriu usar um modelo padrão de e‑mail para a notificação ao cliente 74219, mas preciso incluir detalhes específicos do plano; ajuste o texto conforme."
+    },
+    {
+      "messageId": "CAL001-0045",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-12T08:46:00",
+      "text": "Por favor, confirme se o documento de requisitos do produto foi enviado ao time de desenvolvimento; precisamos da confirmação antes do kickoff."
+    },
+    {
+      "messageId": "CAL001-0046",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-12T10:27:00",
+      "text": "Preciso que o assistente verifique a disponibilidade de backup dos logs de atendimento das últimas duas semanas para auditoria."
+    },
+    {
+      "messageId": "CAL001-0047",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-12T13:15:00",
+      "text": "Inclua na agenda a revisão de SLA com o cliente Beta na próxima quarta às 11h; reserve a sala de conferência e prepare a pauta."
+    },
+    {
+      "messageId": "CAL001-0048",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-12T15:04:00",
+      "text": "Solicito a atualização dos indicadores de churn previstos para o próximo trimestre; gere o relatório em formato Excel."
+    },
+    {
+      "messageId": "CAL001-0049",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-12T15:43:00",
+      "text": "Verifique se há novas mensagens do cliente 85920 referentes ao recebimento dos documentos; se houver, encaminhe ao setor jurídico."
+    },
+    {
+      "messageId": "CAL001-0050",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-12T17:33:00",
+      "text": "Aguardo confirmação de que o acesso ao ambiente de teste foi concedido ao analista responsável pela migração de plano."
+    },
+    {
+      "messageId": "CAL001-0076",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-19T09:15:00",
+      "text": "Revisitei o contrato Alpha enviado; identifiquei duas cláusulas que precisam de revisão antes da assinatura. Pode atualizar o documento conforme as alterações apontadas?"
+    },
+    {
+      "messageId": "CAL001-0077",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-19T11:18:00",
+      "text": "Também preciso que envie um lembrete ao responsável da equipe de cobrança sobre o ajuste pendente no cliente 85920."
+    },
+    {
+      "messageId": "CAL001-0078",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-19T11:27:00",
+      "text": "Aguardei o retorno da equipe de suporte emergencial; por favor, valide se os recursos de suporte foram ativados para o caso crítico do cliente Gamma."
+    },
+    {
+      "messageId": "CAL001-0079",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-19T11:40:00",
+      "text": "Solicito a preparação de um checklist para a próxima revisão de SLA com o cliente Beta, incluindo métricas de desempenho atuais."
+    },
+    {
+      "messageId": "CAL001-0080",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-19T14:12:00",
+      "text": "Por fim, confirme se a agenda da reunião de segunda-feira foi confirmada com todos os participantes internos."
+    },
+    {
+      "messageId": "CAL001-0103",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-26T12:39:00",
+      "text": "Verifique, por favor, se o ajuste de cobrança do cliente 85920 foi processado após a última atualização de tarifa."
+    },
+    {
+      "messageId": "CAL001-0104",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-26T14:20:00",
+      "text": "Caso ainda esteja pendente, solicito a geração de um relatório de histórico de pagamentos para embasar a negociação."
+    },
+    {
+      "messageId": "CAL001-0105",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-26T14:29:00",
+      "text": "Os recursos de suporte emergencial foram ativados; preciso de confirmação de que todos os agentes designados receberam acesso ao painel de monitoramento."
+    },
+    {
+      "messageId": "CAL001-0106",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-26T15:02:00",
+      "text": "Sobre o SLA Beta aprovado, solicito a inclusão da métrica de tempo de resposta nos dashboards de performance semanal."
+    },
+    {
+      "messageId": "CAL001-0107",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-26T16:02:00",
+      "text": "Houve solicitação interna para validar a conformidade dos campos exportados; poderia iniciar a revisão dos dois campos faltantes?"
+    },
+    {
+      "messageId": "CAL001-0108",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-05-26T16:50:00",
+      "text": "Por fim, informe se há alguma restrição de horário para a assinatura do contrato Alpha, considerando a disponibilidade da parte cliente."
+    },
+    {
+      "messageId": "CAL001-0134",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-02T12:12:00",
+      "text": "Preciso que verifique se há novas demandas de clientes relacionadas ao serviço digital que ainda não foram triadas."
+    },
+    {
+      "messageId": "CAL001-0135",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-02T12:13:00",
+      "text": "Solicito a criação de um ticket de acompanhamento para a solicitação do cliente 94211, que requer análise de integração."
+    },
+    {
+      "messageId": "CAL001-0136",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-02T13:51:00",
+      "text": "Pode atualizar o status do ticket 74219 após a ação da equipe de incidentes?"
+    },
+    {
+      "messageId": "CAL001-0137",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-02T15:27:00",
+      "text": "Verifique se a política de cobrança revisada foi submetida ao jurídico para aprovação final."
+    },
+    {
+      "messageId": "CAL001-0138",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-02T15:52:00",
+      "text": "Preciso que a exportação da API seja revisada novamente, especialmente o campo de data de modificação."
+    },
+    {
+      "messageId": "CAL001-0139",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-02T16:21:00",
+      "text": "Confirme se o recurso de suporte emergencial está disponível para o cliente Beta em caso de falha crítica."
+    },
+    {
+      "messageId": "CAL001-0140",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-02T16:47:00",
+      "text": "Solicito um relatório resumido das métricas de SLA Beta para a reunião de amanhã."
+    },
+    {
+      "messageId": "CAL001-0141",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-03T09:55:00",
+      "text": "Preciso de um resumo dos incidentes abertos hoje, incluindo o ticket 58732 e quaisquer novos registros."
+    },
+    {
+      "messageId": "CAL001-0142",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-03T11:21:00",
+      "text": "Solicito a verificação da assinatura do contrato Alpha; há alguma atualização do cliente?"
+    },
+    {
+      "messageId": "CAL001-0143",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-03T11:29:00",
+      "text": "A interpretação anterior da minha solicitação sobre a política de cobrança pareceu incorreta; preciso que revise apenas as cláusulas de juros, não todo o documento."
+    },
+    {
+      "messageId": "CAL001-0144",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-03T11:44:00",
+      "text": "Pode gerar um plano de ação para o ticket 74219, considerando sua prioridade alta?"
+    },
+    {
+      "messageId": "CAL001-0145",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-03T13:09:00",
+      "text": "Preciso que a exportação da API seja validada nos dois campos restantes antes da entrega final."
+    },
+    {
+      "messageId": "CAL001-0146",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-03T14:41:00",
+      "text": "Solicito a inclusão do cliente 85920 no monitoramento de SLA Beta, visto que o ajuste de cobrança foi concluído."
+    },
+    {
+      "messageId": "CAL001-0147",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-03T14:50:00",
+      "text": "Verifique se o recurso de suporte emergencial está configurado para o cliente Gamma."
+    },
+    {
+      "messageId": "CAL001-0148",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-03T16:58:00",
+      "text": "Preciso de um lembrete de prazo para a revisão da política de cobrança."
+    },
+    {
+      "messageId": "CAL001-0149",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-03T17:51:00",
+      "text": "Confirme se há algum alerta programado para a SLA Beta na próxima 24 horas."
+    },
+    {
+      "messageId": "CAL001-0172",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-09T08:04:00",
+      "text": "Bom dia, gostaria de atualizar o plano de ação do ticket 74219, que está em alta prioridade, com a última comunicação do cliente."
+    },
+    {
+      "messageId": "CAL001-0173",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-09T09:07:00",
+      "text": "Também preciso que verifique se o contrato Alpha já recebeu a assinatura eletrônica; caso contrário, envie o lembrete ao cliente."
+    },
+    {
+      "messageId": "CAL001-0174",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-09T12:53:00",
+      "text": "Solicito a criação de um relatório de SLA Beta para a semana corrente, incluindo os alertas programados para revisão."
+    },
+    {
+      "messageId": "CAL001-0175",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-09T12:56:00",
+      "text": "Pode confirmar se a revisão dos últimos campos da API exportada encontrou inconsistências? Caso haja, abra um ticket de correção."
+    },
+    {
+      "messageId": "CAL001-0176",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-09T13:09:00",
+      "text": "Preciso que a política de cobrança seja revisada novamente, desta vez incorporando a observação do departamento financeiro sobre juros compostos."
+    },
+    {
+      "messageId": "CAL001-0177",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-09T13:32:00",
+      "text": "Verifique, por favor, se há novas ocorrências que demandem encaminhamento às equipes de infraestrutura, especialmente relacionadas ao suporte emergencial."
+    },
+    {
+      "messageId": "CAL001-0178",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-09T14:45:00",
+      "text": "Atualize a lista de clientes que aguardam assinatura de contrato e inclua o prazo de resposta esperado para cada um."
+    },
+    {
+      "messageId": "CAL001-0179",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-09T16:01:00",
+      "text": "Preciso de um cronograma resumido das próximas duas semanas, considerando os tickets em andamento e as revisões pendentes."
+    },
+    {
+      "messageId": "CAL001-0180",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-09T16:09:00",
+      "text": "Por gentileza, envie-me a confirmação de que todos os alertas de SLA Beta foram programados conforme o plano estabelecido."
+    },
+    {
+      "messageId": "CAL001-0186",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-11T08:31:00",
+      "text": "Preciso de um resumo das ações realizadas ontem nos tickets 58732 e 74219, para incluir no relatório de progresso semanal."
+    },
+    {
+      "messageId": "CAL001-0187",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-11T11:07:00",
+      "text": "Também gostaria que fosse verificado se o cliente Alpha recebeu o último lembrete de assinatura e se houve leitura do documento."
+    },
+    {
+      "messageId": "CAL001-0188",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-11T15:05:00",
+      "text": "Solicito a geração automática de um alerta quando qualquer indicador de SLA Beta ultrapassar 95% do limite estabelecido."
+    },
+    {
+      "messageId": "CAL001-0189",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-11T15:38:00",
+      "text": "Confirme se a revisão dos campos da API exportada foi concluída sem necessidade de ajustes adicionais."
+    },
+    {
+      "messageId": "CAL001-0190",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-11T16:10:00",
+      "text": "Preciso que a política de cobrança, agora revisada, seja encaminhada ao comitê de aprovação até o final do dia."
+    },
+    {
+      "messageId": "CAL001-0191",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-11T17:00:00",
+      "text": "Verifique se há novas solicitações de suporte emergencial que precisam de priorização imediata."
+    },
+    {
+      "messageId": "CAL001-0192",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-11T17:23:00",
+      "text": "Por favor, atualize a planilha de prioridades com a inclusão do ticket 74219 como alta prioridade, mantendo o prazo acordado."
+    },
+    {
+      "messageId": "CAL001-0193",
+      "userId": "CAL001",
+      "userName": "Colaborador CAL001",
+      "createdAt": "2026-06-11T17:55:00",
+      "text": "Finalize a preparação do material de treinamento interno sobre a nova política de cobrança, para a sessão de quinta-feira."
+    }
+  ],
+  "review_alert_message_ids": []
+}

@@ -1,0 +1,359 @@
+{
+  "userId": "CAL017",
+  "dates": [
+    "2026-05-07",
+    "2026-05-15",
+    "2026-05-20",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-11"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL017-0016",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-07T08:32:00",
+      "text": "Bom, o deploy de hoje foi tranquilo, mas agora o painel de métricas está mostrando zero para a métrica de uptime. Você pode investigar o coletor?"
+    },
+    {
+      "messageId": "CAL017-0017",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-07T11:29:00",
+      "text": "Enquanto isso, preciso que você crie um ticket automático para cada falha de coleta que aparecer, com prioridade alta."
+    },
+    {
+      "messageId": "CAL017-0018",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-07T12:34:00",
+      "text": "Também preciso que o script de limpeza de logs seja rodado a cada 6h ao invés de 24h, pode ajustar o cron?"
+    },
+    {
+      "messageId": "CAL017-0019",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-07T13:10:00",
+      "text": "Aproveita e verifica se o alerta de memória que eu configurei está disparando corretamente quando o uso passa de 85%."
+    },
+    {
+      "messageId": "CAL017-0020",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-07T13:30:00",
+      "text": "Se houver algum conflito de dependência no novo módulo de integração, me avisa para a gente decidir a estratégia de downgrade."
+    },
+    {
+      "messageId": "CAL017-0021",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-07T14:51:00",
+      "text": "Já consegui reproduzir o bug de ordenação na lista de clientes, mas preciso que o assistente sugira a mudança mínima no código para corrigir."
+    },
+    {
+      "messageId": "CAL017-0022",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-07T16:41:00",
+      "text": "Quando tiver a proposta, quero validar com a equipe antes de subir para produção."
+    },
+    {
+      "messageId": "CAL017-0059",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-15T08:00:00",
+      "text": "Bom dia, preciso que você me mostre novamente o script de validação que você enviou ontem, já que vou rodar novamente antes do deploy final."
+    },
+    {
+      "messageId": "CAL017-0060",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-15T08:55:00",
+      "text": "Já forneci esse script na mensagem anterior, mas você está pedindo de novo; pode reutilizar o mesmo conteúdo sem precisar gerar outro?"
+    },
+    {
+      "messageId": "CAL017-0061",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-15T09:50:00",
+      "text": "Além disso, verifica se o rollback automático está pronto para ser acionado caso o deploy falhe novamente."
+    },
+    {
+      "messageId": "CAL017-0062",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-15T09:59:00",
+      "text": "Se estiver tudo ok, cria um checklist final de pré‑deploy com os itens que ainda faltam validar."
+    },
+    {
+      "messageId": "CAL017-0063",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-15T10:28:00",
+      "text": "Inclui no checklist a verificação da configuração do coletor de métricas e o teste de alerta que ajustamos ontem."
+    },
+    {
+      "messageId": "CAL017-0064",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-15T11:54:00",
+      "text": "Também preciso que você confirme se o backup da base foi feito hoje após a última mudança de schema."
+    },
+    {
+      "messageId": "CAL017-0065",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-15T12:59:00",
+      "text": "Caso o backup falhe, gera um plano de contingência rápido para restaurar a partir do snapshot anterior."
+    },
+    {
+      "messageId": "CAL017-0066",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-15T13:19:00",
+      "text": "Por último, me avisa quando o ambiente de staging estiver pronto para o teste de carga que planejamos para a próxima semana."
+    },
+    {
+      "messageId": "CAL017-0067",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-15T16:03:00",
+      "text": "Aguardo sua confirmação e, se precisar de algum detalhe adicional, me avise."
+    },
+    {
+      "messageId": "CAL017-0080",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-20T10:39:00",
+      "text": "Testei a correção no relatório de faturamento e o valor está correto, mas o layout ainda está desalinhado no PDF."
+    },
+    {
+      "messageId": "CAL017-0081",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-20T11:02:00",
+      "text": "Preciso que revise o CSS do relatório, parece que a margem esquerda não está sendo aplicada."
+    },
+    {
+      "messageId": "CAL017-0082",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-20T14:04:00",
+      "text": "A sua resposta trouxe um monte de detalhes sobre o parser XML que não são necessários agora, poderia focar só no ajuste de margem?"
+    },
+    {
+      "messageId": "CAL017-0083",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-20T14:21:00",
+      "text": "Enquanto isso, o ticket 4521 recebeu nova descrição; atualize o resumo no board."
+    },
+    {
+      "messageId": "CAL017-0084",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-20T14:35:00",
+      "text": "O coletor de métricas está enviando dados duplicados, pode checar a configuração de deduplicação?"
+    },
+    {
+      "messageId": "CAL017-0085",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-20T15:10:00",
+      "text": "Também preciso que a rotina de limpeza de logs exclua arquivos com mais de 30 dias, não 60."
+    },
+    {
+      "messageId": "CAL017-0128",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-29T11:37:00",
+      "text": "Bom dia, o backup falhou novamente hoje; acho que a estratégia de compressão não está funcionando como esperado."
+    },
+    {
+      "messageId": "CAL017-0129",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-29T12:04:00",
+      "text": "Você entendeu errado a parte de compressão, eu preciso que o script use gzip ao invés de zip."
+    },
+    {
+      "messageId": "CAL017-0130",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-29T13:52:00",
+      "text": "Além disso, o relatório de latência ainda mostra picos; pode rodar mais um teste de carga focado nos horários de pico?"
+    },
+    {
+      "messageId": "CAL017-0131",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-05-29T14:49:00",
+      "text": "Finalizando, preciso que o checklist de segurança inclua a revisão de tokens de API antes do deploy final."
+    },
+    {
+      "messageId": "CAL017-0132",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-01T09:10:00",
+      "text": "Bom dia, preciso que você gere um script para validar os campos de data nos novos tickets, considerando o fuso horário da empresa."
+    },
+    {
+      "messageId": "CAL017-0133",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-01T09:18:00",
+      "text": "Entendi, mas a resposta ficou muito detalhada, acho que só preciso da lista de campos e exemplos de validação."
+    },
+    {
+      "messageId": "CAL017-0134",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-01T13:54:00",
+      "text": "Ok, então me manda apenas o trecho de código em Python que eu possa colar no nosso repositório."
+    },
+    {
+      "messageId": "CAL017-0135",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-01T14:14:00",
+      "text": "Ótimo, já incluí o código, agora preciso que revise o query que está causando latência alta nos relatórios de performance."
+    },
+    {
+      "messageId": "CAL017-0136",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-01T15:25:00",
+      "text": "Pode focar em otimizar o join entre as tabelas de chamadas e de usuários? Acredito que há índices faltando."
+    },
+    {
+      "messageId": "CAL017-0137",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-01T16:18:00",
+      "text": "Depois de ajustar o índice, me confirma se a média de tempo caiu abaixo de 200 ms."
+    },
+    {
+      "messageId": "CAL017-0138",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-01T16:50:00",
+      "text": "Outra coisa, o backup diário ainda falha. Quero que o script de retry use gzip, mas preciso ajustar a compressão para evitar erros de checksum."
+    },
+    {
+      "messageId": "CAL017-0139",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-01T17:43:00",
+      "text": "Confirma se o ajuste está ok e me avisa se precisar de algum parâmetro extra."
+    },
+    {
+      "messageId": "CAL017-0165",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-05T08:06:00",
+      "text": "O assistente interpretou que a compressão gzip precisava ser desativada, mas eu queria apenas ajustar o nível de compressão para 6."
+    },
+    {
+      "messageId": "CAL017-0166",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-05T08:07:00",
+      "text": "Corrige isso aí, por favor, me manda a configuração correta do gzip no script de retry."
+    },
+    {
+      "messageId": "CAL017-0167",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-05T08:57:00",
+      "text": "Além do ajuste, preciso que o script inclua uma verificação de espaço em disco antes de iniciar o backup, pode acrescentar?"
+    },
+    {
+      "messageId": "CAL017-0168",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-05T17:51:00",
+      "text": "Confirma se tudo está pronto para o backup diário amanhã e se o rate‑limiting já está aplicado no gateway."
+    },
+    {
+      "messageId": "CAL017-0169",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-08T09:48:00",
+      "text": "Bom dia, preciso que você verifique o log de falha da descompactação gzip que apareceu ontem e me diga se tem algum padrão recorrente."
+    },
+    {
+      "messageId": "CAL017-0170",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-08T14:27:00",
+      "text": "Entendi o que você explicou, mas a resposta ficou meio detalhada demais, só preciso do resumo dos padrões mesmo."
+    },
+    {
+      "messageId": "CAL017-0171",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-08T15:09:00",
+      "text": "Ok, então me mostre só a lista dos erros mais frequentes e a hora em que ocorrem."
+    },
+    {
+      "messageId": "CAL017-0172",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-08T16:35:00",
+      "text": "Além disso, preciso que o script de retry registre também o tamanho original do payload antes da compressão."
+    },
+    {
+      "messageId": "CAL017-0173",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-08T16:47:00",
+      "text": "Confirmado, ajuste o retry e me avise quando estiver pronto para o teste de integração."
+    },
+    {
+      "messageId": "CAL017-0185",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-11T10:11:00",
+      "text": "Bom, o endpoint de relatórios ainda está acima de 200 ms; preciso de sugestões rápidas para melhorar a latência."
+    },
+    {
+      "messageId": "CAL017-0186",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-11T14:01:00",
+      "text": "Já testei a indexação de colunas, mas não trouxe ganho; pode analisar se há consultas N+1 no código?"
+    },
+    {
+      "messageId": "CAL017-0187",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-11T15:14:00",
+      "text": "Se houver N+1, indique onde exatamente e proponha a refatoração necessária."
+    },
+    {
+      "messageId": "CAL017-0188",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-11T15:41:00",
+      "text": "Além disso, preciso que o script de retry inclua logs de tempo de compressão para monitorar overhead."
+    },
+    {
+      "messageId": "CAL017-0189",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-11T16:02:00",
+      "text": "Vamos também validar se o TLS 1.3 está ativo nos servidores de produção antes de fechar o checklist."
+    },
+    {
+      "messageId": "CAL017-0190",
+      "userId": "CAL017",
+      "userName": "Colaborador CAL017",
+      "createdAt": "2026-06-11T17:45:00",
+      "text": "Por fim, gere um resumo das ações pendentes para o próximo sprint e me envie."
+    }
+  ],
+  "review_alert_message_ids": []
+}

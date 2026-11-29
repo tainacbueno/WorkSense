@@ -1,0 +1,457 @@
+{
+  "userId": "CAL023",
+  "dates": [
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-19",
+    "2026-05-27",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-10",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL023-0025",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T08:22:00",
+      "text": "Iniciei a preparação da release 4.5 para a próxima semana; preciso da lista de mudanças incluídas no changelog até agora."
+    },
+    {
+      "messageId": "CAL023-0026",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T09:53:00",
+      "text": "A lista veio, mas a sugestão de agrupar por módulo não ajudou a encontrar a mudança de segurança que eu precisava; pode destacar só a correção CVE‑2025‑1123?"
+    },
+    {
+      "messageId": "CAL023-0027",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T10:38:00",
+      "text": "Além da correção de segurança, preciso confirmar se o deploy script já inclui a etapa de migração de dados para a nova tabela de auditoria."
+    },
+    {
+      "messageId": "CAL023-0028",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T12:11:00",
+      "text": "Se ainda não inclui, adiciona a etapa de carga incremental após a criação da tabela?"
+    },
+    {
+      "messageId": "CAL023-0029",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T12:54:00",
+      "text": "Preciso ainda validar se o teste automatizado de integração está passando com a nova versão do framework de testes."
+    },
+    {
+      "messageId": "CAL023-0030",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T13:06:00",
+      "text": "O teste falhou no módulo de notificações; tem como gerar o log detalhado desse módulo para analisar o motivo?"
+    },
+    {
+      "messageId": "CAL023-0031",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T13:10:00",
+      "text": "Com o log em mãos, vejo que falta a configuração da fila RabbitMQ; pode me passar o comando de criação da fila ‘notif_queue’?"
+    },
+    {
+      "messageId": "CAL023-0032",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T14:22:00",
+      "text": "Depois de criar a fila, preciso que o assistente rode novamente o teste de integração para garantir que tudo está OK."
+    },
+    {
+      "messageId": "CAL023-0033",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T14:40:00",
+      "text": "Teste rodou, mas ainda há um warning sobre versão de biblioteca desatualizada; qual seria a versão recomendada para o pacote ‘httpclient’?"
+    },
+    {
+      "messageId": "CAL023-0034",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-08T15:01:00",
+      "text": "Obrigado, vou atualizar a dependência e fechar a release. Depois agendo a implantação para a quinta‑feira."
+    },
+    {
+      "messageId": "CAL023-0035",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-11T11:47:00",
+      "text": "Preciso que a migração de auditoria esteja pronta para a produção; preciso confirmar quais tabelas ainda precisam de ajuste nos scripts."
+    },
+    {
+      "messageId": "CAL023-0036",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-11T11:55:00",
+      "text": "A sugestão que você deu sobre usar o view para validar os logs não resolveu a dúvida, ainda não consigo ver a consistência dos registros."
+    },
+    {
+      "messageId": "CAL023-0037",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-11T12:01:00",
+      "text": "Você pode me indicar como montar um ambiente de teste rápido para validar o cache que ajustamos ontem?"
+    },
+    {
+      "messageId": "CAL023-0038",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-11T12:50:00",
+      "text": "Qual a versão exata do httpclient que falta na dependência da release 4.5?"
+    },
+    {
+      "messageId": "CAL023-0039",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-11T12:58:00",
+      "text": "A release 4.5 está aguardando essa dependência, a janela de deploy está marcada para quinta‑feira, certo?"
+    },
+    {
+      "messageId": "CAL023-0040",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-11T13:06:00",
+      "text": "Durante o teste do ajuste de cache, o servidor ficou inesperadamente indisponível por 5 min; preciso entender o que causou isso."
+    },
+    {
+      "messageId": "CAL023-0041",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-11T16:32:00",
+      "text": "Seria possível priorizar a validação de performance pós‑ajuste de cache antes do deploy?"
+    },
+    {
+      "messageId": "CAL023-0042",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-11T16:48:00",
+      "text": "Acho que, por enquanto, é isso. Me avise se precisar de algo antes da reunião de amanhã."
+    },
+    {
+      "messageId": "CAL023-0071",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T08:35:00",
+      "text": "Acabei de abrir o ticket 4521 sobre o erro de cálculo no relatório de faturamento, preciso que o assistente gere o script de correção de SQL."
+    },
+    {
+      "messageId": "CAL023-0072",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T08:41:00",
+      "text": "Além disso, tem como validar se o cache está sendo usado corretamente nas novas queries?"
+    },
+    {
+      "messageId": "CAL023-0073",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T10:15:00",
+      "text": "Aproveitando, preciso também de um checklist rápido para o teste de performance pós‑deploy."
+    },
+    {
+      "messageId": "CAL023-0074",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T11:10:00",
+      "text": "Sobre a dependência httpclient, preciso saber a última versão estável e se há breaking changes."
+    },
+    {
+      "messageId": "CAL023-0075",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T11:11:00",
+      "text": "Preciso que o assistente me mostre o diff entre a branch atual e a master para a release 4.5."
+    },
+    {
+      "messageId": "CAL023-0076",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T15:15:00",
+      "text": "Tem alguma sugestão de ferramenta para monitorar o consumo de memória durante os testes de carga?"
+    },
+    {
+      "messageId": "CAL023-0077",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T16:00:00",
+      "text": "Também gostaria de gerar um resumo dos chamados abertos nos últimos três dias, focando nos que ainda estão pendentes."
+    },
+    {
+      "messageId": "CAL023-0078",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T16:30:00",
+      "text": "Pode me indicar onde está o log de auditoria que foi migrado para produção?"
+    },
+    {
+      "messageId": "CAL023-0079",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T16:35:00",
+      "text": "Preciso de um comando para limpar o cache de teste sem afetar o ambiente de produção."
+    },
+    {
+      "messageId": "CAL023-0080",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-19T17:14:00",
+      "text": "Por fim, confirma se a janela de manutenção de quinta‑feira ainda está de pé e quais são os blocos de tempo reservados."
+    },
+    {
+      "messageId": "CAL023-0111",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-27T09:41:00",
+      "text": "Recebi feedback de que a mensagem de erro ao validar o XML está muito genérica; precisamos detalhar o ponto exato da falha."
+    },
+    {
+      "messageId": "CAL023-0112",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-27T09:55:00",
+      "text": "Preciso de um exemplo de exceção customizada que inclua o número da linha e a descrição do erro de validação."
+    },
+    {
+      "messageId": "CAL023-0113",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-27T10:21:00",
+      "text": "A resposta trouxe mais detalhes de que eu precisava, incluindo a implementação completa da classe, mas era mais do que o necessário para o meu caso imediato."
+    },
+    {
+      "messageId": "CAL023-0114",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-27T10:50:00",
+      "text": "Obrigado, mas só preciso da assinatura da classe e um exemplo rápido de uso, sem todo o boilerplate extra."
+    },
+    {
+      "messageId": "CAL023-0115",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-27T13:20:00",
+      "text": "Com a assinatura já consigo adaptar a exceção ao meu código; vou inserir no módulo de parsing agora."
+    },
+    {
+      "messageId": "CAL023-0116",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-27T13:38:00",
+      "text": "Depois de inserir, preciso atualizar a documentação interna – tem algum template de changelog que eu deva seguir?"
+    },
+    {
+      "messageId": "CAL023-0117",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-05-27T13:59:00",
+      "text": "Ótimo, vou usar o template padrão da equipe de docs e publicar a mudança no Confluence assim que o PR for aprovado."
+    },
+    {
+      "messageId": "CAL023-0140",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-02T09:12:00",
+      "text": "Hoje vou focar na correção dos relatórios que falham quando o campo ‘status’ vem nulo. Preciso de um guard clause no formatter."
+    },
+    {
+      "messageId": "CAL023-0141",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-02T09:16:00",
+      "text": "Também preciso atualizar a documentação do endpoint /tickets, inclua o novo parâmetro de filtro por prioridade."
+    },
+    {
+      "messageId": "CAL023-0142",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-02T09:22:00",
+      "text": "Sobre o httpclient, consegui usar um mock, mas o CI ainda reclama de dependência não resolvida. Tem alguma sugestão?"
+    },
+    {
+      "messageId": "CAL023-0143",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-02T10:17:00",
+      "text": "A prioridade da correção dos logs subiu, então a auditoria deve ser revisada antes do merge da release."
+    },
+    {
+      "messageId": "CAL023-0144",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-02T10:32:00",
+      "text": "Confirmando, o checklist de métricas já está no repositório, só falta a validação final do número de chamadas por minuto."
+    },
+    {
+      "messageId": "CAL023-0145",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-03T09:07:00",
+      "text": "Comecei a validar o merge da release 4.5, mas encontrei um erro de formatação nos logs de erro que impede a leitura no Kibana."
+    },
+    {
+      "messageId": "CAL023-0146",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-03T10:10:00",
+      "text": "Preciso de um patch rápido para padronizar a mensagem de erro antes do deploy de quinta."
+    },
+    {
+      "messageId": "CAL023-0147",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-03T10:56:00",
+      "text": "A sugestão que você deu não resolveu o problema; ainda vejo a mesma falha ao buscar logs por usuário."
+    },
+    {
+      "messageId": "CAL023-0148",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-03T11:14:00",
+      "text": "Então, preciso de uma abordagem diferente: talvez alterar o layout do JSON antes de enviá‑lo ao Elasticsearch?"
+    },
+    {
+      "messageId": "CAL023-0149",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-03T11:52:00",
+      "text": "Também preciso ajustar o teste unitário que falha por causa do novo campo ‘audit_id’."
+    },
+    {
+      "messageId": "CAL023-0150",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-03T14:12:00",
+      "text": "Já deixei o script de rollback versionado, só falta incluir a verificação de integridade pós‑deploy."
+    },
+    {
+      "messageId": "CAL023-0151",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-03T15:20:00",
+      "text": "Sobre o monitoramento pós‑deploy, falta só a métrica de latência média; como eu gero esse gráfico automaticamente?"
+    },
+    {
+      "messageId": "CAL023-0152",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-03T15:49:00",
+      "text": "A aprovação do httpclient ainda está em aberto, mas o time de QA quer avançar. Como contorno essa pendência?"
+    },
+    {
+      "messageId": "CAL023-0153",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-03T16:50:00",
+      "text": "Enfim, preciso alinhar com o product owner a data final do deploy, caso haja atrasos nas correções."
+    },
+    {
+      "messageId": "CAL023-0177",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-10T08:57:00",
+      "text": "Acabei de receber o alerta de que o monitoramento de latência está mostrando picos acima de 500 ms em alguns endpoints críticos."
+    },
+    {
+      "messageId": "CAL023-0178",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-10T09:03:00",
+      "text": "Quero isolar se o problema vem do banco ou da camada de rede; tem algum endpoint de health que eu possa consultar rapidamente?"
+    },
+    {
+      "messageId": "CAL023-0179",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-10T11:00:00",
+      "text": "A resposta trouxe muito detalhe técnico sobre a stack completa, mas eu só preciso do comando curl para o health check da API principal."
+    },
+    {
+      "messageId": "CAL023-0180",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-10T15:08:00",
+      "text": "Obrigado, já executei o curl e o retorno está OK. Ainda assim, os picos continuam, então devo olhar para o pool de conexões do httpclient."
+    },
+    {
+      "messageId": "CAL023-0181",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-10T15:39:00",
+      "text": "Vou habilitar o pool de conexões com limite máximo de 200 e monitorar se a latência melhora nas próximas horas."
+    },
+    {
+      "messageId": "CAL023-0182",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-10T16:14:00",
+      "text": "Atualizei a configuração, agora preciso validar se o metric collector está recebendo os novos valores de timeout."
+    },
+    {
+      "messageId": "CAL023-0193",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-12T09:00:00",
+      "text": "Cheguei ao final da revisão do release 4.5; tudo parece ok, mas preciso confirmar se o rollback automático está realmente ativado nos ambientes de teste."
+    },
+    {
+      "messageId": "CAL023-0194",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-12T09:07:00",
+      "text": "A resposta interpretou que eu queria desativar o rollback, mas eu só queria a confirmação de que ele está ativo, pode checar o status novamente?"
+    },
+    {
+      "messageId": "CAL023-0195",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-12T10:50:00",
+      "text": "Confirmei que o rollback está ativo, agora preciso validar as métricas de latência coletadas ontem depois da mudança no httpclient."
+    },
+    {
+      "messageId": "CAL023-0196",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-12T15:35:00",
+      "text": "Os valores estão dentro do SLA, porém notei que um endpoint específico ainda tem variação alta; vamos abrir um chamado para investigar isso?"
+    },
+    {
+      "messageId": "CAL023-0197",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-12T16:34:00",
+      "text": "Sim, cria o chamado com prioridade alta e anexa os logs de latência dos últimos 30 minutos."
+    },
+    {
+      "messageId": "CAL023-0198",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-12T16:45:00",
+      "text": "Enquanto isso, vou rodar um teste de carga focado nesse endpoint para ter mais dados."
+    },
+    {
+      "messageId": "CAL023-0199",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-12T17:11:00",
+      "text": "Após o teste, volto aqui para atualizar o status do chamado e ver se precisamos ajustar o pool de conexões novamente."
+    },
+    {
+      "messageId": "CAL023-0200",
+      "userId": "CAL023",
+      "userName": "Colaborador CAL023",
+      "createdAt": "2026-06-12T17:22:00",
+      "text": "Por fim, preciso que o assistente agende um lembrete para revisar a aprovação final do httpclient na reunião de segunda‑feira."
+    }
+  ],
+  "review_alert_message_ids": []
+}
