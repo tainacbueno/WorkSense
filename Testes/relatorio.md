@@ -10,10 +10,10 @@
 
 | Perfil | ΔCom | ΔProf | Sinalização |
 |---|---:|---:|---|
-| A | -0.51 | +0.00 | Nenhuma |
-| B | -4.68 | +0.00 | Comunicacional |
-| C | -1.43 | -24.63 | Profissional |
-| D | -5.99 | -18.07 | Ambas |
+| A | +0.10 | +0.00 | Nenhuma |
+| B | -4.35 | +0.00 | Comunicacional |
+| C | -0.62 | -24.63 | Profissional |
+| D | -5.04 | -18.07 | Ambas |
 
 ## Dependência dos limiares
 
@@ -21,7 +21,7 @@
 
 | Limiar de queda (pontos) | Perfis sinalizados |
 |---:|---|
-| 1 | B, C, D |
+| 1 | B, D |
 | 2 | B, D |
 | 3 | B, D |
 | 4 | B, D |
@@ -45,17 +45,17 @@
 
 | Perfil | Referência -> controle | Controle -> reanálise |
 |---|---:|---:|
-| A | -2.09 | -1.29 |
-| B | -2.79 | -1.75 |
-| C | -2.15 | +0.74 |
-| D | -1.66 | -4.94 |
+| A | +0.42 | -1.04 |
+| B | -0.07 | -3.52 |
+| C | +0.20 | +0.52 |
+| D | -0.85 | -5.27 |
 
 ## Sensibilidade das decisões aos parâmetros (limiares apenas demonstrativos)
 
 | Dimensão | Perfil | Número de variantes sinalizando / total |
 |---|---|---:|
 | Comunicacional | A | 0/28 |
-| Comunicacional | B | 27/28 |
+| Comunicacional | B | 23/28 |
 | Comunicacional | C | 0/28 |
 | Comunicacional | D | 28/28 |
 | Profissional | A | 0/27 |

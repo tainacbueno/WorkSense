@@ -1,0 +1,171 @@
+{
+  "version": "profissional_v2_definitiva",
+  "freeze_sha256": "ec89a1c4cbaf5ab8ea7f42f84d773972d3763f8e00768118909a6b1f01e06a6c",
+  "manifest_sha256": "91835e543c1674cae9ddbe0288a8f48a66f6068c14bc16b06b7cffe8c125c3f1",
+  "prediction_hashes": {
+    "comunicacional": "b1ef538d99d563f18c6b1a4b9c8552224f775c4c778fbe8a208b3958b54cd23f",
+    "profissional": "798b6c8ec788f89c93623a856b39af9473e145c896813340a6d830a32cefc83e"
+  },
+  "profiles": {
+    "TST001": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST002": {
+      "group": "D",
+      "professional_intensity": "leve"
+    },
+    "TST003": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST004": {
+      "group": "D",
+      "professional_intensity": "leve"
+    },
+    "TST005": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST006": {
+      "group": "C",
+      "professional_intensity": "acentuada"
+    },
+    "TST007": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST008": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST009": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST010": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST011": {
+      "group": "D",
+      "professional_intensity": "acentuada"
+    },
+    "TST012": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST013": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST014": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST015": {
+      "group": "D",
+      "professional_intensity": "acentuada"
+    },
+    "TST016": {
+      "group": "C",
+      "professional_intensity": "leve"
+    },
+    "TST017": {
+      "group": "D",
+      "professional_intensity": "leve"
+    },
+    "TST018": {
+      "group": "D",
+      "professional_intensity": "acentuada"
+    },
+    "TST019": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST020": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST021": {
+      "group": "C",
+      "professional_intensity": "acentuada"
+    },
+    "TST022": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST023": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST024": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST025": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST026": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST027": {
+      "group": "C",
+      "professional_intensity": "acentuada"
+    },
+    "TST028": {
+      "group": "D",
+      "professional_intensity": "acentuada"
+    },
+    "TST029": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST030": {
+      "group": "A",
+      "professional_intensity": "estavel"
+    },
+    "TST031": {
+      "group": "C",
+      "professional_intensity": "leve"
+    },
+    "TST032": {
+      "group": "C",
+      "professional_intensity": "acentuada"
+    },
+    "TST033": {
+      "group": "C",
+      "professional_intensity": "leve"
+    },
+    "TST034": {
+      "group": "D",
+      "professional_intensity": "acentuada"
+    },
+    "TST035": {
+      "group": "C",
+      "professional_intensity": "acentuada"
+    },
+    "TST036": {
+      "group": "B",
+      "professional_intensity": "estavel"
+    },
+    "TST037": {
+      "group": "D",
+      "professional_intensity": "leve"
+    },
+    "TST038": {
+      "group": "C",
+      "professional_intensity": "leve"
+    },
+    "TST039": {
+      "group": "C",
+      "professional_intensity": "leve"
+    },
+    "TST040": {
+      "group": "D",
+      "professional_intensity": "leve"
+    }
+  }
+}

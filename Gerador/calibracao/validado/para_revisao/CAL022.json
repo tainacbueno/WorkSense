@@ -1,0 +1,450 @@
+{
+  "userId": "CAL022",
+  "dates": [
+    "2026-05-05",
+    "2026-05-12",
+    "2026-05-22",
+    "2026-05-29",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-10"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL022-0007",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T08:08:00",
+      "text": "Pela manhã, surgiu uma demanda nova: cliente reclamou que o link de pagamento gera erro 502. Preciso do passo a passo para reproduzir o erro."
+    },
+    {
+      "messageId": "CAL022-0008",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T09:25:00",
+      "text": "Tem como me dizer qual ambiente está sendo usado (produção ou teste) quando ocorre esse erro?"
+    },
+    {
+      "messageId": "CAL022-0009",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T11:20:00",
+      "text": "É no ambiente de produção, já verifiquei que o cliente está usando navegador Chrome na versão 122."
+    },
+    {
+      "messageId": "CAL022-0010",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T12:34:00",
+      "text": "Certo, então preciso do log de erros das últimas 24h para o endpoint de pagamento. Pode me trazer?"
+    },
+    {
+      "messageId": "CAL022-0011",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T14:54:00",
+      "text": "Obrigado pelos logs. Vejo que há falha de timeout. Você tem algum workaround temporário que eu possa passar ao cliente?"
+    },
+    {
+      "messageId": "CAL022-0012",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T15:19:00",
+      "text": "Se puder, gera um link alternativo de pagamento que use a API v2, já que v1 está instável. Preciso enviar agora."
+    },
+    {
+      "messageId": "CAL022-0013",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T15:31:00",
+      "text": "Link alternativo criado, já encaminhei ao cliente. Vou ficar de olho nas respostas dele hoje."
+    },
+    {
+      "messageId": "CAL022-0014",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T16:22:00",
+      "text": "Acabei de receber retorno: o cliente ainda vê erro 502. Parece que o problema persiste no backend. Preciso escalar isso para a equipe de infraestrutura."
+    },
+    {
+      "messageId": "CAL022-0015",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T17:10:00",
+      "text": "Por favor, abre um chamado de prioridade alta para a equipe de infra com o ID do ticket 2026-5178 e inclui os logs que enviei."
+    },
+    {
+      "messageId": "CAL022-0016",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-05T17:33:00",
+      "text": "Chamado aberto, aguardo confirmação de recebimento. Enquanto isso, mantenho o cliente informado de que estamos trabalhando."
+    },
+    {
+      "messageId": "CAL022-0038",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-12T09:40:00",
+      "text": "Cheguei ao atendimento da demanda 927, preciso validar o número da conta do cliente antes de prosseguir, pode me trazer os últimos três pagamentos?"
+    },
+    {
+      "messageId": "CAL022-0039",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-12T11:13:00",
+      "text": "Recebi a lista, mas falta o pagamento de 15/04; tem como confirmar esse lançamento?"
+    },
+    {
+      "messageId": "CAL022-0040",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-12T11:31:00",
+      "text": "Sobre o incidente 502, o assistente indicou abrir um ticket de prioridade alta, já fiz isso, só preciso do número de protocolo para registrar aqui."
+    },
+    {
+      "messageId": "CAL022-0041",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-12T12:02:00",
+      "text": "Aproveitando, o cliente da demanda 1123 pediu um extrato detalhado dos últimos 30 dias, preciso que o assistente gere esse relatório em CSV."
+    },
+    {
+      "messageId": "CAL022-0042",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-12T13:59:00",
+      "text": "Confirma se o link de pagamento que a equipe de cobrança enviou ontem já foi ativado no portal do cliente?"
+    },
+    {
+      "messageId": "CAL022-0043",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-12T14:17:00",
+      "text": "Outra coisa, o cliente da fila alta solicitou a atualização do SLA para 2 horas, tem como ajustar isso no sistema?"
+    },
+    {
+      "messageId": "CAL022-0044",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-12T14:21:00",
+      "text": "O assistente sugeriu usar o modelo padrão de resposta, mas preciso incluir um parágrafo sobre a revisão do ticket 2026-5143, como faço isso na template?"
+    },
+    {
+      "messageId": "CAL022-0045",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-12T16:15:00",
+      "text": "Sobre o workshop, já está confirmado meu cadastro, mas preciso saber o horário exato da sessão de terça‑feira."
+    },
+    {
+      "messageId": "CAL022-0046",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-12T16:27:00",
+      "text": "Finalizando o dia, preciso que o assistente registre a pendência da resposta da infraestrutura e o novo link de pagamento como itens críticos no meu dashboard."
+    },
+    {
+      "messageId": "CAL022-0091",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-22T09:39:00",
+      "text": "Bom dia, o link de pagamento foi aprovado e já enviei ao cliente 8421, confirme o recebimento."
+    },
+    {
+      "messageId": "CAL022-0092",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-22T10:43:00",
+      "text": "A resposta anterior trouxe muitos detalhes sobre o processo de aprovação, mas eu só precisava da confirmação de que está pronto para envio."
+    },
+    {
+      "messageId": "CAL022-0093",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-22T11:38:00",
+      "text": "Sobre o ticket 2026-5143, o cliente acabou de assinar, então a revisão final pode ser concluída agora."
+    },
+    {
+      "messageId": "CAL022-0094",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-22T13:14:00",
+      "text": "O incidente 502 começou a ser corrigido às 14h, tudo conforme o planejado?"
+    },
+    {
+      "messageId": "CAL022-0095",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-22T13:58:00",
+      "text": "Preciso que a equipe de suporte registre a conclusão do incidente assim que terminar, pode abrir o registro?"
+    },
+    {
+      "messageId": "CAL022-0096",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-22T14:01:00",
+      "text": "Ainda tenho a pendência da resposta da infraestrutura sobre a integração do novo módulo, tem alguma atualização?"
+    },
+    {
+      "messageId": "CAL022-0097",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-22T14:45:00",
+      "text": "Lembrete: amanhã tem reunião de alinhamento de prioridades às 11h, preciso enviar a pauta para todos."
+    },
+    {
+      "messageId": "CAL022-0098",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-22T17:05:00",
+      "text": "Se precisar de algum dado adicional para o relatório semanal, avisa que eu gero aqui."
+    },
+    {
+      "messageId": "CAL022-0099",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-22T17:49:00",
+      "text": "Por fim, confirmo que todas as ações de hoje foram concluídas, aguardando apenas a finalização do registro de suporte."
+    },
+    {
+      "messageId": "CAL022-0130",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-29T08:00:00",
+      "text": "Os participantes do workshop enviaram avaliações, preciso consolidar os resultados para o relatório final."
+    },
+    {
+      "messageId": "CAL022-0131",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-29T12:20:00",
+      "text": "Sua última resposta trouxe muitos detalhes sobre o formulário de avaliação, só preciso do resumo dos pontos principais."
+    },
+    {
+      "messageId": "CAL022-0132",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-29T12:23:00",
+      "text": "A integração do novo módulo ainda está sem resposta; vamos precisar de uma solução alternativa para o cliente 3078."
+    },
+    {
+      "messageId": "CAL022-0133",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-29T14:07:00",
+      "text": "O cliente 3078 pediu uma estimativa de prazo para a funcionalidade; pode gerar uma previsão baseada no backlog?"
+    },
+    {
+      "messageId": "CAL022-0134",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-29T14:52:00",
+      "text": "Confirmo que o ticket 2026-5271 está em análise pela equipe de desenvolvimento, aguardo retorno."
+    },
+    {
+      "messageId": "CAL022-0135",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-29T17:19:00",
+      "text": "Precisamos fechar o registro de incidente 502 oficialmente; já tem a assinatura do responsável?"
+    },
+    {
+      "messageId": "CAL022-0136",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-05-29T17:33:00",
+      "text": "Por enquanto, não tenho novas demandas, só monitorar as pendências até amanhã."
+    },
+    {
+      "messageId": "CAL022-0153",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-04T09:26:00",
+      "text": "Comecei a montar o relatório de desempenho para o workshop, mas falta a última métrica de uso do recurso Y."
+    },
+    {
+      "messageId": "CAL022-0154",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-04T10:14:00",
+      "text": "Consegue extrair essa métrica da base de dados? Preciso do valor até o fim do dia."
+    },
+    {
+      "messageId": "CAL022-0155",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-04T12:08:00",
+      "text": "Já tenho a métrica, obrigado. Agora preciso que o assistente gere um resumo executivo para o material do workshop."
+    },
+    {
+      "messageId": "CAL022-0156",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-04T12:12:00",
+      "text": "Ajusta o resumo incluindo a comparação com o mês anterior, como combinamos na última reunião."
+    },
+    {
+      "messageId": "CAL022-0157",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-04T13:22:00",
+      "text": "Também preciso que a apresentação tenha o slide de riscos atualizados; já temos os dados, só falta formatar."
+    },
+    {
+      "messageId": "CAL022-0158",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-04T14:18:00",
+      "text": "Sobre o incidente 502, a assinatura de encerramento foi recebida hoje. Fecha o ticket e atualiza o dashboard."
+    },
+    {
+      "messageId": "CAL022-0159",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-04T16:40:00",
+      "text": "Por fim, lembra de atualizar o calendário com o workshop reprogramado para 11h na terça."
+    },
+    {
+      "messageId": "CAL022-0160",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-05T08:46:00",
+      "text": "Bom dia, preciso checar se o cliente 8421 aceitou o novo prazo que enviamos ontem."
+    },
+    {
+      "messageId": "CAL022-0161",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-05T10:44:00",
+      "text": "A resposta que você deu inclui muitos detalhes sobre o processo interno, mas eu só preciso saber se o cliente confirmou ou não. Pode resumir?"
+    },
+    {
+      "messageId": "CAL022-0162",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-05T11:51:00",
+      "text": "Se o cliente ainda não respondeu, preciso que eu envie um lembrete automático às 16h."
+    },
+    {
+      "messageId": "CAL022-0163",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-05T12:55:00",
+      "text": "Sobre a integração do módulo, ainda não tivemos retorno da infraestrutura. Tem alguma atualização?"
+    },
+    {
+      "messageId": "CAL022-0164",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-05T13:03:00",
+      "text": "Vou precisar de um checklist rápido das ações pendentes para o workshop de terça, para garantir que tudo esteja pronto."
+    },
+    {
+      "messageId": "CAL022-0165",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-05T16:16:00",
+      "text": "Confirma se o ticket crítico que monitoramos está dentro do SLA ou se precisamos escalar."
+    },
+    {
+      "messageId": "CAL022-0166",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-05T17:30:00",
+      "text": "Também preciso fechar o incidente 502 definitivamente no sistema, já que a assinatura foi recebida."
+    },
+    {
+      "messageId": "CAL022-0167",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-05T17:53:00",
+      "text": "Por fim, registra que o workshop foi adiado para 11h e que as avaliações foram consolidadas, para comunicação interna."
+    },
+    {
+      "messageId": "CAL022-0168",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-08T09:05:00",
+      "text": "Bom dia, preciso do número do protocolo do cliente 8421 pra atualizar o prazo que ele pediu, tem como buscar?"
+    },
+    {
+      "messageId": "CAL022-0169",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-08T13:10:00",
+      "text": "A sugestão que você deu não resolveu, ainda não consigo localizar o protocolo na base que eu usei antes."
+    },
+    {
+      "messageId": "CAL022-0170",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-08T13:55:00",
+      "text": "Entendi, então verifica se tem algum registro de contato recente desse cliente no CRM interno, pode ser que esteja em outro campo."
+    },
+    {
+      "messageId": "CAL022-0171",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-08T14:37:00",
+      "text": "Ok, consegui o protocolo 8421‑2026‑07, já abri o follow‑up e aguardo confirmação de prazo."
+    },
+    {
+      "messageId": "CAL022-0178",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-10T08:54:00",
+      "text": "A compliance acabou de responder ao ticket 2026‑5271, parece que precisam de um documento extra, você pode gerar o resumo de auditoria?"
+    },
+    {
+      "messageId": "CAL022-0179",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-10T08:58:00",
+      "text": "Sobre os incidentes críticos, confirmei que todos estão dentro do SLA, mas preciso saber se há algum alerta pendente que eu não vi."
+    },
+    {
+      "messageId": "CAL022-0180",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-10T10:40:00",
+      "text": "Você acabou de me pedir o número do protocolo do cliente 8421 de novo, eu já passei ele na mensagem anterior (8421‑2026‑07)."
+    },
+    {
+      "messageId": "CAL022-0181",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-10T11:25:00",
+      "text": "Ok, então verifica se o módulo novo tem alguma dependência que ainda não foi atendida pela infraestrutura."
+    },
+    {
+      "messageId": "CAL022-0182",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-10T11:26:00",
+      "text": "O workshop da terça está quase pronto, preciso apenas o link de acesso para a videoconferência, tem como gerar?"
+    },
+    {
+      "messageId": "CAL022-0183",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-10T11:34:00",
+      "text": "Sobre o cliente 8421, acho que seria bom enviar um lembrete amanhã de manhã, já que ainda não respondeu."
+    },
+    {
+      "messageId": "CAL022-0184",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-10T15:15:00",
+      "text": "Para fechar o incidente 502, preciso saber se o registro de assinatura já foi importado ou preciso anexar manualmente."
+    },
+    {
+      "messageId": "CAL022-0185",
+      "userId": "CAL022",
+      "userName": "Colaborador CAL022",
+      "createdAt": "2026-06-10T15:27:00",
+      "text": "Por fim, tem alguma atualização da equipe de infraestrutura sobre a integração do módulo?"
+    }
+  ],
+  "review_alert_message_ids": []
+}

@@ -1,0 +1,422 @@
+{
+  "userId": "CAL006",
+  "dates": [
+    "2026-05-05",
+    "2026-05-14",
+    "2026-05-22",
+    "2026-05-27",
+    "2026-06-01",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-10"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL006-0009",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-05T08:31:00",
+      "text": "Acabei de receber uma prioridade alta para o ticket #4530, que envolve falha no envio de e‑mail. Preciso de um script rápido para reenviar os e‑mails pendentes."
+    },
+    {
+      "messageId": "CAL006-0010",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-05T08:49:00",
+      "text": "Ótimo, já tenho o script base. Ainda preciso que ele ignore mensagens já marcadas como ‘enviado’ no banco. Como faço essa filtragem?"
+    },
+    {
+      "messageId": "CAL006-0011",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-05T09:07:00",
+      "text": "Entendi, vou adaptar o WHERE. Enquanto isso, pode me confirmar se a fila de e‑mail está configurada com retry automático?"
+    },
+    {
+      "messageId": "CAL006-0012",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-05T11:17:00",
+      "text": "Confirmação recebida, a fila tem retry de 3 tentativas. Vou ajustar o script e testar em ambiente de homologação."
+    },
+    {
+      "messageId": "CAL006-0013",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-05T11:19:00",
+      "text": "Teste concluído, tudo rodou sem erros. Já encaminhei o script para a equipe de operações. Obrigado!"
+    },
+    {
+      "messageId": "CAL006-0049",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-14T08:41:00",
+      "text": "Teste de carga concluído, os logs mostram que o pool atinge 95 % de uso antes o timeout acontecer."
+    },
+    {
+      "messageId": "CAL006-0050",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-14T09:01:00",
+      "text": "Preciso de uma query que mostre a taxa de sucesso por minuto nos últimos 6 h, para comparar com o padrão anterior."
+    },
+    {
+      "messageId": "CAL006-0051",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-14T09:14:00",
+      "text": "Também queria validar se a deduplicação no relatório de performance está excluindo algum registro inesperado."
+    },
+    {
+      "messageId": "CAL006-0052",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-14T11:19:00",
+      "text": "O assistente sugeriu um método de agregação, mas preciso confirmar se ele considera as linhas já filtradas."
+    },
+    {
+      "messageId": "CAL006-0053",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-14T12:37:00",
+      "text": "Pode me explicar como adaptar o script de agregação para incluir a coluna de status de processamento?"
+    },
+    {
+      "messageId": "CAL006-0054",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-14T13:21:00",
+      "text": "Além disso, a view materializada ainda não está refletindo as alterações de índice; tem algum passo extra que eu deveria executar?"
+    },
+    {
+      "messageId": "CAL006-0055",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-14T15:42:00",
+      "text": "Aguardo a aprovação do change #4562, mas enquanto isso, vou revisar o código do filtro assíncrono para evitar deadlocks."
+    },
+    {
+      "messageId": "CAL006-0056",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-14T17:28:00",
+      "text": "Se houver alguma inconsistência nos relatórios, por favor avise para que eu possa corrigir antes da liberação final."
+    },
+    {
+      "messageId": "CAL006-0091",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-22T08:35:00",
+      "text": "Bom dia, antes de fechar a release, preciso confirmar se o backup dos bancos está completo; como eu checo o último snapshot?"
+    },
+    {
+      "messageId": "CAL006-0092",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-22T10:16:00",
+      "text": "A resposta anterior trouxe detalhes sobre a verificação de snapshots que eu não precisava agora; só preciso saber se o backup de ontem terminou com sucesso."
+    },
+    {
+      "messageId": "CAL006-0093",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-22T11:35:00",
+      "text": "Além disso, o assistente mencionou a política de retenção, mas eu só preciso validar o status atual do backup, não a política inteira."
+    },
+    {
+      "messageId": "CAL006-0094",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-22T14:33:00",
+      "text": "Com o backup confirmado, falta só validar a integração do filtro assíncrono com o novo módulo de notificação; tem algum teste rápido que eu possa rodar?"
+    },
+    {
+      "messageId": "CAL006-0095",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-22T15:58:00",
+      "text": "Se tudo estiver ok, vou marcar a release para amanhã de manhã; preciso que o assistente lembre de gerar o relatório de performance final antes da publicação."
+    },
+    {
+      "messageId": "CAL006-0113",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-27T09:29:00",
+      "text": "Continuando o trabalho da view materializada, o ajuste de agregação ainda está pendente porque a coluna de status tem valores inesperados."
+    },
+    {
+      "messageId": "CAL006-0114",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-27T09:54:00",
+      "text": "Você pode me dizer quais são esses valores fora do padrão? Preciso mapear antes de aplicar a normalização."
+    },
+    {
+      "messageId": "CAL006-0115",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-27T14:31:00",
+      "text": "Na sua resposta parece que você entendeu que eu queria mudar o tipo da coluna, mas eu só precisava listar os valores atuais para fazer o mapeamento."
+    },
+    {
+      "messageId": "CAL006-0116",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-27T15:02:00",
+      "text": "Aqui vai a lista: 'OK', 'FAIL', 'PENDING', 'UNKNOWN', além de alguns códigos numéricos como 2 e 5 que surgiram recentemente."
+    },
+    {
+      "messageId": "CAL006-0117",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-27T15:33:00",
+      "text": "Com esses valores, vamos criar um CASE para padronizar tudo como 'OK', 'FAIL' ou 'UNKNOWN'. Preciso que você monte o trecho de SQL."
+    },
+    {
+      "messageId": "CAL006-0118",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-27T16:07:00",
+      "text": "Segue o CASE pronto; só falta testar no ambiente de staging. Você pode me ajudar a rodar um teste de carga rápido?"
+    },
+    {
+      "messageId": "CAL006-0119",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-05-27T17:09:00",
+      "text": "Teste concluído, a view ficou mais leve, mas ainda vejo um pequeno gargalo na fase de join. Alguma sugestão de índice?"
+    },
+    {
+      "messageId": "CAL006-0131",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-01T08:25:00",
+      "text": "Bom dia, preciso validar se o patch de timeout que a gente aplicou ontem está realmente sendo respeitado nos serviços de fila, pode gerar o relatório de latência por endpoint?"
+    },
+    {
+      "messageId": "CAL006-0132",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-01T10:09:00",
+      "text": "Na verdade, acho que você entendeu errado o que eu pedi; eu queria o detalhe por fila, não por endpoint, e incluir o número de retries também."
+    },
+    {
+      "messageId": "CAL006-0133",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-01T11:38:00",
+      "text": "Certo, então acrescenta o contador de retries por fila e filtra só as filas que tiveram mais de 10 tentativas nos últimos 30 minutos."
+    },
+    {
+      "messageId": "CAL006-0134",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-01T13:27:00",
+      "text": "Outra coisa, o log de reenvio ainda está girando rápido demais, dá pra reduzir a frequência de rotação para uma vez por dia?"
+    },
+    {
+      "messageId": "CAL006-0135",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-01T17:20:00",
+      "text": "Também preciso que a view materializada de agregação de tickets tenha a coluna de prioridade calculada, pode atualizar o script?"
+    },
+    {
+      "messageId": "CAL006-0136",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-01T17:58:00",
+      "text": "Por fim, confirma se o backup de hoje foi concluído sem falhas; se houver algum erro, me avisa imediatamente."
+    },
+    {
+      "messageId": "CAL006-0154",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-05T12:35:00",
+      "text": "O assistente trouxe um dump completo da configuração do filtro, mas eu só precisava das linhas que alteram o timeout; pode simplificar?"
+    },
+    {
+      "messageId": "CAL006-0155",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-05T12:41:00",
+      "text": "Essa resposta ficou detalhada demais, só preciso da parte do ajuste de timeout mesmo, pode ser mais sucinto?"
+    },
+    {
+      "messageId": "CAL006-0156",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-05T13:21:00",
+      "text": "Além disso, o monitor de logs ainda não está rotacionando como esperado; preciso que a rotação ocorra apenas ao atingir 500MB."
+    },
+    {
+      "messageId": "CAL006-0157",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-05T14:30:00",
+      "text": "Preciso de um resumo rápido das pendências: timeout, filtro, backup e relatório resumido, tudo em uma lista curta."
+    },
+    {
+      "messageId": "CAL006-0158",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-05T14:31:00",
+      "text": "Sobre a view materializada, ainda falta testar a agregação com dados reais; pode agendar um teste para amanhã de manhã?"
+    },
+    {
+      "messageId": "CAL006-0159",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-05T14:39:00",
+      "text": "O backup incremental está ok, mas gostaria de receber notificação por e‑mail caso haja falha novamente."
+    },
+    {
+      "messageId": "CAL006-0160",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-05T15:31:00",
+      "text": "Confirmando, o release está previsto para segunda-feira, mas precisamos fechar o filtro antes; qual a data final para ajustes?"
+    },
+    {
+      "messageId": "CAL006-0161",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-05T16:00:00",
+      "text": "Se possível, gera um comando curl para validar o endpoint de health check após a atualização do filtro."
+    },
+    {
+      "messageId": "CAL006-0162",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-05T16:01:00",
+      "text": "Aguardo a resposta do time de QA sobre o teste de regressão; assim que tivermos o retorno, finalizo a validação do release."
+    },
+    {
+      "messageId": "CAL006-0163",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-08T10:23:00",
+      "text": "Bom dia, preciso validar se o timeout de 250 ms está realmente sendo aplicado na fila de reenvio depois da última mudança."
+    },
+    {
+      "messageId": "CAL006-0164",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-08T11:00:00",
+      "text": "A sugestão que você deu sobre usar a flag X não resolveu o que eu precisava; ainda não vejo o ajuste refletido nos logs."
+    },
+    {
+      "messageId": "CAL006-0165",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-08T11:21:00",
+      "text": "Então, será que rola checar a configuração do middleware? Quero garantir que o parâmetro está no arquivo correto."
+    },
+    {
+      "messageId": "CAL006-0166",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-08T11:34:00",
+      "text": "Aproveitando, tem como gerar um dump da view materializada pra eu comparar a coluna de prioridade com o que está no código?"
+    },
+    {
+      "messageId": "CAL006-0167",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-08T13:09:00",
+      "text": "Acabei de rodar o script de backup, mas percebi um pequeno atraso no final; o assistente me disse que está tudo ok, mas queria confirmar se há risco de perda de dados."
+    },
+    {
+      "messageId": "CAL006-0168",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-08T14:39:00",
+      "text": "Sobre o filtro assíncrono, o debug está desligado, mas preciso de um trace rápido para saber se o filtro está sendo disparado nas chamadas de alta prioridade."
+    },
+    {
+      "messageId": "CAL006-0169",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-08T15:15:00",
+      "text": "O release ainda está pendente de validação do filtro; você pode me lembrar quais itens ainda faltam no checklist?"
+    },
+    {
+      "messageId": "CAL006-0170",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-08T16:21:00",
+      "text": "Por fim, tem algum alerta de performance que eu ainda não tratei? Quero fechar o dia com tudo sob controle."
+    },
+    {
+      "messageId": "CAL006-0175",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T08:04:00",
+      "text": "Comecei a investigar o alerta de performance que apareceu ontem; parece estar ligado ao novo índice que criamos na tabela de tickets."
+    },
+    {
+      "messageId": "CAL006-0176",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T12:40:00",
+      "text": "Já analisei o plano de execução e o índice está sendo usado, mas ainda vejo alto consumo de CPU; tem alguma sugestão de ajuste?"
+    },
+    {
+      "messageId": "CAL006-0177",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T13:10:00",
+      "text": "Você pediu o ID do chamado que eu já enviei na mensagem anterior; era o 45219, caso precise de novo."
+    },
+    {
+      "messageId": "CAL006-0178",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T13:32:00",
+      "text": "Além disso, preciso que a rotina de backup inclua a nova partição que criamos para logs antigos."
+    },
+    {
+      "messageId": "CAL006-0179",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T13:43:00",
+      "text": "Sobre o filtro assíncrono, gostaria de habilitar temporariamente o debug só para a fila X, como fizemos no mês passado."
+    },
+    {
+      "messageId": "CAL006-0180",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T14:02:00",
+      "text": "A view materializada ainda está com performance abaixo do esperado; tem como criar um índice composto para melhorar?"
+    },
+    {
+      "messageId": "CAL006-0181",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T15:20:00",
+      "text": "Vi que o patch de timeout está ativo, mas quero confirmar se ele está sendo aplicado antes da validação de assinatura."
+    },
+    {
+      "messageId": "CAL006-0182",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T15:46:00",
+      "text": "Tem algum detalhe adicional que eu deveria observar nos relatórios de auditoria ao final da rodada de testes?"
+    },
+    {
+      "messageId": "CAL006-0183",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T15:53:00",
+      "text": "Preciso também de um comando rápido para limpar os registros de tentativas falhas sem afetar os bem‑sucedidos."
+    },
+    {
+      "messageId": "CAL006-0184",
+      "userId": "CAL006",
+      "userName": "Colaborador CAL006",
+      "createdAt": "2026-06-10T17:21:00",
+      "text": "Por fim, você pode me lembrar a data de validade da licença do módulo de relatórios?"
+    }
+  ],
+  "review_alert_message_ids": []
+}

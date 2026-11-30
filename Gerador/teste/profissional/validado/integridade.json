@@ -1,0 +1,12 @@
+{
+  "freeze_sha256": "ec89a1c4cbaf5ab8ea7f42f84d773972d3763f8e00768118909a6b1f01e06a6c",
+  "log_sha256": "357303d50d4309e7e4cbeb621e7d03bc3653951d5bd79c2c8bf6e566e5dec807",
+  "profiles": 40,
+  "cards": 480,
+  "scores": 80,
+  "files": {
+    "indicadores_profissional_periodos.json": "5b9459c06f25a532b4a50cd5065ee8c73060c422a9fa157460c5aac80cb8b4a4",
+    "professional_period_scores.json": "9a92c4c6c7c2292541ea4486848f23b7ca157f6b65c17dc1487e7fb631b44263",
+    "trello_events_normalizados.json": "ea3b3c039b6352b048b6d19add53734ad782741848c211c2e0d13b6a2f190e09"
+  }
+}

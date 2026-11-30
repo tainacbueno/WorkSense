@@ -1,0 +1,352 @@
+{
+  "userId": "CAL039",
+  "dates": [
+    "2026-05-04",
+    "2026-05-11",
+    "2026-05-19",
+    "2026-05-25",
+    "2026-06-02",
+    "2026-06-05",
+    "2026-06-09",
+    "2026-06-11"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL039-0001",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-04T08:42:00",
+      "text": "Bom dia, preciso abrir um chamado para o cliente Silva que está reclamando que o portal não carrega a página de histórico de tickets; pode gerar o ticket e me confirmar o número?"
+    },
+    {
+      "messageId": "CAL039-0002",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-04T11:11:00",
+      "text": "Já passei o número do cliente e o ID da conta na última mensagem, poderia usar esses dados ao invés de solicitar novamente?"
+    },
+    {
+      "messageId": "CAL039-0003",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-04T11:20:00",
+      "text": "Ok, então por favor verifica se o cliente tem alguma restrição de IP que possa estar bloqueando o acesso ao portal."
+    },
+    {
+      "messageId": "CAL039-0004",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-04T13:02:00",
+      "text": "Se houver bloqueio, abre um pedido de liberação de IP para a equipe de rede e me avisa quando estiver concluído."
+    },
+    {
+      "messageId": "CAL039-0005",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-04T13:19:00",
+      "text": "Além disso, preciso que o assistente me traga o último registro de contato do cliente Silva para conferir a data da última atualização."
+    },
+    {
+      "messageId": "CAL039-0006",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-04T13:20:00",
+      "text": "Confirma se a última atualização foi feita antes da mudança de versão que ocorreu na quarta-feira passada."
+    },
+    {
+      "messageId": "CAL039-0007",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-04T14:24:00",
+      "text": "Por fim, agenda uma reunião de 15 minutos amanhã às 10h para revisar o caso com o time de suporte."
+    },
+    {
+      "messageId": "CAL039-0035",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-11T10:04:00",
+      "text": "Bom dia, preciso do histórico de tickets do cliente Silva para atualizar o status da análise de IP que ficou pendente ontem."
+    },
+    {
+      "messageId": "CAL039-0036",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-11T11:44:00",
+      "text": "Na resposta anterior o assistente entendeu que eu queria abrir um novo chamado, mas eu só precisava do registro já existente, pode trazer o resumo correto?"
+    },
+    {
+      "messageId": "CAL039-0037",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-11T12:08:00",
+      "text": "Ok, agora que tenho o histórico, pode confirmar se já temos o laudo de IP finalizado ou ainda está em revisão?"
+    },
+    {
+      "messageId": "CAL039-0038",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-11T12:23:00",
+      "text": "Também preciso que o resumo financeiro do cliente Pereira seja reenviado ao setor de cobrança, parece que o e‑mail anterior não chegou."
+    },
+    {
+      "messageId": "CAL039-0039",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-11T15:12:00",
+      "text": "Por fim, tem alguma atualização sobre as pendências de notificação e dados de contato do cliente Costa? Quero alinhar antes da reunião de amanhã."
+    },
+    {
+      "messageId": "CAL039-0073",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-19T08:34:00",
+      "text": "Acabei de receber a resposta do suporte sobre o ticket do cliente Silva, está fechado conforme esperado, confirma?"
+    },
+    {
+      "messageId": "CAL039-0074",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-19T11:30:00",
+      "text": "Reenviei o relatório de parcelas do cliente Pereira com a coluna de vencimento, me avisa se precisar de ajuste."
+    },
+    {
+      "messageId": "CAL039-0075",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-19T12:38:00",
+      "text": "Sobre o chatbot pronto para implantação, preciso que você crie o checklist de validação final e compartilhe comigo."
+    },
+    {
+      "messageId": "CAL039-0076",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-19T13:27:00",
+      "text": "Ainda falta o telefone celular do cliente Costa, verifica se o campo está vazio no CRM ou se há erro de importação."
+    },
+    {
+      "messageId": "CAL039-0077",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-19T14:49:00",
+      "text": "A notificação pendente que mencionei ontem deve ser disparada hoje às 14h, confirma agendamento?"
+    },
+    {
+      "messageId": "CAL039-0078",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-19T15:27:00",
+      "text": "Aproveitando, adicione ao calendário a reunião de alinhamento com a equipe de UX na quarta às 16h."
+    },
+    {
+      "messageId": "CAL039-0100",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-25T08:17:00",
+      "text": "Bom dia, preciso checar o status da integração NovaTech que ainda está dando timeout desde a última atualização."
+    },
+    {
+      "messageId": "CAL039-0101",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-25T10:16:00",
+      "text": "Acabei de ver que você pediu o número do ticket novamente, mas eu já havia passado o 4729 na mensagem anterior."
+    },
+    {
+      "messageId": "CAL039-0102",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-25T12:37:00",
+      "text": "Além disso, o cliente Costa confirmou que o telefone está ativo, então podemos prosseguir com o contato dele?"
+    },
+    {
+      "messageId": "CAL039-0103",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-25T14:15:00",
+      "text": "Aproveita e verifica se a notificação pendente já foi enviada sem falhas, como a gente viu na última reunião."
+    },
+    {
+      "messageId": "CAL039-0104",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-05-25T14:50:00",
+      "text": "Se o chatbot passou nos testes de carga, podemos agendar a migração pra produção ainda esta semana?"
+    },
+    {
+      "messageId": "CAL039-0135",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-02T12:26:00",
+      "text": "Hoje quero validar o telefone do cliente Costa novamente, porque a última verificação apresentou inconsistência no DDD."
+    },
+    {
+      "messageId": "CAL039-0136",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-02T13:25:00",
+      "text": "Depois da validação, manda a notificação ao cliente e confirma se o e‑mail de confirmação foi entregue."
+    },
+    {
+      "messageId": "CAL039-0137",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-02T13:36:00",
+      "text": "Aproveitando, preciso que você atualize a checklist da política de privacidade com os itens que ainda faltam e me avise quais estão pendentes."
+    },
+    {
+      "messageId": "CAL039-0138",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-02T15:43:00",
+      "text": "Sobre o ticket 4729, verifique se há alguma atualização do cliente e, se houver, registra no histórico de acompanhamento."
+    },
+    {
+      "messageId": "CAL039-0139",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-02T16:55:00",
+      "text": "Finalize o dia marcando no calendário a reunião UX que ainda não entreguei, para não esquecer de preparar o resumo."
+    },
+    {
+      "messageId": "CAL039-0154",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-05T08:08:00",
+      "text": "Recebi um retorno detalhado demais sobre o checklist da política de privacidade; só preciso da lista dos itens ainda em aberto, nada mais."
+    },
+    {
+      "messageId": "CAL039-0155",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-05T10:23:00",
+      "text": "A resposta foi excessiva, então simplifica: me dá apenas os tópicos que faltam, por favor."
+    },
+    {
+      "messageId": "CAL039-0156",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-05T10:52:00",
+      "text": "Sobre o ticket 4729, o cliente enviou nova informação; atualiza o caso e agenda um follow‑up para amanhã."
+    },
+    {
+      "messageId": "CAL039-0157",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-05T16:18:00",
+      "text": "Por último, confirma se a liberação do chatbot já está prevista para a próxima terça, assim ajusto o cronograma de go‑live."
+    },
+    {
+      "messageId": "CAL039-0167",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-09T11:35:00",
+      "text": "Iniciei a revisão do checklist de privacidade, já deixei a parte de menores em aberto, preciso da lista de requisitos da nova política."
+    },
+    {
+      "messageId": "CAL039-0168",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-09T13:06:00",
+      "text": "O assistente respondeu que falta a seção de consentimento de pais, mas eu já tinha enviado esse documento ontem; verifica se recebeu."
+    },
+    {
+      "messageId": "CAL039-0169",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-09T13:09:00",
+      "text": "Reenvia o documento de consentimento de pais para eu anexar ao checklist."
+    },
+    {
+      "messageId": "CAL039-0170",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-09T14:02:00",
+      "text": "Sobre a integração NovaTech, o timeout ainda está ativo, preciso de um diagnóstico mais detalhado do incidente."
+    },
+    {
+      "messageId": "CAL039-0171",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-09T14:39:00",
+      "text": "Pode gerar um relatório resumido do incidente e sugerir próximos passos?"
+    },
+    {
+      "messageId": "CAL039-0172",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-09T15:10:00",
+      "text": "Também quero saber se o time de suporte já recebeu a prioridade atualizada dos tickets Silva e 4729."
+    },
+    {
+      "messageId": "CAL039-0173",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-09T15:25:00",
+      "text": "Se ainda não, encaminha a mensagem de prioridade para eles agora."
+    },
+    {
+      "messageId": "CAL039-0174",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-09T15:47:00",
+      "text": "Preciso que a notificação ao cliente Costa seja programada para o próximo horário de pico, verifica a melhor janela."
+    },
+    {
+      "messageId": "CAL039-0175",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-09T17:41:00",
+      "text": "Confirma se o chatbot já passou pelos testes de carga ou ainda está na fase de testes funcionais."
+    },
+    {
+      "messageId": "CAL039-0185",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-11T09:00:00",
+      "text": "O horário de follow‑up foi marcado para 15h de amanhã, atualiza o calendário da equipe."
+    },
+    {
+      "messageId": "CAL039-0186",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-11T11:03:00",
+      "text": "Sobre a liberação de segurança do chatbot, o assistente ainda não confirmou; me diz se já enviou a solicitação ao time de segurança."
+    },
+    {
+      "messageId": "CAL039-0187",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-11T11:19:00",
+      "text": "Preciso que você envie um lembrete ao time de suporte sobre a prioridade dos tickets antes do fim do dia."
+    },
+    {
+      "messageId": "CAL039-0188",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-11T13:18:00",
+      "text": "A política de privacidade: já concluímos o tratamento de menores, falta só o armazenamento de dados sensíveis; qual o próximo passo?"
+    },
+    {
+      "messageId": "CAL039-0189",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-11T14:30:00",
+      "text": "Sobre a integração NovaTech, o timeout persiste; verifica se há alguma atualização de status do provedor."
+    },
+    {
+      "messageId": "CAL039-0190",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-11T16:09:00",
+      "text": "Me confirma se o relatório de incidente inclui a recomendação de mudança de fornecedor, se for o caso."
+    },
+    {
+      "messageId": "CAL039-0191",
+      "userId": "CAL039",
+      "userName": "Colaborador CAL039",
+      "createdAt": "2026-06-11T17:33:00",
+      "text": "Por fim, gostaria de saber se há alguma novidade no checklist de comunicação interna que a gente ainda não revisou."
+    }
+  ],
+  "review_alert_message_ids": []
+}

@@ -1,0 +1,3906 @@
+{
+  "baseline": {
+    "PP001": {
+      "userName": "PP001",
+      "username": "pp001",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP001-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 6,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP002": {
+      "userName": "PP002",
+      "username": "pp002",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP002-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP002-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP002-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP002-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP002-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP002-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 6,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP003": {
+      "userName": "PP003",
+      "username": "pp003",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP003-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 5,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.8333,
+          "avgLateHours": 6.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 1,
+          "checklistIssueRate": 0.1667
+        }
+      }
+    },
+    "PP004": {
+      "userName": "PP004",
+      "username": "pp004",
+      "dates": [
+        "2026-05-04",
+        "2026-05-06",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP004-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 5,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.8333,
+          "avgLateHours": 12.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP005": {
+      "userName": "PP005",
+      "username": "pp005",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP005-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 5,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.8333,
+          "avgLateHours": 6.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 1,
+          "reopenedCards": 1,
+          "backwardWorkflowCards": 1,
+          "reworkRate": 0.1667,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP006": {
+      "userName": "PP006",
+      "username": "pp006",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-22",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP006-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP006-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP006-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP006-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP006-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP006-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 5,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.8333,
+          "avgLateHours": 12.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP007": {
+      "userName": "PP007",
+      "username": "pp007",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP007-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 6,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 1,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 1,
+          "reworkRate": 0.1667,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP008": {
+      "userName": "PP008",
+      "username": "pp008",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP008-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP008-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP008-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP008-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP008-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP008-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 5,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.8333,
+          "avgLateHours": 6.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP009": {
+      "userName": "PP009",
+      "username": "pp009",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP009-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP009-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP009-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP009-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP009-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP009-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 6,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP010": {
+      "userName": "PP010",
+      "username": "pp010",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP010-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 6,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 1,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 1,
+          "reworkRate": 0.1667,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP011": {
+      "userName": "PP011",
+      "username": "pp011",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP011-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 5,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.8333,
+          "avgLateHours": 6.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP012": {
+      "userName": "PP012",
+      "username": "pp012",
+      "dates": [
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-08",
+        "2026-05-09",
+        "2026-05-12",
+        "2026-05-13",
+        "2026-05-16",
+        "2026-05-17",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-24",
+        "2026-05-25"
+      ],
+      "period": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-30",
+        "days": 30
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP012-b-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-b-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-b-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-b-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-b-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-b-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 6,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    }
+  },
+  "reanalise": {
+    "PP001": {
+      "userName": "PP001",
+      "username": "pp001",
+      "dates": [
+        "2026-06-02",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP001-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP001-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 5,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.8333,
+          "avgLateHours": 24.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP002": {
+      "userName": "PP002",
+      "username": "pp002",
+      "dates": [
+        "2026-06-02",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-07",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 5,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 5,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP002-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP002-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP002-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP002-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP002-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 5,
+          "deliveryRate": 0.8333,
+          "onTimeCards": 4,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 1,
+          "lateCards": 2,
+          "onTimeRate": 0.8,
+          "avgLateHours": 53.5
+        },
+        "quality": {
+          "qualityObservedCards": 5,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 5,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP003": {
+      "userName": "PP003",
+      "username": "pp003",
+      "dates": [
+        "2026-06-02",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP003-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP003-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 4,
+          "lateCompletedCards": 2,
+          "overdueOpenCards": 0,
+          "lateCards": 2,
+          "onTimeRate": 0.6667,
+          "avgLateHours": 15.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP004": {
+      "userName": "PP004",
+      "username": "pp004",
+      "dates": [
+        "2026-06-02",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-07",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP004-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP004-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 6,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP005": {
+      "userName": "PP005",
+      "username": "pp005",
+      "dates": [
+        "2026-06-02",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-07",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP005-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP005-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 6,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP006": {
+      "userName": "PP006",
+      "username": "pp006",
+      "dates": [
+        "2026-06-02",
+        "2026-06-04",
+        "2026-06-06",
+        "2026-06-07",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 5,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 5,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP006-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP006-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP006-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP006-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP006-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 5,
+          "deliveryRate": 0.8333,
+          "onTimeCards": 3,
+          "lateCompletedCards": 2,
+          "overdueOpenCards": 1,
+          "lateCards": 3,
+          "onTimeRate": 0.6,
+          "avgLateHours": 87.3333
+        },
+        "quality": {
+          "qualityObservedCards": 5,
+          "reworkCards": 1,
+          "reopenedCards": 1,
+          "backwardWorkflowCards": 1,
+          "reworkRate": 0.2,
+          "completedWithChecklist": 5,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP007": {
+      "userName": "PP007",
+      "username": "pp007",
+      "dates": [
+        "2026-06-02",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP007-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP007-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 5,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.8333,
+          "avgLateHours": 24.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 1,
+          "checklistIssueRate": 0.1667
+        }
+      }
+    },
+    "PP008": {
+      "userName": "PP008",
+      "username": "pp008",
+      "dates": [
+        "2026-06-02",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12",
+        "2026-06-13"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 5,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 5,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP008-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP008-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP008-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP008-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP008-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 5,
+          "deliveryRate": 0.8333,
+          "onTimeCards": 4,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 1,
+          "lateCards": 2,
+          "onTimeRate": 0.8,
+          "avgLateHours": 113.5
+        },
+        "quality": {
+          "qualityObservedCards": 5,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 5,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP009": {
+      "userName": "PP009",
+      "username": "pp009",
+      "dates": [
+        "2026-06-02",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-07",
+        "2026-06-08",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-13"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 5,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 5,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP009-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP009-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP009-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP009-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP009-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 5,
+          "deliveryRate": 0.8333,
+          "onTimeCards": 3,
+          "lateCompletedCards": 2,
+          "overdueOpenCards": 1,
+          "lateCards": 3,
+          "onTimeRate": 0.6,
+          "avgLateHours": 56.0
+        },
+        "quality": {
+          "qualityObservedCards": 5,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 5,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP010": {
+      "userName": "PP010",
+      "username": "pp010",
+      "dates": [
+        "2026-06-02",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-07",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP010-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP010-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 6,
+          "lateCompletedCards": 0,
+          "overdueOpenCards": 0,
+          "lateCards": 0,
+          "onTimeRate": 1.0,
+          "avgLateHours": null
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP011": {
+      "userName": "PP011",
+      "username": "pp011",
+      "dates": [
+        "2026-06-02",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-07",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP011-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP011-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 5,
+          "lateCompletedCards": 1,
+          "overdueOpenCards": 0,
+          "lateCards": 1,
+          "onTimeRate": 0.8333,
+          "avgLateHours": 12.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 0,
+          "reopenedCards": 0,
+          "backwardWorkflowCards": 0,
+          "reworkRate": 0.0,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    },
+    "PP012": {
+      "userName": "PP012",
+      "username": "pp012",
+      "dates": [
+        "2026-06-02",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-07",
+        "2026-06-08",
+        "2026-06-10",
+        "2026-06-11",
+        "2026-06-12"
+      ],
+      "period": {
+        "startDate": "2026-05-31",
+        "endDate": "2026-06-14",
+        "days": 15
+      },
+      "professionalMetrics": {
+        "workflowProgression": {
+          "evaluatedCards": 6,
+          "expectedIntermediateStages": [
+            "Em Andamento",
+            "Em Teste"
+          ],
+          "workflowProgressionRate": 1.0,
+          "fullProgressionCards": 6,
+          "directCompletionCards": 0,
+          "cardProgressions": [
+            {
+              "cardId": "PP012-r-01",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-r-02",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-r-03",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-r-04",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-r-05",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            },
+            {
+              "cardId": "PP012-r-06",
+              "path": [
+                "A Fazer",
+                "Em Andamento",
+                "Em Teste",
+                "Concluído"
+              ],
+              "coveredIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "expectedIntermediateStages": [
+                "em andamento",
+                "em teste"
+              ],
+              "coverage": 1.0
+            }
+          ]
+        },
+        "deadline": {
+          "deliveryEligibleCards": 6,
+          "deliveredCards": 6,
+          "deliveryRate": 1.0,
+          "onTimeCards": 4,
+          "lateCompletedCards": 2,
+          "overdueOpenCards": 0,
+          "lateCards": 2,
+          "onTimeRate": 0.6667,
+          "avgLateHours": 18.0
+        },
+        "quality": {
+          "qualityObservedCards": 6,
+          "reworkCards": 1,
+          "reopenedCards": 1,
+          "backwardWorkflowCards": 1,
+          "reworkRate": 0.1667,
+          "completedWithChecklist": 6,
+          "completedWithIncompleteChecklist": 0,
+          "checklistIssueRate": 0.0
+        }
+      }
+    }
+  }
+}

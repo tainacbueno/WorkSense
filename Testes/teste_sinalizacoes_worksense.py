@@ -7,9 +7,11 @@ Não modifica a base, os scores, ou os parâmetros oficiais.
 Exemplo na pasta dos arquivos:
     python teste_sinalizacoes_worksense.py \
       --chat chat_scores.json \
+      --controle chat_scores_controle.json \
       --prof professional_period_scores.json \
       --prof-sens sensibilidade_profissional_resultados.csv \
       --chat-ind 'indicadores_chat.json' \
+      --chat-ind-controle 'indicadores_chat_controle.json' \
       --chat-script teste_sensibilidade_linguistica.py \
       --saida saida_sinalizacoes
 
@@ -23,6 +25,8 @@ import json
 from collections import defaultdict
 from pathlib import Path
 from statistics import mean
+
+ROOT = Path(__file__).resolve().parents[1]
 
 PROFILES='ABCD'
 CHAT_USER={f'user-00{i}':p for i,p in enumerate(PROFILES,1)}
@@ -74,16 +78,19 @@ def import_module(path):
 
 
 def main():
-    pa=argparse.ArgumentParser(description=__doc__)
-    pa.add_argument('--chat',type=Path,default=Path('chat_scores.json'))
-    pa.add_argument('--prof',type=Path,default=Path('professional_period_scores.json'))
-    pa.add_argument('--prof-sens',type=Path,default=Path('sensibilidade_profissional_resultados.csv'))
-    pa.add_argument('--chat-ind',type=Path,default=Path('indicadores_chat.json'))
-    pa.add_argument('--chat-script',type=Path,default=Path('teste_sensibilidade_linguistica.py'))
-    pa.add_argument('--limiar-chat',type=float,default=4.0)
-    pa.add_argument('--limiar-prof',type=float,default=15.0)
-    pa.add_argument('--saida',type=Path,default=Path('saida_sinalizacoes'))
-    args=pa.parse_args();args.saida.mkdir(exist_ok=True,parents=True)
+    pa = argparse.ArgumentParser(description=__doc__)
+    pa.add_argument('--chat', type=Path, default=ROOT / 'Logs/chat_scores.json')
+    pa.add_argument('--controle', type=Path, default=ROOT / 'Logs/chat_scores_controle.json')
+    pa.add_argument('--prof', type=Path, default=ROOT / 'Logs/professional_period_scores.json')
+    pa.add_argument('--prof-sens', type=Path, default=ROOT / 'Testes/sensibilidade_profissional_resultados.csv')
+    pa.add_argument('--chat-ind', type=Path, default=ROOT / 'Logs/indicadores_chat.json')
+    pa.add_argument('--chat-ind-controle', type=Path, default=ROOT / 'Logs/indicadores_chat_controle.json')
+    pa.add_argument('--chat-script', type=Path, default=ROOT / 'Testes/teste_sensibilidade_linguistica.py')
+    pa.add_argument('--limiar-chat', type=float, default=4.0)
+    pa.add_argument('--limiar-prof', type=float, default=15.0)
+    pa.add_argument('--saida', type=Path, default=Path('saida_sinalizacoes'))
+    args = pa.parse_args()
+    args.saida.mkdir(exist_ok=True, parents=True)
 
     chat, components, coverage=chat_aggregates(load(args.chat))
     prof=prof_aggregates(load(args.prof))

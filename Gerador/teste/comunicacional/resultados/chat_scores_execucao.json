@@ -1,0 +1,11 @@
+{
+  "base": "teste",
+  "indicators_sha256": "0c44c0cc27d67dbaa4c32e89cb3f0b7ede549c0a16874065d25175fb7f17a4a2",
+  "scores_sha256": "87c95fecbf220a441711f16fcdfcf40f6630dc73d32533e05887d3963ecc0eba",
+  "pln_record_sha256": "13cf60176b93eaf819ab87ad272f7c5ec076c3236140cbb5b56263cd1f859315",
+  "freeze_sha256": "ec89a1c4cbaf5ab8ea7f42f84d773972d3763f8e00768118909a6b1f01e06a6c",
+  "score_count": 1200,
+  "qualitative_review": "dispensada",
+  "review_decision_sha256": "4249a61fd0707012337e75d522286542d202a604a1eef3aad65873311db296f6",
+  "execution_adapter_sha256": "8b04ab353f069cb39aa6442c44557d013511865b40b2e9de7a60dfd4ae7d4aaa"
+}

@@ -1,0 +1,387 @@
+{
+  "userId": "CAL010",
+  "dates": [
+    "2026-05-04",
+    "2026-05-14",
+    "2026-05-22",
+    "2026-05-28",
+    "2026-06-03",
+    "2026-06-05",
+    "2026-06-10",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL010-0001",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-04T12:01:00",
+      "text": "Bom dia, preciso da lista atualizada dos pedidos de compra pendentes para o fornecedor Alpha, incluindo valores e datas de entrega previstas."
+    },
+    {
+      "messageId": "CAL010-0002",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-04T12:32:00",
+      "text": "Entendi, porém o último retorno trouxe mais detalhes do que eu precisava; poderia resumir apenas os campos solicitados?"
+    },
+    {
+      "messageId": "CAL010-0003",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-04T12:38:00",
+      "text": "Ok, então me envia a planilha com as colunas: pedido, valor, data de entrega, e destaque os que estão atrasados."
+    },
+    {
+      "messageId": "CAL010-0004",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-04T14:22:00",
+      "text": "Aguardo o arquivo e, se possível, já inclua um breve resumo dos itens críticos para priorizar a comunicação com o fornecedor."
+    },
+    {
+      "messageId": "CAL010-0048",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-14T08:36:00",
+      "text": "Bom dia, preciso que a automação de classificação de documentos receba uma regra nova: se o campo \"tipo\" for 'fatura' e o valor > 15 000, classificar como prioridade alta."
+    },
+    {
+      "messageId": "CAL010-0049",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-14T09:47:00",
+      "text": "A regra deve ser aplicada antes da etapa de extração de dados, para evitar retrabalho."
+    },
+    {
+      "messageId": "CAL010-0050",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-14T12:50:00",
+      "text": "Inclua um log de execução que registre a data, hora e número da OC processada para auditoria."
+    },
+    {
+      "messageId": "CAL010-0051",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-14T14:01:00",
+      "text": "Também preciso que o log seja enviado automaticamente para a pasta \\arquivos\\logs diariamente às 18h."
+    },
+    {
+      "messageId": "CAL010-0052",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-14T14:45:00",
+      "text": "Verifique se a integração com o SharePoint está ativa; caso contrário, avise para reconfigurar a conexão."
+    },
+    {
+      "messageId": "CAL010-0053",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-14T15:38:00",
+      "text": "Aguardo a confirmação de que a regra está implementada e o log está sendo gerado conforme solicitado."
+    },
+    {
+      "messageId": "CAL010-0054",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-14T15:40:00",
+      "text": "Enquanto isso, continue revisando as notas fiscais sem ordem de compra que ficaram pendentes ontem."
+    },
+    {
+      "messageId": "CAL010-0055",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-14T16:09:00",
+      "text": "Atualize-me sobre quantas dessas notas ainda precisam de validação e se há algum bloqueio."
+    },
+    {
+      "messageId": "CAL010-0086",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-22T08:10:00",
+      "text": "Bom dia, preciso que o assistente extraia os últimos cinco registros de notas fiscais sem ordem de compra e inclua a coluna de comentários dos fornecedores."
+    },
+    {
+      "messageId": "CAL010-0087",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-22T10:21:00",
+      "text": "A extração trouxe colunas que eu não solicitei, como endereço de entrega, e faltou a coluna de comentários. Ajuste a consulta para atender exatamente ao que pedi."
+    },
+    {
+      "messageId": "CAL010-0088",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-22T14:46:00",
+      "text": "Além disso, preciso que o resumo inclua um campo indicando a data prevista de emissão da ordem de compra."
+    },
+    {
+      "messageId": "CAL010-0089",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-22T15:12:00",
+      "text": "Após o ajuste, envie o arquivo em formato Excel para o meu e‑mail corporativo."
+    },
+    {
+      "messageId": "CAL010-0090",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-22T16:56:00",
+      "text": "Também gostaria de atualizar a automação para que, ao detectar nova nota sem ordem, envie um alerta ao canal Slack #compras‑alertas."
+    },
+    {
+      "messageId": "CAL010-0091",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-22T17:30:00",
+      "text": "Confirme se a integração está ativa e teste com um registro fictício para garantir que o alerta funciona."
+    },
+    {
+      "messageId": "CAL010-0108",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-28T10:23:00",
+      "text": "A reunião de correção de 23/05 gerou um plano de ação; preciso que registre no dashboard as duas primeiras ações: revisar processos de validação e reforçar treinamento de fornecedores."
+    },
+    {
+      "messageId": "CAL010-0109",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-28T13:43:00",
+      "text": "Para a ação de revisão, crie um marco com prazo até 2026‑06‑10 e atribua ao Marco da Qualidade."
+    },
+    {
+      "messageId": "CAL010-0110",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-28T13:59:00",
+      "text": "Já enviei a lista de documentos pendentes ao Marco, mas falta atualizar o campo de responsável; atribua ao João Silva."
+    },
+    {
+      "messageId": "CAL010-0111",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-28T14:17:00",
+      "text": "Também quero que o assistente agende um lembrete recorrente semanal no Outlook para acompanhar o progresso dessas ações."
+    },
+    {
+      "messageId": "CAL010-0112",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-28T14:46:00",
+      "text": "Sobre a automação de classificação, há um erro de desempenho nas últimas 5 execuções; verifique logs e indique se precisamos otimizar a regra."
+    },
+    {
+      "messageId": "CAL010-0113",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-28T16:13:00",
+      "text": "Caso seja necessário, abra um ticket no ServiceNow com prioridade média e inclua a descrição do problema."
+    },
+    {
+      "messageId": "CAL010-0114",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-05-28T16:17:00",
+      "text": "Por fim, confirme se a planilha de acompanhamento já recebeu os novos campos de comentários e datas de resposta dos fornecedores."
+    },
+    {
+      "messageId": "CAL010-0141",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-03T11:34:00",
+      "text": "Bom dia, o extrato de notas fiscais de maio está pronto, preciso que você converta para CSV e compacte em zip."
+    },
+    {
+      "messageId": "CAL010-0142",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-03T12:52:00",
+      "text": "Após a conversão, inclua um índice resumido das notas por fornecedor no arquivo zip."
+    },
+    {
+      "messageId": "CAL010-0143",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-03T16:19:00",
+      "text": "A resposta anterior trouxe detalhes de todos os campos da planilha, mas eu só preciso das colunas de número, data e valor total."
+    },
+    {
+      "messageId": "CAL010-0144",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-03T17:00:00",
+      "text": "Ok, agora envie o zip para o diretório de auditoria e me avise quando estiver disponível."
+    },
+    {
+      "messageId": "CAL010-0145",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-03T17:49:00",
+      "text": "Por último, verifique se a automação de classificação está rodando sem interrupções nas últimas 24h."
+    },
+    {
+      "messageId": "CAL010-0153",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-05T09:13:00",
+      "text": "Bom dia, a sugestão de usar um macro para acelerar a atualização dos comentários não resolveu a questão dos campos vazios nos documentos antigos."
+    },
+    {
+      "messageId": "CAL010-0154",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-05T10:28:00",
+      "text": "Então, preciso que você proponha outra abordagem para preencher esses campos sem perder a integridade dos dados."
+    },
+    {
+      "messageId": "CAL010-0155",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-05T11:50:00",
+      "text": "Enquanto isso, atualize o dashboard com os novos status dos documentos que já foram validados esta manhã."
+    },
+    {
+      "messageId": "CAL010-0156",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-05T11:52:00",
+      "text": "Reforce a classificação automática para que documentos com 'pendente' no campo de validação sejam reenviados para revisão imediata."
+    },
+    {
+      "messageId": "CAL010-0157",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-05T12:27:00",
+      "text": "Preciso que o relatório de pendências por fornecedor seja entregue até o fim do dia para revisão da gerência."
+    },
+    {
+      "messageId": "CAL010-0158",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-05T13:14:00",
+      "text": "Adicione ao plano de ação um checkpoint para validar a nova regra de classificação antes da próxima atualização de sistema."
+    },
+    {
+      "messageId": "CAL010-0159",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-05T14:57:00",
+      "text": "Verifique se há alguma nota fiscal ainda sem número de protocolo e sinalize para correção."
+    },
+    {
+      "messageId": "CAL010-0160",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-05T16:21:00",
+      "text": "Por fim, confirme se a automação está programada para rodar novamente amanhã de manhã."
+    },
+    {
+      "messageId": "CAL010-0177",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-10T08:34:00",
+      "text": "Bom dia, preciso de uma visão consolidada das NF que ainda aguardam aprovação, incluindo datas previstas de validação."
+    },
+    {
+      "messageId": "CAL010-0178",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-10T10:32:00",
+      "text": "Adicione ao relatório a coluna de responsável interno para cada NF pendente."
+    },
+    {
+      "messageId": "CAL010-0179",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-10T11:01:00",
+      "text": "Já informei o responsável pela NF 1020 na mensagem anterior, mas o assistente pediu novamente o contato; não é necessário repetir."
+    },
+    {
+      "messageId": "CAL010-0180",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-10T11:07:00",
+      "text": "Preciso que o assistente atualize o status das NF 1020 e 1021 para 'Em validação' no dashboard."
+    },
+    {
+      "messageId": "CAL010-0181",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-10T13:56:00",
+      "text": "Ajuste a prioridade dos documentos de entrega que continuam atrasados para 'Urgente' e sinalize no relatório."
+    },
+    {
+      "messageId": "CAL010-0182",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-10T14:37:00",
+      "text": "A macro de classificação deve excluir os registros duplicados antes de aplicar a regra; inclua essa etapa."
+    },
+    {
+      "messageId": "CAL010-0183",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-10T14:39:00",
+      "text": "Gerar um resumo das alterações feitas hoje para anexar ao relatório final."
+    },
+    {
+      "messageId": "CAL010-0184",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-10T14:52:00",
+      "text": "Por fim, verifica se o checklist de validação está completo e sinaliza as tarefas restantes."
+    },
+    {
+      "messageId": "CAL010-0194",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-12T08:20:00",
+      "text": "Bom dia, preciso validar se a sugestão de usar filtros avançados no dashboard resolve a visualização das NF críticas."
+    },
+    {
+      "messageId": "CAL010-0195",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-12T08:38:00",
+      "text": "A sugestão não resolveu a necessidade de agrupar por responsável interno; preciso de uma solução que faça esse agrupamento automaticamente."
+    },
+    {
+      "messageId": "CAL010-0196",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-12T10:09:00",
+      "text": "Além disso, inclua um alerta visual para NF que ultrapassarem 48 horas em validação."
+    },
+    {
+      "messageId": "CAL010-0197",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-12T10:57:00",
+      "text": "Atualize o checklist de validação com a nova etapa de revisão de alertas de tempo."
+    },
+    {
+      "messageId": "CAL010-0198",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-12T13:38:00",
+      "text": "Exporta novamente o relatório de pendências por fornecedor, agora com a coluna de tempo em validação incluída."
+    },
+    {
+      "messageId": "CAL010-0199",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-12T13:58:00",
+      "text": "Confirma se o arquivo exportado está no formato XLSX e disponível na pasta compartilhada \"Relatórios/2026\"."
+    },
+    {
+      "messageId": "CAL010-0200",
+      "userId": "CAL010",
+      "userName": "Colaborador CAL010",
+      "createdAt": "2026-06-12T15:32:00",
+      "text": "Encerrando o dia, agenda uma reunião breve amanhã para revisar o status das NF e o plano de ação atualizado."
+    }
+  ],
+  "review_alert_message_ids": []
+}

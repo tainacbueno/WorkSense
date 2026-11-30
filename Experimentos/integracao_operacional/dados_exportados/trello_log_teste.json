@@ -1,0 +1,227 @@
+[
+  {
+    "id": "6b0b350d9fce993d2eb45a5d",
+    "idMemberCreator": "trello_member_02",
+    "data": {
+      "old": {
+        "idList": "6a062c534824aa141c9bda4f"
+      },
+      "card": {
+        "idList": "6a062c534824aa141c9bda50",
+        "id": "6b0b34ea6585c0521938c13a",
+        "name": "Teste WS-002",
+        "idShort": 73,
+        "shortLink": "BSK3zKFv"
+      },
+      "board": {
+        "id": "6a062c534824aa141c9bda36",
+        "name": "Teste Movimentação com Bot",
+        "shortLink": "I1BHSexd"
+      },
+      "listBefore": {
+        "id": "6a062c534824aa141c9bda4f",
+        "name": "A fazer"
+      },
+      "listAfter": {
+        "id": "6a062c534824aa141c9bda50",
+        "name": "Em andamento"
+      }
+    },
+    "agenticIdentity": null,
+    "appCreator": {
+      "id": "6a062fb161367b035750e273",
+      "authType": "appKeyToken"
+    },
+    "type": "updateCard",
+    "date": "2026-11-28T20:09:49.268Z",
+    "limits": null,
+    "memberCreator": {
+      "id": "trello_member_02",
+      "activityBlocked": false,
+      "fullName": "Titular API Trello",
+      "idMemberReferrer": "trello_member_01",
+      "initials": "TA",
+      "nonPublic": {},
+      "nonPublicAvailable": true,
+      "username": "trello_api_owner"
+    }
+  },
+  {
+    "id": "6b0b34ea6585c0521938c15e",
+    "idMemberCreator": "trello_member_02",
+    "data": {
+      "idMember": "trello_member_01",
+      "card": {
+        "id": "6b0b34ea6585c0521938c13a",
+        "name": "Teste WS-002",
+        "idShort": 73,
+        "shortLink": "BSK3zKFv"
+      },
+      "board": {
+        "id": "6a062c534824aa141c9bda36",
+        "name": "Teste Movimentação com Bot",
+        "shortLink": "I1BHSexd"
+      },
+      "member": {
+        "id": "trello_member_01",
+        "name": "Usuario Teste 01"
+      }
+    },
+    "agenticIdentity": null,
+    "appCreator": {
+      "id": "6a062fb161367b035750e273",
+      "authType": "appKeyToken"
+    },
+    "type": "addMemberToCard",
+    "date": "2026-11-28T20:09:14.720Z",
+    "limits": null,
+    "member": {
+      "id": "trello_member_01",
+      "activityBlocked": false,
+      "fullName": "Usuario Teste 01",
+      "idMemberReferrer": null,
+      "initials": "UT",
+      "nonPublic": {},
+      "nonPublicAvailable": true,
+      "username": "trello_user_01"
+    },
+    "memberCreator": {
+      "id": "trello_member_02",
+      "activityBlocked": false,
+      "fullName": "Titular API Trello",
+      "idMemberReferrer": "trello_member_01",
+      "initials": "TA",
+      "nonPublic": {},
+      "nonPublicAvailable": true,
+      "username": "trello_api_owner"
+    }
+  },
+  {
+    "id": "6b0b34ea6585c0521938c145",
+    "idMemberCreator": "trello_member_02",
+    "data": {
+      "card": {
+        "id": "6b0b34ea6585c0521938c13a",
+        "name": "Teste WS-002",
+        "idShort": 73,
+        "shortLink": "BSK3zKFv"
+      },
+      "list": {
+        "id": "6a062c534824aa141c9bda4f",
+        "name": "A fazer"
+      },
+      "board": {
+        "id": "6a062c534824aa141c9bda36",
+        "name": "Teste Movimentação com Bot",
+        "shortLink": "I1BHSexd"
+      }
+    },
+    "agenticIdentity": null,
+    "appCreator": {
+      "id": "6a062fb161367b035750e273",
+      "authType": "appKeyToken"
+    },
+    "type": "createCard",
+    "date": "2026-11-28T20:09:14.663Z",
+    "limits": null,
+    "memberCreator": {
+      "id": "trello_member_02",
+      "activityBlocked": false,
+      "fullName": "Titular API Trello",
+      "idMemberReferrer": "trello_member_01",
+      "initials": "TA",
+      "nonPublic": {},
+      "nonPublicAvailable": true,
+      "username": "trello_api_owner"
+    }
+  },
+  {
+    "id": "6b0b1055fe824994c0ac3edf",
+    "idMemberCreator": "trello_member_02",
+    "data": {
+      "idMember": "trello_member_01",
+      "card": {
+        "id": "6b0b1055fe824994c0ac3ebb",
+        "name": "Teste WS-001",
+        "idShort": 72,
+        "shortLink": "wzuNbbC1"
+      },
+      "board": {
+        "id": "6a062c534824aa141c9bda36",
+        "name": "Teste Movimentação com Bot",
+        "shortLink": "I1BHSexd"
+      },
+      "member": {
+        "id": "trello_member_01",
+        "name": "Usuario Teste 01"
+      }
+    },
+    "agenticIdentity": null,
+    "appCreator": {
+      "id": "6a062fb161367b035750e273",
+      "authType": "appKeyToken"
+    },
+    "type": "addMemberToCard",
+    "date": "2026-11-28T17:33:09.172Z",
+    "limits": null,
+    "member": {
+      "id": "trello_member_01",
+      "activityBlocked": false,
+      "fullName": "Usuario Teste 01",
+      "idMemberReferrer": null,
+      "initials": "UT",
+      "nonPublic": {},
+      "nonPublicAvailable": true,
+      "username": "trello_user_01"
+    },
+    "memberCreator": {
+      "id": "trello_member_02",
+      "activityBlocked": false,
+      "fullName": "Titular API Trello",
+      "idMemberReferrer": "trello_member_01",
+      "initials": "TA",
+      "nonPublic": {},
+      "nonPublicAvailable": true,
+      "username": "trello_api_owner"
+    }
+  },
+  {
+    "id": "6b0b1055fe824994c0ac3ec6",
+    "idMemberCreator": "trello_member_02",
+    "data": {
+      "card": {
+        "id": "6b0b1055fe824994c0ac3ebb",
+        "name": "Teste WS-001",
+        "idShort": 72,
+        "shortLink": "wzuNbbC1"
+      },
+      "list": {
+        "id": "6a062c534824aa141c9bda4f",
+        "name": "A fazer"
+      },
+      "board": {
+        "id": "6a062c534824aa141c9bda36",
+        "name": "Teste Movimentação com Bot",
+        "shortLink": "I1BHSexd"
+      }
+    },
+    "agenticIdentity": null,
+    "appCreator": {
+      "id": "6a062fb161367b035750e273",
+      "authType": "appKeyToken"
+    },
+    "type": "createCard",
+    "date": "2026-11-28T17:33:09.114Z",
+    "limits": null,
+    "memberCreator": {
+      "id": "trello_member_02",
+      "activityBlocked": false,
+      "fullName": "Titular API Trello",
+      "idMemberReferrer": "trello_member_01",
+      "initials": "TA",
+      "nonPublic": {},
+      "nonPublicAvailable": true,
+      "username": "trello_api_owner"
+    }
+  }
+]

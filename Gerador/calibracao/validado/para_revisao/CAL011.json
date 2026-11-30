@@ -1,0 +1,422 @@
+{
+  "userId": "CAL011",
+  "dates": [
+    "2026-05-06",
+    "2026-05-13",
+    "2026-05-20",
+    "2026-05-29",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-10",
+    "2026-06-11"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL011-0017",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-06T08:19:00",
+      "text": "Sobre o incidente 7890, o alerta de timeout ainda está ativo, como desabilito temporariamente?"
+    },
+    {
+      "messageId": "CAL011-0018",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-06T11:52:00",
+      "text": "Desativei o alerta, mas agora o monitoramento não está enviando métricas, preciso reativar apenas a coleta de dados."
+    },
+    {
+      "messageId": "CAL011-0019",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-06T12:09:00",
+      "text": "Entendi, mas a resposta trouxe vários parâmetros que eu não preciso agora, só preciso do comando rápido para reativar a coleta."
+    },
+    {
+      "messageId": "CAL011-0020",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-06T14:32:00",
+      "text": "Outra questão: o script de backup falhou ontem, tem como ver o último job executado?"
+    },
+    {
+      "messageId": "CAL011-0021",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-06T15:10:00",
+      "text": "Preciso do caminho do arquivo de log do job e da saída de erro para analisar o que aconteceu."
+    },
+    {
+      "messageId": "CAL011-0022",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-06T17:21:00",
+      "text": "Depois de corrigir, quero agendar o próximo backup para meia-noite, confirma se está tudo ok?"
+    },
+    {
+      "messageId": "CAL011-0041",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-13T08:59:00",
+      "text": "Precisamos atualizar o backup automático; a última rotina falhou e o assistente sugeriu usar rsync – mas o ambiente usa snapshots via LVM. Tem como ajustar a estratégia para o nosso caso?"
+    },
+    {
+      "messageId": "CAL011-0042",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-13T09:11:00",
+      "text": "A sugestão de usar rsync não se aplica porque a política de retenção depende de snapshots; preciso de um script que crie snapshots incrementais e envie ao storage externo."
+    },
+    {
+      "messageId": "CAL011-0043",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-13T09:27:00",
+      "text": "Mesmo com o script de snapshots que você enviou, o backup ainda não completa; o processo trava na etapa de compressão, talvez o tar esteja faltando opções. Pode revisar?"
+    },
+    {
+      "messageId": "CAL011-0044",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-13T09:32:00",
+      "text": "Além disso, notei que o cron da madrugada está configurado para 02:00, mas o horário de manutenção mudou para 01:30; preciso atualizar o crontab para evitar conflito com a janela de deploy."
+    },
+    {
+      "messageId": "CAL011-0045",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-13T11:00:00",
+      "text": "Ajustei o horário, mas o deploy da correção do bug 1123 ainda está pendente de aprovação de QA; você tem a lista de testes que precisam rodar antes da liberação?"
+    },
+    {
+      "messageId": "CAL011-0046",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-13T12:12:00",
+      "text": "Os testes de regressão incluem carga de 200 req/s; preciso confirmar se o ambiente de staging está dimensionado para isso ou se devo escalar temporariamente."
+    },
+    {
+      "messageId": "CAL011-0047",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-13T17:44:00",
+      "text": "Confirmei que o staging tem 4 vCPU, mas o teste de carga gera picos acima de 80 % CPU; talvez seja melhor rodar em modo staggered. Você pode me sugerir um plano de execução?"
+    },
+    {
+      "messageId": "CAL011-0048",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-13T17:59:00",
+      "text": "Obrigado, vou montar o plano e enviar para o time de QA; assim que liberarem, volto aqui para atualizar o status do deploy."
+    },
+    {
+      "messageId": "CAL011-0080",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-20T08:33:00",
+      "text": "Revisei a subconsulta e removi a junção que gerava a duplicação; agora a query está limpa."
+    },
+    {
+      "messageId": "CAL011-0081",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-20T08:42:00",
+      "text": "Quanto ao log de auditoria, a política realmente exige INFO para rastreamento de alterações, então mantenho assim."
+    },
+    {
+      "messageId": "CAL011-0082",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-20T08:48:00",
+      "text": "A resposta ficou bem detalhada, com muitos exemplos de configuração; acho que basta o resumo dos passos para mudar o pool."
+    },
+    {
+      "messageId": "CAL011-0083",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-20T10:03:00",
+      "text": "Então, resumindo, qual seria o parâmetro exato a ajustar no application‑properties para aumentar o número de threads?"
+    },
+    {
+      "messageId": "CAL011-0084",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-20T12:36:00",
+      "text": "Já liberei a assinatura de segurança; o deploy pode seguir amanhã de manhã."
+    },
+    {
+      "messageId": "CAL011-0085",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-20T12:39:00",
+      "text": "Preciso que o assistente me lembre de atualizar a documentação de rollback depois do deploy."
+    },
+    {
+      "messageId": "CAL011-0086",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-20T17:44:00",
+      "text": "Aproveitando, temos um novo requisito de exportar o relatório em CSV com codificação UTF‑8; como adaptar a query?"
+    },
+    {
+      "messageId": "CAL011-0127",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-29T10:31:00",
+      "text": "Bom dia, finalizei os testes da refatoração e tudo parece OK, só falta validar o comportamento sob carga alta."
+    },
+    {
+      "messageId": "CAL011-0128",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-29T10:56:00",
+      "text": "Já enviei a métrica de carga, mas o assistente pediu a especificação de ambiente, que eu já havia informado na mensagem msg_01; poderia considerar isso?"
+    },
+    {
+      "messageId": "CAL011-0129",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-29T12:59:00",
+      "text": "Gostaria de confirmar se o deploy pode ser feito na janela de manutenção das 22h às 23h de hoje."
+    },
+    {
+      "messageId": "CAL011-0130",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-29T15:00:00",
+      "text": "Caso haja algum risco, me avisa imediatamente para que eu prepare o rollback que já documentei."
+    },
+    {
+      "messageId": "CAL011-0131",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-29T15:40:00",
+      "text": "Preciso também que a documentação de uso do novo token seja atualizada no Confluence, incluíndo exemplos de renovação automática."
+    },
+    {
+      "messageId": "CAL011-0132",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-29T15:41:00",
+      "text": "Se precisar de ajuda para validar a compatibilidade com o módulo de relatórios, estou disponível."
+    },
+    {
+      "messageId": "CAL011-0133",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-05-29T17:13:00",
+      "text": "Aguardo a aprovação final para fechar o ticket #1123 e encerrar a sprint."
+    },
+    {
+      "messageId": "CAL011-0147",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-03T08:51:00",
+      "text": "Na quarta-feira, preciso que o QA teste a nova política de retenção; tem algum checklist que eu deva enviar a eles?"
+    },
+    {
+      "messageId": "CAL011-0148",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-03T08:55:00",
+      "text": "Também quero garantir que o relatório de desempenho inclua os picos que vimos ontem; como formatar isso de forma clara?"
+    },
+    {
+      "messageId": "CAL011-0149",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-03T10:07:00",
+      "text": "A sugestão anterior de usar índices não resolveu a questão do LIKE, ainda vejo degradação; preciso de outra abordagem."
+    },
+    {
+      "messageId": "CAL011-0150",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-03T12:51:00",
+      "text": "Será que vale a pena introduzir caching para as consultas mais críticas?"
+    },
+    {
+      "messageId": "CAL011-0151",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-03T16:16:00",
+      "text": "Se for viável, me indica a biblioteca de cache que integrou melhor com nosso stack Java?"
+    },
+    {
+      "messageId": "CAL011-0152",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-04T08:00:00",
+      "text": "Bom dia, depois da nossa última troca, decidi testar um cache Redis para as consultas críticas e configurei o cliente Jedis."
+    },
+    {
+      "messageId": "CAL011-0153",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-04T08:44:00",
+      "text": "Os primeiros testes mostram redução de latência para 400ms, mas ainda há variação em consultas que não usei cache."
+    },
+    {
+      "messageId": "CAL011-0154",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-04T12:00:00",
+      "text": "Preciso de ajuda para identificar quais queries ainda não estão cobertas pelo cache; tem algum script que extraia esse perfil?"
+    },
+    {
+      "messageId": "CAL011-0155",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-04T12:04:00",
+      "text": "Enquanto isso, ajuste o pool de conexões do DB para 20 max, conforme a recomendação anterior."
+    },
+    {
+      "messageId": "CAL011-0156",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-04T12:32:00",
+      "text": "Também atualizei a documentação do token, incluindo a validade de 12h e a versão 2.1 do spec."
+    },
+    {
+      "messageId": "CAL011-0157",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-04T14:49:00",
+      "text": "Sobre a auditoria, migrei o log de DEBUG para INFO e gerei um snapshot; preciso que alguém valide esse snapshot."
+    },
+    {
+      "messageId": "CAL011-0158",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-04T14:54:00",
+      "text": "Alguém do QA confirmou disponibilidade para quarta às 10h; já marquei na agenda."
+    },
+    {
+      "messageId": "CAL011-0159",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-04T16:23:00",
+      "text": "Ainda preciso revisar a política de retenção; a proposta atual está em 30 dias, mas o compliance pede 90 dias. Pode me ajudar a ajustar o script?"
+    },
+    {
+      "messageId": "CAL011-0160",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-04T17:45:00",
+      "text": "Por fim, quero garantir que o deploy de 29/05 está pronto; falta validar o backup e a reversão automática?"
+    },
+    {
+      "messageId": "CAL011-0176",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-10T11:47:00",
+      "text": "O deploy de 29/05 foi aprovado, porém o monitoramento mostrou picos de CPU em momentos de alta demanda."
+    },
+    {
+      "messageId": "CAL011-0177",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-10T12:00:00",
+      "text": "Precisamos ajustar o threshold de alerta de CPU para 75% ao invés de 80%, pode gerar a regra nova?"
+    },
+    {
+      "messageId": "CAL011-0178",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-10T12:38:00",
+      "text": "Já passei o detalhe do uso do parâmetro 'max_threads' na documentação, não seria necessário repetir isso?"
+    },
+    {
+      "messageId": "CAL011-0179",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-10T12:42:00",
+      "text": "Além disso, o relatório de auditoria ainda mostra entradas incompletas para alguns tickets de prioridade alta."
+    },
+    {
+      "messageId": "CAL011-0180",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-10T13:01:00",
+      "text": "Tem como gerar um dump parcial dos logs das 10h às 12h de ontem para investigar esses casos?"
+    },
+    {
+      "messageId": "CAL011-0181",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-10T15:02:00",
+      "text": "A política de retenção está quase pronta, só preciso confirmar se o cron job será disparado às 02:00 ou 03:00 UTC."
+    },
+    {
+      "messageId": "CAL011-0182",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-10T16:45:00",
+      "text": "Se precisar de mais alguma coisa, avisa; por enquanto é isso."
+    },
+    {
+      "messageId": "CAL011-0183",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-11T10:15:00",
+      "text": "Hoje comecei a analisar os picos de CPU apontados ontem, parece que o gargalo está na camada de consulta ao banco."
+    },
+    {
+      "messageId": "CAL011-0184",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-11T10:47:00",
+      "text": "Será que conseguimos aplicar um índice composto nas colunas 'status' e 'data_criacao' para melhorar isso?"
+    },
+    {
+      "messageId": "CAL011-0185",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-11T11:05:00",
+      "text": "Já testei localmente, mas preciso validar se a indexação não quebra a consistência dos relatórios antigos."
+    },
+    {
+      "messageId": "CAL011-0186",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-11T12:44:00",
+      "text": "Enquanto isso, o cache Redis está ativo apenas nas rotas de leitura; preciso habilitar nas de escrita também?"
+    },
+    {
+      "messageId": "CAL011-0187",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-11T14:05:00",
+      "text": "A auditoria ainda está em nível INFO, preciso subir para DEBUG só nos módulos críticos, como faço isso de forma segura?"
+    },
+    {
+      "messageId": "CAL011-0188",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-11T15:54:00",
+      "text": "Sobre o backup, o último snapshot está OK, mas preciso programar a retenção de 30 dias adicionais para ambientes de teste."
+    },
+    {
+      "messageId": "CAL011-0189",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-11T16:48:00",
+      "text": "O QA acabou de enviar o relatório de carga, tem alguns pontos que preciso discutir antes de fechar a tarefa."
+    },
+    {
+      "messageId": "CAL011-0190",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-11T16:51:00",
+      "text": "Você pode me indicar onde está o arquivo de configuração do load balancer para ajustar o timeout?"
+    },
+    {
+      "messageId": "CAL011-0191",
+      "userId": "CAL011",
+      "userName": "Colaborador CAL011",
+      "createdAt": "2026-06-11T17:49:00",
+      "text": "Por fim, preciso marcar a reunião de revisão de sprint para a próxima terça, já tem disponibilidade?"
+    }
+  ],
+  "review_alert_message_ids": []
+}

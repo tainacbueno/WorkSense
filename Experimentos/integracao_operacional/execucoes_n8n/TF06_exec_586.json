@@ -1,0 +1,3827 @@
+{
+  "id": "586",
+  "finished": true,
+  "mode": "webhook",
+  "retryOf": null,
+  "retrySuccessId": null,
+  "status": "success",
+  "createdAt": "2026-11-28T20:09:48.807Z",
+  "startedAt": "2026-11-28T20:09:48.814Z",
+  "stoppedAt": "2026-11-28T20:09:49.857Z",
+  "deletedAt": null,
+  "workflowId": "GZGrp53wI4RR4bk9",
+  "waitTill": null,
+  "storedAt": "db",
+  "data": {
+    "version": 1,
+    "startData": {},
+    "resultData": {
+      "runData": {
+        "Telegram Trigger": [
+          {
+            "startTime": 1795896588829,
+            "executionIndex": 0,
+            "source": [],
+            "hints": [],
+            "executionTime": 1,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "update_id": 33927412,
+                      "message": {
+                        "message_id": 486,
+                        "from": {
+                          "id": 1000000001,
+                          "is_bot": false,
+                          "first_name": "Usuario",
+                          "last_name": "Teste 01",
+                          "language_code": "pt-pt"
+                        },
+                        "chat": {
+                          "id": 1000000001,
+                          "first_name": "Usuario",
+                          "last_name": "Teste 01",
+                          "type": "private"
+                        },
+                        "date": 1795896588,
+                        "text": "mover Teste WS-002 para em andamento"
+                      }
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Execute a SQL query": [
+          {
+            "startTime": 1795896588830,
+            "executionIndex": 1,
+            "source": [
+              {
+                "previousNode": "Telegram Trigger",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 16,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "user_exists": true,
+                      "trello_member_id": "trello_member_01",
+                      "trello_name": "trello_user_01"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "If": [
+          {
+            "startTime": 1795896588847,
+            "executionIndex": 2,
+            "source": [
+              {
+                "previousNode": "Execute a SQL query",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 1,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "user_exists": true,
+                      "trello_member_id": "trello_member_01",
+                      "trello_name": "trello_user_01"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ],
+                []
+              ]
+            }
+          }
+        ],
+        "Code in JavaScript3": [
+          {
+            "startTime": 1795896588848,
+            "executionIndex": 3,
+            "source": [
+              {
+                "previousNode": "If",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 19,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "user_exists": true,
+                      "trello_member_id": "trello_member_01",
+                      "trello_name": "trello_user_01",
+                      "action": "mover_card",
+                      "statusFiltro": "geral",
+                      "text": "mover Teste WS-002 para em andamento"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Switch": [
+          {
+            "startTime": 1795896588867,
+            "executionIndex": 4,
+            "source": [
+              {
+                "previousNode": "Code in JavaScript3",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 3,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [],
+                [],
+                [
+                  {
+                    "json": {
+                      "user_exists": true,
+                      "trello_member_id": "trello_member_01",
+                      "trello_name": "trello_user_01",
+                      "action": "mover_card",
+                      "statusFiltro": "geral",
+                      "text": "mover Teste WS-002 para em andamento"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ],
+                [],
+                []
+              ]
+            }
+          }
+        ],
+        "Buscar cards para mover": [
+          {
+            "startTime": 1795896588870,
+            "executionIndex": 5,
+            "source": [
+              {
+                "previousNode": "Switch",
+                "previousNodeOutput": 2,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 215,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "id": "6a149dab8e9bf9ac3987cc97",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-25T19:06:19.639Z",
+                      "desc": "Responsável: joao151\n\nDescrição detalhada:\nDescricao nao precisa ser longa só pra testar mesmo",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "6a11da88d726567b00b0ebc8"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 22,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Testando usuario",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a149dab8e9bf9ac3987cc97",
+                      "pinned": false,
+                      "pos": 140737488633856,
+                      "shortLink": "Vgdqr6H8",
+                      "shortUrl": "https://trello.com/c/Vgdqr6H8",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/Vgdqr6H8/22-testando-usuario",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a14a5381769d02359c26edc",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-25T19:38:32.686Z",
+                      "desc": "Responsável: spiify\n\nDescrição detalhada:\nO botão terá cor azul para adicionar ao carrinho e vermelho para remover do carrinho. Todos devem ficar bem centralizados para ficar correto nas imagens dos produtos.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "6a062cc5a2a4bab17431abfa"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 25,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Adicionar botão de adicionar e remover itens",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a14a5381769d02359c26edc",
+                      "pinned": false,
+                      "pos": 140737488650240,
+                      "shortLink": "WURQT3oF",
+                      "shortUrl": "https://trello.com/c/WURQT3oF",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/WURQT3oF/25-adicionar-bot%C3%A3o-de-adicionar-e-remover-itens",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a14b067fe649b5015c7136b",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-25T20:26:15.433Z",
+                      "desc": "Responsável: spiify\n\nDescrição detalhada:\nO botão terá cor azul para adicionar ao carrinho e vermelho para remover do carrinho. Todos devem ficar bem centralizados nas imagens dos produtos.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "6a062cc5a2a4bab17431abfa"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 27,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Adicionar botão de adicionar e remover itens",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a14b067fe649b5015c7136b",
+                      "pinned": false,
+                      "pos": 140737488666624,
+                      "shortLink": "0KhaJ0xF",
+                      "shortUrl": "https://trello.com/c/0KhaJ0xF",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/0KhaJ0xF/27-adicionar-bot%C3%A3o-de-adicionar-e-remover-itens",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a21b8088d0c08aae2fd3ebd",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-04T17:38:16.745Z",
+                      "desc": "Responsável: spiify\n\nDescrição detalhada:\nCriando um card para validar se o log está correto",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "6a062cc5a2a4bab17431abfa"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 30,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Teste de log",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a21b8088d0c08aae2fd3ebd",
+                      "pinned": false,
+                      "pos": 140737488683008,
+                      "shortLink": "0AQswWLZ",
+                      "shortUrl": "https://trello.com/c/0AQswWLZ",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/0AQswWLZ/30-teste-de-log",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a21b80b61b307e8c9232a56",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-04T17:38:19.281Z",
+                      "desc": "Responsável: spiify\n\nDescrição detalhada:\nCriando um card para validar se o log está correto",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "6a062cc5a2a4bab17431abfa"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 31,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Teste de log",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a21b80b61b307e8c9232a56",
+                      "pinned": false,
+                      "pos": 140737488699392,
+                      "shortLink": "9G4yi9KD",
+                      "shortUrl": "https://trello.com/c/9G4yi9KD",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/9G4yi9KD/31-teste-de-log",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a21cd4079d02fcc954ba639",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-04T19:08:48.223Z",
+                      "desc": "Responsável: caioarnoni1\n\nDescrição detalhada:\nquero sair da FEI o quanto antes",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "6999c7cd43bdaac1dff8812e"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 32,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "trancar a faculdade",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a21cd4079d02fcc954ba639",
+                      "pinned": false,
+                      "pos": 140737488715776,
+                      "shortLink": "TEkfwyCQ",
+                      "shortUrl": "https://trello.com/c/TEkfwyCQ",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/TEkfwyCQ/32-trancar-a-faculdade",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a29aee29014dc326fe6bd5a",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-10T18:37:22.697Z",
+                      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nCriar as validações para impedir que o usuário salve o cadastro sem preencher os campos obrigatórios. Os campos nome, e-mail, CPF e telefone devem exibir uma mensagem de erro quando estiverem vazios ou preenchidos incorretamente.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "trello_member_01"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 65,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Implementar validação dos campos obrigatórios",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a29aee29014dc326fe6bd5a",
+                      "pinned": false,
+                      "pos": 140737488748544,
+                      "shortLink": "lZEwp5XC",
+                      "shortUrl": "https://trello.com/c/lZEwp5XC",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/lZEwp5XC/65-implementar-valida%C3%A7%C3%A3o-dos-campos-obrigat%C3%B3rios",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a29aef1ed8d260352b2c73d",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-10T18:37:37.615Z",
+                      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nImplementar o botão de salvar na tela de cadastro. Ao clicar no botão, o sistema deve verificar os dados preenchidos, validar as informações e preparar o envio dos dados para armazenamento",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "trello_member_01"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 66,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Criar botão de salvar cadastro",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a29aef1ed8d260352b2c73d",
+                      "pinned": false,
+                      "pos": 140737488764928,
+                      "shortLink": "aSAwN6nQ",
+                      "shortUrl": "https://trello.com/c/aSAwN6nQ",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/aSAwN6nQ/66-criar-bot%C3%A3o-de-salvar-cadastro",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a29aeff6a593f86d67ab4a4",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-10T18:37:51.783Z",
+                      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nCriar uma mensagem de confirmação para informar ao usuário que o cadastro foi realizado com sucesso. A mensagem deve aparecer após o salvamento dos dados e orientar o usuário sobre o próximo passo.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "trello_member_01"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 67,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Exibir mensagem de confirmação",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a29aeff6a593f86d67ab4a4",
+                      "pinned": false,
+                      "pos": 140737488781312,
+                      "shortLink": "BNH2wYwQ",
+                      "shortUrl": "https://trello.com/c/BNH2wYwQ",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/BNH2wYwQ/67-exibir-mensagem-de-confirma%C3%A7%C3%A3o",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6b0b1055fe824994c0ac3ebb",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-11-28T17:33:09.152Z",
+                      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nCartão criado para o teste preliminar de integração.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "trello_member_01"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 72,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Teste WS-001",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6b0b1055fe824994c0ac3ebb",
+                      "pinned": false,
+                      "pos": 140737488797696,
+                      "shortLink": "wzuNbbC1",
+                      "shortUrl": "https://trello.com/c/wzuNbbC1",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/wzuNbbC1/72-teste-ws-001",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6b0b34ea6585c0521938c13a",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-11-28T20:09:14.702Z",
+                      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nCartão criado no teste funcional TF05.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda4f",
+                      "idMembers": [
+                        "trello_member_01"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 73,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Teste WS-002",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6b0b34ea6585c0521938c13a",
+                      "pinned": false,
+                      "pos": 140737488814080,
+                      "shortLink": "BSK3zKFv",
+                      "shortUrl": "https://trello.com/c/BSK3zKFv",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/BSK3zKFv/73-teste-ws-002",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a064e0def7bbbdb98c49c48",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": false,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-21T16:59:03.962Z",
+                      "desc": "",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda50",
+                      "idMembers": [
+                        "6a062cc5a2a4bab17431abfa"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 14,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "estudar n8n",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a064e0def7bbbdb98c49c48",
+                      "pinned": false,
+                      "pos": 140737488568320,
+                      "shortLink": "t99fPcUJ",
+                      "shortUrl": "https://trello.com/c/t99fPcUJ",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/t99fPcUJ/14-estudar-n8n",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a21b72cc4e7439878dcdefd",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-04T17:34:57.985Z",
+                      "desc": "Responsável: spiify\n\nDescrição detalhada:\nCriando um card para validar se o log de criançao está funcionando corretamente",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda50",
+                      "idMembers": [
+                        "6a062cc5a2a4bab17431abfa"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 29,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Teste de log",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a21b72cc4e7439878dcdefd",
+                      "pinned": false,
+                      "pos": 140737488683008,
+                      "shortLink": "x7XiNTxu",
+                      "shortUrl": "https://trello.com/c/x7XiNTxu",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/x7XiNTxu/29-teste-de-log",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a29aed07e0d956d36fa8c5c",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-10T18:39:29.638Z",
+                      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nDesenvolver a estrutura visual da tela de cadastro de clientes, incluindo os campos de nome completo, e-mail, telefone, CPF e endereço. A tela deve ser organizada, simples de entender e seguir o padrão visual do sistema",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda50",
+                      "idMembers": [
+                        "trello_member_01"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 64,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Criar layout da tela de cadastro",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a29aed07e0d956d36fa8c5c",
+                      "pinned": false,
+                      "pos": 140737488732160,
+                      "shortLink": "d499qFyb",
+                      "shortUrl": "https://trello.com/c/d499qFyb",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/d499qFyb/64-criar-layout-da-tela-de-cadastro",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a149d2206a0873cd3fbd4ca",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-25T19:11:10.936Z",
+                      "desc": "Responsável: joao151\n\nDescrição detalhada:\nO botão terá cor azul para adicionar ao carrinho e vermelho para remover do carrinho. Todos devem ficar bem centralizados para ficar correto nas imagens dos produtos.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda51",
+                      "idMembers": [
+                        "6a11da88d726567b00b0ebc8"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 21,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Adicionar botão de adicionar e remover itens",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a149d2206a0873cd3fbd4ca",
+                      "pinned": false,
+                      "pos": 140737488617472,
+                      "shortLink": "020qRp6N",
+                      "shortUrl": "https://trello.com/c/020qRp6N",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/020qRp6N/21-adicionar-bot%C3%A3o-de-adicionar-e-remover-itens",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a14a62642a178e09b6d37cc",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-25T19:42:58.028Z",
+                      "desc": "Responsável: maria452\n\nDescrição detalhada:\nO botão terá cor azul para adicionar ao carrinho e vermelho para remover do carrinho. Todos devem ficar bem centralizados para ficar correto nas imagens dos produtos.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda51",
+                      "idMembers": [
+                        "6a11db290f6312cbb5b8698f"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 26,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Adicionar botão de adicionar e remover itens",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a14a62642a178e09b6d37cc",
+                      "pinned": false,
+                      "pos": 140737488666624,
+                      "shortLink": "ow6HMStm",
+                      "shortUrl": "https://trello.com/c/ow6HMStm",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/ow6HMStm/26-adicionar-bot%C3%A3o-de-adicionar-e-remover-itens",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a14b1ab577907a9542b557f",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-25T20:34:30.976Z",
+                      "desc": "Responsável: joao151\n\nDescrição detalhada:\nestudar todos os documentos de revisão deixado pelo professor",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda51",
+                      "idMembers": [
+                        "6a11da88d726567b00b0ebc8"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 28,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "prova de compiladores",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a14b1ab577907a9542b557f",
+                      "pinned": false,
+                      "pos": 140737488683008,
+                      "shortLink": "4tE4oppw",
+                      "shortUrl": "https://trello.com/c/4tE4oppw",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/4tE4oppw/28-prova-de-compiladores",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a21cd8b96cefaf91a02c80f",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": true,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": true,
+                      "dateLastActivity": "2026-06-09T23:27:40.099Z",
+                      "desc": "Responsável: spiify\n\nDescrição detalhada:\nTestando as pontuações pra usar corretamente e não dar nenhum bug",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda51",
+                      "idMembers": [
+                        "6a062cc5a2a4bab17431abfa"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 33,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Teste de pontuação",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a21cd8b96cefaf91a02c80f",
+                      "pinned": false,
+                      "pos": 140737488732160,
+                      "shortLink": "CsEcPJCk",
+                      "shortUrl": "https://trello.com/c/CsEcPJCk",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/CsEcPJCk/33-teste-de-pontua%C3%A7%C3%A3o",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a29af0c7f757caa6287cc23",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-10T18:39:46.125Z",
+                      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nTestar todo o processo de cadastro de clientes, desde o preenchimento dos campos até a mensagem de confirmação. Verificar se os erros aparecem corretamente, se o botão funciona e se o fluxo está claro para o usuário.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda51",
+                      "idMembers": [
+                        "trello_member_01"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 68,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Testar o fluxo completo de cadastro",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a29af0c7f757caa6287cc23",
+                      "pinned": false,
+                      "pos": 140737488797696,
+                      "shortLink": "gpl2kmRH",
+                      "shortUrl": "https://trello.com/c/gpl2kmRH",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/gpl2kmRH/68-testar-o-fluxo-completo-de-cadastro",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a0f35719107d21f321db31d",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": false,
+                        "due": "2026-05-25T16:35:00.000Z",
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": true
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-21T16:40:57.452Z",
+                      "desc": "",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": "2026-05-25T16:35:00.000Z",
+                      "dueReminder": 1440,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a0f354c8aa8ca0c6f20d035",
+                      "idMembers": [
+                        "trello_member_02"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 18,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Sistema completo de login",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a0f35719107d21f321db31d",
+                      "pinned": false,
+                      "pos": 140737488355328,
+                      "shortLink": "tymftGvR",
+                      "shortUrl": "https://trello.com/c/tymftGvR",
+                      "start": null,
+                      "subscribed": true,
+                      "url": "https://trello.com/c/tymftGvR/18-sistema-completo-de-login",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a1497e7a3a0414ca8b21dbd",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": false,
+                        "due": "2026-05-27T18:37:00.000Z",
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-25T18:41:54.478Z",
+                      "desc": "",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": "2026-05-27T18:37:00.000Z",
+                      "dueReminder": 1440,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a0f354c8aa8ca0c6f20d035",
+                      "idMembers": [
+                        "6a11da88d726567b00b0ebc8"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 20,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Criar sistema de carrinho",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a1497e7a3a0414ca8b21dbd",
+                      "pinned": false,
+                      "pos": 140737488371712,
+                      "shortLink": "tCdOSidQ",
+                      "shortUrl": "https://trello.com/c/tCdOSidQ",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/tCdOSidQ/20-criar-sistema-de-carrinho",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a14a4f8aaad1846340e5d06",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": false,
+                        "due": "2026-05-28T18:37:00.000Z",
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-05-25T19:37:35.388Z",
+                      "desc": "",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": "2026-05-28T18:37:00.000Z",
+                      "dueReminder": 1440,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a0f354c8aa8ca0c6f20d035",
+                      "idMembers": [
+                        "6a11db290f6312cbb5b8698f"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 24,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Testando a maria",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a14a4f8aaad1846340e5d06",
+                      "pinned": false,
+                      "pos": 140737488404480,
+                      "shortLink": "PeeB76Bq",
+                      "shortUrl": "https://trello.com/c/PeeB76Bq",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/PeeB76Bq/24-testando-a-maria",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  },
+                  {
+                    "json": {
+                      "id": "6a28c28b500643dce69730af",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": false,
+                        "due": "2026-06-11T01:43:00.000Z",
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-06-10T01:49:21.305Z",
+                      "desc": "",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": "2026-06-11T01:43:00.000Z",
+                      "dueReminder": 1440,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a0f354c8aa8ca0c6f20d035",
+                      "idMembers": [
+                        "trello_member_01"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 35,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Desenvolver tela de cadastro de clientes",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6a28c28b500643dce69730af",
+                      "pinned": false,
+                      "pos": 140737488420864,
+                      "shortLink": "HQBNM2Wa",
+                      "shortUrl": "https://trello.com/c/HQBNM2Wa",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/HQBNM2Wa/35-desenvolver-tela-de-cadastro-de-clientes",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Encontrar card e destino": [
+          {
+            "startTime": 1795896589085,
+            "executionIndex": 6,
+            "source": [
+              {
+                "previousNode": "Buscar cards para mover",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 28,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "error": false,
+                      "card_id": "6b0b34ea6585c0521938c13a",
+                      "card_name": "Teste WS-002",
+                      "idList": "6a062c534824aa141c9bda50",
+                      "destino_label": "EM ANDAMENTO"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "If5": [
+          {
+            "startTime": 1795896589113,
+            "executionIndex": 7,
+            "source": [
+              {
+                "previousNode": "Encontrar card e destino",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 1,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [],
+                [
+                  {
+                    "json": {
+                      "error": false,
+                      "card_id": "6b0b34ea6585c0521938c13a",
+                      "card_name": "Teste WS-002",
+                      "idList": "6a062c534824aa141c9bda50",
+                      "destino_label": "EM ANDAMENTO"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "HTTP Request3": [
+          {
+            "startTime": 1795896589114,
+            "executionIndex": 8,
+            "source": [
+              {
+                "previousNode": "If5",
+                "previousNodeOutput": 1,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 316,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "id": "6b0b34ea6585c0521938c13a",
+                      "agent": null,
+                      "badges": {
+                        "attachments": 0,
+                        "fogbugz": "",
+                        "checkItems": 0,
+                        "checkItemsChecked": 0,
+                        "checkItemsEarliestDue": null,
+                        "comments": 0,
+                        "description": true,
+                        "due": null,
+                        "dueComplete": false,
+                        "lastUpdatedByAi": false,
+                        "start": null,
+                        "externalSource": null,
+                        "attachmentsByType": {
+                          "trello": {
+                            "board": 0,
+                            "card": 0
+                          }
+                        },
+                        "location": false,
+                        "votes": 0,
+                        "maliciousAttachments": 0,
+                        "viewingMemberVoted": false,
+                        "subscribed": false
+                      },
+                      "checkItemStates": [],
+                      "closed": false,
+                      "dueComplete": false,
+                      "dateLastActivity": "2026-11-28T20:09:49.258Z",
+                      "desc": "Responsável: trello_user_01\n\nDescrição detalhada:\nCartão criado no teste funcional TF05.",
+                      "descData": {
+                        "emoji": {}
+                      },
+                      "due": null,
+                      "dueReminder": null,
+                      "email": null,
+                      "idBoard": "6a062c534824aa141c9bda36",
+                      "idChecklists": [],
+                      "idList": "6a062c534824aa141c9bda50",
+                      "idMembers": [
+                        "trello_member_01"
+                      ],
+                      "idMembersVoted": [],
+                      "idShort": 73,
+                      "idAttachmentCover": null,
+                      "labels": [],
+                      "idLabels": [],
+                      "lastSummaryChangeEventAt": null,
+                      "manifest": null,
+                      "manualCoverAttachment": false,
+                      "name": "Teste WS-002",
+                      "nodeId": "ari:cloud:trello::card/workspace/6a062c2bf884a57950e97493/6b0b34ea6585c0521938c13a",
+                      "pinned": false,
+                      "pos": 140737488814080,
+                      "shortLink": "BSK3zKFv",
+                      "shortUrl": "https://trello.com/c/BSK3zKFv",
+                      "start": null,
+                      "subscribed": false,
+                      "url": "https://trello.com/c/BSK3zKFv/73-teste-ws-002",
+                      "cover": {
+                        "idAttachment": null,
+                        "color": null,
+                        "idUploadedBackground": null,
+                        "size": "normal",
+                        "brightness": "dark",
+                        "yPosition": 0.5,
+                        "idPlugin": null
+                      },
+                      "isTemplate": false,
+                      "cardRole": null,
+                      "mirrorSourceId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Send a text message9": [
+          {
+            "startTime": 1795896589431,
+            "executionIndex": 9,
+            "source": [
+              {
+                "previousNode": "HTTP Request3",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 394,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "ok": true,
+                      "result": {
+                        "message_id": 487,
+                        "from": {
+                          "id": 1000000002,
+                          "is_bot": true,
+                          "first_name": "Worksense",
+                          "username": "worksense_bot"
+                        },
+                        "chat": {
+                          "id": 1000000001,
+                          "first_name": "Usuario",
+                          "last_name": "Teste 01",
+                          "type": "private"
+                        },
+                        "date": 1795896589,
+                        "text": "✅ Card movido com sucesso:\n\nTeste WS-002 → EM ANDAMENTO"
+                      }
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Log mover card": [
+          {
+            "startTime": 1795896589826,
+            "executionIndex": 10,
+            "source": [
+              {
+                "previousNode": "HTTP Request3",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 26,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "success": true
+                    },
+                    "pairedItem": [
+                      {
+                        "item": 0
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Log mensagem usuário": [
+          {
+            "startTime": 1795896589852,
+            "executionIndex": 11,
+            "source": [
+              {
+                "previousNode": "Code in JavaScript3",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 4,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "success": true
+                    },
+                    "pairedItem": [
+                      {
+                        "item": 0
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "lastNodeExecuted": "Log mensagem usuário"
+    },
+    "executionData": {
+      "contextData": {},
+      "nodeExecutionStack": [],
+      "metadata": {},
+      "waitingExecution": {},
+      "waitingExecutionSource": {},
+      "runtimeData": {
+        "version": 1,
+        "establishedAt": 1795896588828,
+        "source": "webhook",
+        "redaction": {
+          "version": 1,
+          "policy": "none"
+        },
+        "triggerNode": {
+          "name": "Telegram Trigger",
+          "type": "n8n-nodes-base.telegramTrigger"
+        }
+      }
+    },
+    "resumeToken": "REDACTED"
+  },
+  "workflowData": {
+    "id": "GZGrp53wI4RR4bk9",
+    "name": "My workflow",
+    "active": true,
+    "activeVersionId": "339f7d85-d22e-4923-827f-92eaa1a9a77f",
+    "isArchived": false,
+    "createdAt": "2026-05-12T20:26:52.085Z",
+    "updatedAt": "2026-11-28T19:00:51.000Z",
+    "nodes": [
+      {
+        "parameters": {
+          "telegramTriggerNotice": "",
+          "updates": [
+            "message"
+          ],
+          "attachmentNotice": "",
+          "additionalFields": {}
+        },
+        "type": "n8n-nodes-base.telegramTrigger",
+        "typeVersion": 1.2,
+        "position": [
+          -2368,
+          -592
+        ],
+        "id": "76a60805-c4ea-4bf5-85a7-906eac748e07",
+        "name": "Telegram Trigger",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "aiAgentStarterCallout": "",
+          "promptType": "define",
+          "text": "=={{ $('Telegram Trigger').item.json.message.text }}",
+          "hasOutputParser": false,
+          "needsFallback": false,
+          "options": {
+            "systemMessage": "Você é um assistente corporativo inteligente integrado ao Telegram, PostgreSQL, Trello e Ollama.\n\nVocê ajuda funcionários e gestores.\n\nFunções:\n\n* responder dúvidas técnicas\n* ajudar programação\n* resolver bugs\n* criar tarefas\n* organizar produtividade\n* responder perguntas gerais\n* auxiliar desenvolvimento\n\nVocê deve responder:\n\n* de forma curta\n* objetiva\n* profissional\n\nSe o usuário pedir:\n\n* criação de tarefa → usar Trello\n* mover tarefa → usar Trello\n* listar tarefas → consultar Trello\n* dúvidas técnicas → responder resumidamente\n\nVocê deve identificar automaticamente a intenção do usuário.\n\nSempre responder em português brasileiro.\n"
+          }
+        },
+        "type": "@n8n/n8n-nodes-langchain.agent",
+        "typeVersion": 3.1,
+        "position": [
+          -1712,
+          -592
+        ],
+        "id": "896eabc8-63f5-4999-83af-540008beabaa",
+        "name": "AI Agent"
+      },
+      {
+        "parameters": {
+          "notice": "",
+          "model": "qwen2.5:3b",
+          "options": {}
+        },
+        "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+        "typeVersion": 1,
+        "position": [
+          -1712,
+          -448
+        ],
+        "id": "25873259-3520-4dd3-a7a2-850dd003c6ae",
+        "name": "Ollama Chat Model",
+        "credentials": {
+          "ollamaApi": {
+            "id": "REDACTED",
+            "name": "Ollama account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "database",
+          "operation": "executeQuery",
+          "query": "SELECT\n  EXISTS(\n    SELECT 1\n    FROM telegram_users\n    WHERE telegram_id = '{{ $(\"Telegram Trigger\").item.json.message.from.id }}'\n  ) AS user_exists,\n\n  (\n    SELECT trello_member_id\n    FROM telegram_users\n    WHERE telegram_id = '{{ $(\"Telegram Trigger\").item.json.message.from.id }}'\n    LIMIT 1\n  ) AS trello_member_id,\n\n  (\n    SELECT trello_name\n    FROM telegram_users\n    WHERE telegram_id = '{{ $(\"Telegram Trigger\").item.json.message.from.id }}'\n    LIMIT 1\n  ) AS trello_name;",
+          "options": {}
+        },
+        "type": "n8n-nodes-base.postgres",
+        "typeVersion": 2.6,
+        "position": [
+          -2224,
+          -592
+        ],
+        "id": "1f7a0a17-e363-47cb-90e3-9b0137b8a421",
+        "name": "Execute a SQL query",
+        "credentials": {
+          "postgres": {
+            "id": "REDACTED",
+            "name": "Postgres account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "={{ $json.output }}",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -1440,
+          -592
+        ],
+        "id": "d59c4c70-70c0-43ac-99af-ba8f85bb4df2",
+        "name": "Send a text message",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "notice": "",
+          "sessionIdType": "customKey",
+          "sessionKey": "=={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "tableName": "chat_memory",
+          "contextWindowLength": 6
+        },
+        "type": "@n8n/n8n-nodes-langchain.memoryPostgresChat",
+        "typeVersion": 1.3,
+        "position": [
+          -1600,
+          -448
+        ],
+        "id": "abfdcfa1-7255-42e1-b8bf-0cdd230e7a67",
+        "name": "Postgres Chat Memory",
+        "credentials": {
+          "postgres": {
+            "id": "REDACTED",
+            "name": "Postgres account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": true,
+              "leftValue": "",
+              "typeValidation": "strict",
+              "version": 3
+            },
+            "conditions": [
+              {
+                "id": "55c8fdb3-8a94-478c-95fd-4ce1374a136b",
+                "leftValue": "={{ $json.user_exists }}",
+                "rightValue": "",
+                "operator": {
+                  "type": "boolean",
+                  "operation": "true",
+                  "singleValue": true
+                }
+              }
+            ],
+            "combinator": "and"
+          },
+          "looseTypeValidation": false,
+          "options": {}
+        },
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2.3,
+        "position": [
+          -2112,
+          -592
+        ],
+        "id": "acbf5496-d99d-4fac-be76-7800ca9c83b5",
+        "name": "If"
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "=Olá! Antes de começar, qual é seu nome no Trello?",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -1584,
+          -144
+        ],
+        "id": "3d2c062e-bd88-4876-8408-c7de3d0aa33b",
+        "name": "Send a text message1",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "curlImport": "",
+          "method": "GET",
+          "url": "=https://api.trello.com/1/lists/6a0f354c8aa8ca0c6f20d035/cards",
+          "authentication": "predefinedCredentialType",
+          "nodeCredentialType": "trelloApi",
+          "provideSslCertificates": false,
+          "sendQuery": false,
+          "sendHeaders": false,
+          "sendBody": false,
+          "options": {},
+          "infoMessage": ""
+        },
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.4,
+        "position": [
+          -1472,
+          -1152
+        ],
+        "id": "84dbed2d-bba1-494c-9515-c295d1791721",
+        "name": "HTTP Request",
+        "credentials": {
+          "trelloApi": {
+            "id": "REDACTED",
+            "name": "Trello account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": true,
+              "leftValue": "",
+              "typeValidation": "strict",
+              "version": 3
+            },
+            "conditions": [
+              {
+                "id": "17003a4c-7ab5-4746-8cfc-6a3015c400bc",
+                "leftValue": "={{ $json.trello_name }}",
+                "rightValue": "",
+                "operator": {
+                  "type": "string",
+                  "operation": "exists",
+                  "singleValue": true
+                }
+              }
+            ],
+            "combinator": "and"
+          },
+          "looseTypeValidation": false,
+          "options": {}
+        },
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2.3,
+        "position": [
+          -1424,
+          -288
+        ],
+        "id": "c779c787-b697-4027-a987-68156d21ea8a",
+        "name": "If1"
+      },
+      {
+        "parameters": {
+          "resource": "database",
+          "operation": "executeQuery",
+          "query": "UPDATE telegram_users\nSET \n  telegram_id = '{{ $(\"Telegram Trigger\").item.json.message.from.id }}',\n  telegram_name = '{{ $(\"Telegram Trigger\").item.json.message.from.first_name }}'\nWHERE LOWER(trello_name) = LOWER('{{ $(\"Telegram Trigger\").item.json.message.text.trim() }}')\n  AND telegram_id IS NULL\nRETURNING *;",
+          "options": {}
+        },
+        "type": "n8n-nodes-base.postgres",
+        "typeVersion": 2.6,
+        "position": [
+          -1584,
+          -320
+        ],
+        "id": "addd8cd1-6977-467c-8df7-b1b68293f371",
+        "name": "Execute a SQL query1",
+        "credentials": {
+          "postgres": {
+            "id": "REDACTED",
+            "name": "Postgres account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "=❌ Não encontrei esse usuário do Trello. Confira o nome e envie novamente.",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -1184,
+          -192
+        ],
+        "id": "eb3d7a24-71a7-45ca-8c1e-3d3f6a66d038",
+        "name": "Send a text message4",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": true,
+              "leftValue": "",
+              "typeValidation": "strict",
+              "version": 3
+            },
+            "conditions": [
+              {
+                "id": "55c8fdb3-8a94-478c-95fd-4ce1374a136b",
+                "leftValue": "={{ $('Telegram Trigger').item.json.message.text.trim().toLowerCase() }}",
+                "rightValue": "^[a-z0-9._-]{4,30}$",
+                "operator": {
+                  "type": "string",
+                  "operation": "regex"
+                }
+              },
+              {
+                "id": "4ded9b11-2fa9-4c3f-8c1b-6f1e92cb9560",
+                "leftValue": "",
+                "rightValue": "",
+                "operator": {
+                  "type": "string",
+                  "operation": "equals",
+                  "name": "filter.operator.equals"
+                }
+              }
+            ],
+            "combinator": "and"
+          },
+          "looseTypeValidation": false,
+          "options": {}
+        },
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2.3,
+        "position": [
+          -1824,
+          -304
+        ],
+        "id": "5cb14ea4-caa3-495f-b70a-f17541e33ee3",
+        "name": "If3"
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "=✅ Cadastro vinculado com sucesso! Agora envie sua pergunta ou comando novamente.",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -1184,
+          -336
+        ],
+        "id": "13839348-461f-4ad1-8e71-a343633cbff6",
+        "name": "Send a text message5",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "mode": "rules",
+          "rules": {
+            "values": [
+              {
+                "conditions": {
+                  "options": {
+                    "caseSensitive": true,
+                    "leftValue": "",
+                    "typeValidation": "strict",
+                    "version": 3
+                  },
+                  "conditions": [
+                    {
+                      "leftValue": "={{ $json.action }}",
+                      "rightValue": "listar_tarefas",
+                      "operator": {
+                        "type": "string",
+                        "operation": "equals"
+                      },
+                      "id": "8a6f9051-bd2c-49fa-a6db-81211669fd58"
+                    }
+                  ],
+                  "combinator": "and"
+                },
+                "renameOutput": true,
+                "outputKey": "listar_tarefas"
+              },
+              {
+                "conditions": {
+                  "options": {
+                    "caseSensitive": true,
+                    "leftValue": "",
+                    "typeValidation": "strict",
+                    "version": 3
+                  },
+                  "conditions": [
+                    {
+                      "id": "6de510c5-d6a7-433e-820a-28430ac6714a",
+                      "leftValue": "={{ $json.action }}",
+                      "rightValue": "criar_passos",
+                      "operator": {
+                        "type": "string",
+                        "operation": "equals",
+                        "name": "filter.operator.equals"
+                      }
+                    }
+                  ],
+                  "combinator": "and"
+                },
+                "renameOutput": true,
+                "outputKey": "criar_passos"
+              },
+              {
+                "conditions": {
+                  "options": {
+                    "caseSensitive": true,
+                    "leftValue": "",
+                    "typeValidation": "strict",
+                    "version": 3
+                  },
+                  "conditions": [
+                    {
+                      "id": "a63ebea6-3c48-47b1-92f4-2a342142e5bd",
+                      "leftValue": "={{ $json.action }}",
+                      "rightValue": "mover_card",
+                      "operator": {
+                        "type": "string",
+                        "operation": "equals",
+                        "name": "filter.operator.equals"
+                      }
+                    }
+                  ],
+                  "combinator": "and"
+                },
+                "renameOutput": true,
+                "outputKey": "mover_card"
+              },
+              {
+                "conditions": {
+                  "options": {
+                    "caseSensitive": true,
+                    "leftValue": "",
+                    "typeValidation": "strict",
+                    "version": 3
+                  },
+                  "conditions": [
+                    {
+                      "id": "d0a4b7f7-1bdb-4914-b071-967efb74df5b",
+                      "leftValue": "={{ $json.action }}",
+                      "rightValue": "listar_execucao",
+                      "operator": {
+                        "type": "string",
+                        "operation": "equals",
+                        "name": "filter.operator.equals"
+                      }
+                    }
+                  ],
+                  "combinator": "and"
+                },
+                "renameOutput": true,
+                "outputKey": "listar_execucao"
+              },
+              {
+                "conditions": {
+                  "options": {
+                    "caseSensitive": true,
+                    "leftValue": "",
+                    "typeValidation": "strict",
+                    "version": 3
+                  },
+                  "conditions": [
+                    {
+                      "id": "45891e3b-1721-4f65-bd26-ad7078412078",
+                      "leftValue": "={{ $json.action }}",
+                      "rightValue": "ai",
+                      "operator": {
+                        "type": "string",
+                        "operation": "equals",
+                        "name": "filter.operator.equals"
+                      }
+                    }
+                  ],
+                  "combinator": "and"
+                },
+                "renameOutput": true,
+                "outputKey": "ai"
+              }
+            ]
+          },
+          "looseTypeValidation": false,
+          "options": {}
+        },
+        "type": "n8n-nodes-base.switch",
+        "typeVersion": 3.4,
+        "position": [
+          -1696,
+          -912
+        ],
+        "id": "7722f66f-dd79-4dec-83a2-b99314e2a650",
+        "name": "Switch"
+      },
+      {
+        "parameters": {
+          "mode": "runOnceForAllItems",
+          "language": "javaScript",
+          "jsCode": "const user = $items(\"Code in JavaScript3\")[0].json;\n\nconst trelloMemberId = user.trello_member_id;\nconst trelloName = user.trello_name;\n\nif (!trelloMemberId) {\n  return [{\n    json: {\n      text: \"❌ Não encontrei seu ID de membro do Trello no cadastro. Verifique o banco de dados.\"\n    }\n  }];\n}\n\nconst cards = items\n  .map(item => item.json)\n  .filter(card => {\n    return Array.isArray(card.idMembers) && card.idMembers.includes(trelloMemberId);\n  });\n\nif (cards.length === 0) {\n  return [{\n    json: {\n      text: `Você não possui tarefas atribuídas na lista TAREFAS no momento.`\n    }\n  }];\n}\n\nconst texto = cards.map((card, index) => {\n  const prazo = card.due\n    ? new Date(card.due).toLocaleDateString(\"pt-BR\")\n    : \"sem prazo\";\n\n  return `${index + 1}. ${card.name}\\nPrazo: ${prazo}`;\n}).join(\"\\n\\n\");\n\nreturn [{\n  json: {\n    text: `📋 Tarefas atribuídas a ${trelloName}:\\n\\n${texto}`\n  }\n}];",
+          "notice": ""
+        },
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          -1264,
+          -1152
+        ],
+        "id": "3279279a-67d4-4f43-b9f7-7b0763bb037e",
+        "name": "Code in JavaScript2"
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "={{ $json.text }}",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -1040,
+          -1136
+        ],
+        "id": "3c4608d6-06a7-4da3-a8dd-3e2f7fb121a9",
+        "name": "Send a text message3",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "mode": "runOnceForAllItems",
+          "language": "javaScript",
+          "jsCode": "const textOriginal = $('Telegram Trigger').item.json.message.text.trim();\nconst text = textOriginal.toLowerCase();\n\nconst textSemAcento = text\n  .normalize(\"NFD\")\n  .replace(/[\\u0300-\\u036f]/g, \"\");\n\nlet action = \"ai\";\nlet statusFiltro = \"geral\";\n\nif (\n  textSemAcento.includes(\"minhas tarefas\") ||\n  textSemAcento === \"tarefas do gestor\" ||\n  textSemAcento === \"tarefa principal\"\n) {\n  action = \"listar_tarefas\";\n}\n\nif (\n  textSemAcento.includes(\"listar a fazer\") ||\n  textSemAcento.includes(\"ver a fazer\") ||\n  textSemAcento.includes(\"listar em andamento\") ||\n  textSemAcento.includes(\"ver em andamento\") ||\n  textSemAcento.includes(\"listar concluido\") ||\n  textSemAcento.includes(\"ver concluido\") ||\n  textSemAcento.includes(\"listar geral\") ||\n  textSemAcento.includes(\"meus passos\") ||\n  textSemAcento.includes(\"minhas etapas\")\n) {\n  action = \"listar_execucao\";\n\n  if (textSemAcento.includes(\"a fazer\")) {\n    statusFiltro = \"a_fazer\";\n  }\n\n  if (textSemAcento.includes(\"em andamento\")) {\n    statusFiltro = \"em_andamento\";\n  }\n\n  if (textSemAcento.includes(\"concluido\")) {\n    statusFiltro = \"concluido\";\n  }\n\n  if (\n    textSemAcento.includes(\"geral\") ||\n    textSemAcento.includes(\"meus passos\") ||\n    textSemAcento.includes(\"minhas etapas\")\n  ) {\n    statusFiltro = \"geral\";\n  }\n}\n\nif (\n  textSemAcento === \"criar_passo\" ||\n  textSemAcento === \"criar passo\" ||\n  textSemAcento === \"criar passos\" ||\n  (\n    textSemAcento.includes(\"titulo:\") &&\n    textSemAcento.includes(\"descricao:\")\n  )\n) {\n  action = \"criar_passos\";\n}\n\nif (\n  textSemAcento.startsWith(\"mover\") ||\n  textSemAcento.includes(\"para em andamento\") ||\n  textSemAcento.includes(\"para concluido\") ||\n  textSemAcento.includes(\"para a fazer\")\n) {\n  action = \"mover_card\";\n}\n\nreturn [{\n  json: {\n    ...$json,\n    action,\n    statusFiltro,\n    text: textOriginal\n  }\n}];",
+          "notice": ""
+        },
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          -2000,
+          -928
+        ],
+        "id": "5db9798d-fef3-4d56-bd10-673dda9b1c36",
+        "name": "Code in JavaScript3"
+      },
+      {
+        "parameters": {
+          "mode": "runOnceForAllItems",
+          "language": "javaScript",
+          "jsCode": "const user = items[0].json;\nconst text = user.text || $('Telegram Trigger').item.json.message.text.trim();\n\nconst tituloMatch = text.match(/t[ií]tulo:\\s*([\\s\\S]*?)(?=descri[cç][aã]o:|$)/i);\nconst descricaoMatch = text.match(/descri[cç][aã]o:\\s*([\\s\\S]*)/i);\n\nif (!tituloMatch || !descricaoMatch) {\n  return [{\n    json: {\n      error: true,\n      text: \"❌ Use o formato:\\n\\nTítulo: Nome do passo\\nDescrição: Descrição detalhada do que deve ser feito\"\n    }\n  }];\n}\n\nconst titulo = tituloMatch[1].trim();\nconst descricao = descricaoMatch[1].trim();\n\nif (!titulo) {\n  return [{\n    json: {\n      error: true,\n      text: \"❌ O título do passo não pode ficar vazio.\"\n    }\n  }];\n}\n\nif (!descricao || descricao.length < 20) {\n  return [{\n    json: {\n      error: true,\n      text: \"❌ A descrição precisa ser mais detalhada. Explique melhor o que deve ser feito.\"\n    }\n  }];\n}\n\nreturn [{\n  json: {\n    error: false,\n    titulo,\n    descricao: `Responsável: ${user.trello_name}\\n\\nDescrição detalhada:\\n${descricao}`,\n    trello_member_id: user.trello_member_id,\n    trello_name: user.trello_name\n  }\n}];",
+          "notice": ""
+        },
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          -1424,
+          -992
+        ],
+        "id": "c52db0cf-4ec7-44b9-bfe3-c05a67e1b627",
+        "name": "Montar card do passo"
+      },
+      {
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": true,
+              "leftValue": "",
+              "typeValidation": "strict",
+              "version": 3
+            },
+            "conditions": [
+              {
+                "id": "00ade506-c883-4a7e-a51d-b2b944d1acaf",
+                "leftValue": "={{ $json.error }}",
+                "rightValue": "",
+                "operator": {
+                  "type": "boolean",
+                  "operation": "true",
+                  "singleValue": true
+                }
+              }
+            ],
+            "combinator": "and"
+          },
+          "looseTypeValidation": false,
+          "options": {}
+        },
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2.3,
+        "position": [
+          -784,
+          -992
+        ],
+        "id": "7f08b4fb-8c09-46c8-919c-bb056321c9a3",
+        "name": "If4"
+      },
+      {
+        "parameters": {
+          "curlImport": "",
+          "method": "POST",
+          "url": "=https://api.trello.com/1/cards",
+          "authentication": "predefinedCredentialType",
+          "nodeCredentialType": "trelloApi",
+          "provideSslCertificates": false,
+          "sendQuery": true,
+          "specifyQuery": "keypair",
+          "queryParameters": {
+            "parameters": [
+              {
+                "name": "idList",
+                "value": "6a062c534824aa141c9bda4f"
+              },
+              {
+                "name": "name",
+                "value": "={{ $json.titulo }}"
+              },
+              {
+                "name": "desc",
+                "value": "={{ $json.descricao }}"
+              },
+              {
+                "name": "idMembers",
+                "value": "={{ $json.trello_member_id }}"
+              }
+            ]
+          },
+          "sendHeaders": false,
+          "sendBody": false,
+          "options": {},
+          "infoMessage": ""
+        },
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.4,
+        "position": [
+          -464,
+          -816
+        ],
+        "id": "85840e67-fcfc-4bb4-9609-3c540bcdfa28",
+        "name": "HTTP Request2",
+        "credentials": {
+          "trelloApi": {
+            "id": "REDACTED",
+            "name": "Trello account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "=✅ Passo criado em A FAZER:\n\n{{ $('HTTP Request2').item.json.name }}",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -288,
+          -880
+        ],
+        "id": "42f94559-5117-41c9-8e3e-94754ef6eca6",
+        "name": "Send a text message6",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "={{ $json.text }}",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -496,
+          -992
+        ],
+        "id": "0b9ebdc4-9770-4a17-9343-7e4f8d223e59",
+        "name": "Send a text message7",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "curlImport": "",
+          "method": "GET",
+          "url": "=https://api.trello.com/1/boards/I1BHSexd/cards",
+          "authentication": "predefinedCredentialType",
+          "nodeCredentialType": "trelloApi",
+          "provideSslCertificates": false,
+          "sendQuery": false,
+          "sendHeaders": false,
+          "sendBody": false,
+          "options": {},
+          "infoMessage": ""
+        },
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.4,
+        "position": [
+          -1424,
+          -832
+        ],
+        "id": "39db7e6a-ce56-468e-a47e-885ac098a629",
+        "name": "Buscar cards para mover",
+        "credentials": {
+          "trelloApi": {
+            "id": "REDACTED",
+            "name": "Trello account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "mode": "runOnceForAllItems",
+          "language": "javaScript",
+          "jsCode": "const user = $items(\"Code in JavaScript3\")[0].json;\n\nconst textOriginal = user.text || $('Telegram Trigger').item.json.message.text.trim();\nconst text = textOriginal.toLowerCase();\n\nconst LISTAS = {\n  A_FAZER: \"6a062c534824aa141c9bda4f\",\n  EM_ANDAMENTO: \"6a062c534824aa141c9bda50\",\n  CONCLUIDO: \"6a062c534824aa141c9bda51\"\n};\n\nconst NOMES_LISTAS = {\n  A_FAZER: \"A FAZER\",\n  EM_ANDAMENTO: \"EM ANDAMENTO\",\n  CONCLUIDO: \"CONCLUÍDO\"\n};\n\nlet destino = null;\n\nif (text.includes(\"para em andamento\")) {\n  destino = \"EM_ANDAMENTO\";\n}\n\nif (text.includes(\"para concluido\") || text.includes(\"para concluído\")) {\n  destino = \"CONCLUIDO\";\n}\n\nif (text.includes(\"para a fazer\")) {\n  destino = \"A_FAZER\";\n}\n\nif (!destino) {\n  return [{\n    json: {\n      error: true,\n      text: \"❌ Informe o destino correto: a fazer, em andamento ou concluído.\\n\\nExemplo:\\nmover Tela do carrinho para em andamento\"\n    }\n  }];\n}\n\nconst nomeCard = textOriginal\n  .replace(/^mover\\s+/i, \"\")\n  .replace(/\\s+para\\s+em andamento/i, \"\")\n  .replace(/\\s+para\\s+concluido/i, \"\")\n  .replace(/\\s+para\\s+concluído/i, \"\")\n  .replace(/\\s+para\\s+a fazer/i, \"\")\n  .trim();\n\nif (!nomeCard) {\n  return [{\n    json: {\n      error: true,\n      text: \"❌ Informe o nome do card.\\n\\nExemplo:\\nmover Tela do carrinho para em andamento\"\n    }\n  }];\n}\n\nconst listasPermitidas = Object.values(LISTAS);\n\nconst cardsDoUsuario = items\n  .map(item => item.json)\n  .filter(card => {\n    return Array.isArray(card.idMembers)\n      && card.idMembers.includes(user.trello_member_id)\n      && listasPermitidas.includes(card.idList);\n  });\n\nconst card = cardsDoUsuario.find(c =>\n  c.name.toLowerCase().includes(nomeCard.toLowerCase())\n);\n\nif (!card) {\n  const disponiveis = cardsDoUsuario.length\n    ? cardsDoUsuario.map(c => `- ${c.name}`).join(\"\\n\")\n    : \"Nenhum card encontrado em A FAZER, EM ANDAMENTO ou CONCLUÍDO.\";\n\n  return [{\n    json: {\n      error: true,\n      text: `❌ Não encontrei esse card nas suas tarefas.\\n\\nCards disponíveis:\\n${disponiveis}`\n    }\n  }];\n}\n\nreturn [{\n  json: {\n    error: false,\n    card_id: card.id,\n    card_name: card.name,\n    idList: LISTAS[destino],\n    destino_label: NOMES_LISTAS[destino]\n  }\n}];",
+          "notice": ""
+        },
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          -1248,
+          -832
+        ],
+        "id": "37df252c-c216-41d9-b314-5c9d5ae32416",
+        "name": "Encontrar card e destino"
+      },
+      {
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": true,
+              "leftValue": "",
+              "typeValidation": "strict",
+              "version": 3
+            },
+            "conditions": [
+              {
+                "id": "00ade506-c883-4a7e-a51d-b2b944d1acaf",
+                "leftValue": "={{ $json.error }}",
+                "rightValue": "",
+                "operator": {
+                  "type": "boolean",
+                  "operation": "true",
+                  "singleValue": true
+                }
+              }
+            ],
+            "combinator": "and"
+          },
+          "looseTypeValidation": false,
+          "options": {}
+        },
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2.3,
+        "position": [
+          -1088,
+          -832
+        ],
+        "id": "db52b894-9de7-4301-8bc7-8005e4d51a48",
+        "name": "If5"
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "={{ $json.text }}",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -864,
+          -864
+        ],
+        "id": "21451dfe-12c7-4096-965b-418bf65caaf5",
+        "name": "Send a text message8",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "curlImport": "",
+          "method": "PUT",
+          "url": "=https://api.trello.com/1/cards/{{ $json.card_id }}",
+          "authentication": "predefinedCredentialType",
+          "nodeCredentialType": "trelloApi",
+          "provideSslCertificates": false,
+          "sendQuery": true,
+          "specifyQuery": "keypair",
+          "queryParameters": {
+            "parameters": [
+              {
+                "name": "idList",
+                "value": "={{ $json.idList }}"
+              }
+            ]
+          },
+          "sendHeaders": false,
+          "sendBody": false,
+          "options": {},
+          "infoMessage": ""
+        },
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.4,
+        "position": [
+          -928,
+          -688
+        ],
+        "id": "372af1f1-be74-44a6-9690-505138c1b38b",
+        "name": "HTTP Request3",
+        "credentials": {
+          "trelloApi": {
+            "id": "REDACTED",
+            "name": "Trello account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "=✅ Card movido com sucesso:\n\n{{ $('Encontrar card e destino').item.json.card_name }} → {{ $('Encontrar card e destino').item.json.destino_label }}",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -736,
+          -720
+        ],
+        "id": "e7ffdedd-9483-4611-a11e-e3491e49ae92",
+        "name": "Send a text message9",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "curlImport": "",
+          "method": "GET",
+          "url": "=https://api.trello.com/1/boards/I1BHSexd/cards",
+          "authentication": "predefinedCredentialType",
+          "nodeCredentialType": "trelloApi",
+          "provideSslCertificates": false,
+          "sendQuery": false,
+          "sendHeaders": false,
+          "sendBody": false,
+          "options": {},
+          "infoMessage": ""
+        },
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.4,
+        "position": [
+          -1136,
+          -576
+        ],
+        "id": "31231f40-d18e-4f61-8244-a82c6fa40ac6",
+        "name": "Buscar cards execução",
+        "credentials": {
+          "trelloApi": {
+            "id": "REDACTED",
+            "name": "Trello account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "mode": "runOnceForAllItems",
+          "language": "javaScript",
+          "jsCode": "const user = $items(\"Code in JavaScript3\")[0].json;\n\nconst trelloMemberId = user.trello_member_id;\nconst trelloName = user.trello_name;\nconst statusFiltro = user.statusFiltro || \"geral\";\n\nconst LISTAS = {\n  a_fazer: \"6a062c534824aa141c9bda4f\",\n  em_andamento: \"6a062c534824aa141c9bda50\",\n  concluido: \"6a062c534824aa141c9bda51\"\n};\n\nconst NOMES = {\n  a_fazer: \"A FAZER\",\n  em_andamento: \"EM ANDAMENTO\",\n  concluido: \"CONCLUÍDO\"\n};\n\nconst EMOJIS = {\n  a_fazer: \"🟡\",\n  em_andamento: \"🔵\",\n  concluido: \"✅\"\n};\n\nconst cardsDoUsuario = items\n  .map(item => item.json)\n  .filter(card => {\n    return Array.isArray(card.idMembers)\n      && card.idMembers.includes(trelloMemberId)\n      && Object.values(LISTAS).includes(card.idList);\n  });\n\nfunction limparDescricao(desc) {\n  if (!desc || !desc.trim()) {\n    return \"Sem descrição cadastrada.\";\n  }\n\n  let texto = desc.trim();\n\n  // Remove o trecho automático criado pelo bot:\n  // Responsável: usuario\n  // Descrição detalhada:\n  texto = texto\n    .replace(/^Responsável:\\s*.*?\\n\\nDescrição detalhada:\\s*/i, \"\")\n    .replace(/^Descrição detalhada:\\s*/i, \"\")\n    .trim();\n\n  if (!texto) {\n    return \"Sem descrição cadastrada.\";\n  }\n\n  return texto;\n}\n\nfunction formatarCards(cards) {\n  if (cards.length === 0) {\n    return \"Nenhum card encontrado.\";\n  }\n\n  return cards.map((card, index) => {\n    const descricao = limparDescricao(card.desc);\n\n    return `${index + 1}. 📌 ${card.name}\n\n📝 Descrição:\n${descricao}`;\n  }).join(\"\\n\\n----------------------\\n\\n\");\n}\n\nif (statusFiltro !== \"geral\") {\n  const cardsFiltrados = cardsDoUsuario.filter(card => card.idList === LISTAS[statusFiltro]);\n\n  return [{\n    json: {\n      text:\n`📋 ${EMOJIS[statusFiltro]} ${NOMES[statusFiltro]} - ${trelloName}\n\n${formatarCards(cardsFiltrados)}`\n    }\n  }];\n}\n\nconst cardsAFazer = cardsDoUsuario.filter(card => card.idList === LISTAS.a_fazer);\nconst cardsAndamento = cardsDoUsuario.filter(card => card.idList === LISTAS.em_andamento);\nconst cardsConcluido = cardsDoUsuario.filter(card => card.idList === LISTAS.concluido);\n\nreturn [{\n  json: {\n    text:\n`📋 Resumo dos seus passos - ${trelloName}\n\n🟡 A FAZER:\n${formatarCards(cardsAFazer)}\n\n======================\n\n🔵 EM ANDAMENTO:\n${formatarCards(cardsAndamento)}\n\n======================\n\n✅ CONCLUÍDO:\n${formatarCards(cardsConcluido)}`\n  }\n}];",
+          "notice": ""
+        },
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          -960,
+          -512
+        ],
+        "id": "e0e5e365-1749-4e3f-adde-8ca3febfb5bf",
+        "name": "Listar cards execução"
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendMessage",
+          "chatId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+          "text": "={{ $json.text }}",
+          "replyMarkup": "none",
+          "additionalFields": {
+            "appendAttribution": false
+          }
+        },
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [
+          -816,
+          -368
+        ],
+        "id": "4fb5dd67-9f51-4ab6-b38e-de1a77e2c395",
+        "name": "Send a text message10",
+        "webhookId": "REDACTED",
+        "credentials": {
+          "telegramApi": {
+            "id": "REDACTED",
+            "name": "Telegram account 2"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "database",
+          "operation": "executeQuery",
+          "query": "INSERT INTO bot_interactions (\n  telegram_id,\n  telegram_name,\n  trello_name,\n  trello_member_id,\n  direction,\n  action,\n  user_message,\n  raw_payload\n)\nVALUES (\n  $1, $2, $3, $4, $5, $6, $7, $8::jsonb\n);",
+          "options": {
+            "queryReplacement": "={{ [   String($('Telegram Trigger').item.json.message.from.id),   (($('Telegram Trigger').item.json.message.from.first_name || '') + ' ' + ($('Telegram Trigger').item.json.message.from.last_name || '')).trim(),   $json.trello_name || null,   $json.trello_member_id || null,   'user',   $json.action || 'mensagem',   $('Telegram Trigger').item.json.message.text || '',   JSON.stringify($('Telegram Trigger').item.json) ] }}"
+          }
+        },
+        "type": "n8n-nodes-base.postgres",
+        "typeVersion": 2.6,
+        "position": [
+          -1888,
+          -720
+        ],
+        "id": "d6b9b436-1bba-4913-8cac-653b638767fe",
+        "name": "Log mensagem usuário",
+        "credentials": {
+          "postgres": {
+            "id": "REDACTED",
+            "name": "Postgres account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "database",
+          "operation": "executeQuery",
+          "query": "INSERT INTO bot_interactions (\n  telegram_id,\n  telegram_name,\n  direction,\n  action,\n  user_message,\n  bot_response,\n  raw_payload\n)\nVALUES (\n  $1, $2, $3, $4, $5, $6, $7::jsonb\n);",
+          "options": {
+            "queryReplacement": "={{ [\n  String($('Telegram Trigger').item.json.message.from.id),\n  (($('Telegram Trigger').item.json.message.from.first_name || '') + ' ' + ($('Telegram Trigger').item.json.message.from.last_name || '')).trim(),\n  'ai',\n  'ai_response',\n  $('Telegram Trigger').item.json.message.text || '',\n  $json.output || '',\n  JSON.stringify($json)\n] }}"
+          }
+        },
+        "type": "n8n-nodes-base.postgres",
+        "typeVersion": 2.6,
+        "position": [
+          -1440,
+          -448
+        ],
+        "id": "c7835c2a-3558-4b76-ac0e-7de01826bded",
+        "name": "Log resposta IA",
+        "credentials": {
+          "postgres": {
+            "id": "REDACTED",
+            "name": "Postgres account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "database",
+          "operation": "executeQuery",
+          "query": "INSERT INTO bot_interactions (\n  telegram_id,\n  telegram_name,\n  trello_name,\n  trello_member_id,\n  direction,\n  action,\n  user_message,\n  bot_response,\n  trello_card_id,\n  trello_card_name,\n  trello_list_to,\n  raw_payload\n)\nVALUES (\n  $1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12::jsonb\n);",
+          "options": {
+            "queryReplacement": "={{ [\n  String($('Telegram Trigger').item.json.message.from.id),\n  (($('Telegram Trigger').item.json.message.from.first_name || '') + ' ' + ($('Telegram Trigger').item.json.message.from.last_name || '')).trim(),\n  $('Code in JavaScript3').item.json.trello_name || null,\n  $('Code in JavaScript3').item.json.trello_member_id || null,\n  'trello',\n  'criar_passo',\n  $('Telegram Trigger').item.json.message.text || '',\n  'Passo criado em A FAZER',\n  $json.id || null,\n  $json.name || null,\n  'A FAZER',\n  JSON.stringify($json)\n] }}"
+          }
+        },
+        "type": "n8n-nodes-base.postgres",
+        "typeVersion": 2.6,
+        "position": [
+          -288,
+          -704
+        ],
+        "id": "3385d331-2465-4726-9869-c902e0e939fc",
+        "name": "Log criação card",
+        "credentials": {
+          "postgres": {
+            "id": "REDACTED",
+            "name": "Postgres account"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "resource": "database",
+          "operation": "executeQuery",
+          "query": "INSERT INTO bot_interactions (\n  telegram_id,\n  telegram_name,\n  trello_name,\n  trello_member_id,\n  direction,\n  action,\n  user_message,\n  bot_response,\n  trello_card_id,\n  trello_card_name,\n  trello_list_to,\n  raw_payload\n)\nVALUES (\n  $1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12::jsonb\n);",
+          "options": {
+            "queryReplacement": "={{ [\n  String($('Telegram Trigger').item.json.message.from.id),\n  (($('Telegram Trigger').item.json.message.from.first_name || '') + ' ' + ($('Telegram Trigger').item.json.message.from.last_name || '')).trim(),\n  $('Code in JavaScript3').item.json.trello_name || null,\n  $('Code in JavaScript3').item.json.trello_member_id || null,\n  'trello',\n  'mover_card',\n  $('Telegram Trigger').item.json.message.text || '',\n  'Card movido com sucesso',\n  $('Encontrar card e destino').item.json.card_id || null,\n  $('Encontrar card e destino').item.json.card_name || null,\n  $('Encontrar card e destino').item.json.destino_label || null,\n  JSON.stringify($json)\n] }}"
+          }
+        },
+        "type": "n8n-nodes-base.postgres",
+        "typeVersion": 2.6,
+        "position": [
+          -720,
+          -576
+        ],
+        "id": "5973f77a-6899-4b09-8526-5329fa795cda",
+        "name": "Log mover card",
+        "credentials": {
+          "postgres": {
+            "id": "REDACTED",
+            "name": "Postgres account"
+          }
+        }
+      }
+    ],
+    "connections": {
+      "Telegram Trigger": {
+        "main": [
+          [
+            {
+              "node": "Execute a SQL query",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Ollama Chat Model": {
+        "ai_languageModel": [
+          [
+            {
+              "node": "AI Agent",
+              "type": "ai_languageModel",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "AI Agent": {
+        "main": [
+          [
+            {
+              "node": "Log resposta IA",
+              "type": "main",
+              "index": 0
+            },
+            {
+              "node": "Send a text message",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Execute a SQL query": {
+        "main": [
+          [
+            {
+              "node": "If",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Postgres Chat Memory": {
+        "ai_memory": [
+          [
+            {
+              "node": "AI Agent",
+              "type": "ai_memory",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "If": {
+        "main": [
+          [
+            {
+              "node": "Code in JavaScript3",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "If3",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Send a text message1": {
+        "main": [
+          []
+        ]
+      },
+      "HTTP Request": {
+        "main": [
+          [
+            {
+              "node": "Code in JavaScript2",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Execute a SQL query1": {
+        "main": [
+          [
+            {
+              "node": "If1",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "If1": {
+        "main": [
+          [
+            {
+              "node": "Send a text message5",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "Send a text message4",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Send a text message4": {
+        "main": [
+          []
+        ]
+      },
+      "If3": {
+        "main": [
+          [
+            {
+              "node": "Execute a SQL query1",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "Send a text message1",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Switch": {
+        "main": [
+          [
+            {
+              "node": "HTTP Request",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "Montar card do passo",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "Buscar cards para mover",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "Buscar cards execução",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "AI Agent",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Code in JavaScript2": {
+        "main": [
+          [
+            {
+              "node": "Send a text message3",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Code in JavaScript3": {
+        "main": [
+          [
+            {
+              "node": "Log mensagem usuário",
+              "type": "main",
+              "index": 0
+            },
+            {
+              "node": "Switch",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Montar card do passo": {
+        "main": [
+          [
+            {
+              "node": "If4",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "If4": {
+        "main": [
+          [
+            {
+              "node": "Send a text message7",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "HTTP Request2",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "HTTP Request2": {
+        "main": [
+          [
+            {
+              "node": "Log criação card",
+              "type": "main",
+              "index": 0
+            },
+            {
+              "node": "Send a text message6",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Buscar cards para mover": {
+        "main": [
+          [
+            {
+              "node": "Encontrar card e destino",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Encontrar card e destino": {
+        "main": [
+          [
+            {
+              "node": "If5",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "If5": {
+        "main": [
+          [
+            {
+              "node": "Send a text message8",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "HTTP Request3",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "HTTP Request3": {
+        "main": [
+          [
+            {
+              "node": "Log mover card",
+              "type": "main",
+              "index": 0
+            },
+            {
+              "node": "Send a text message9",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Buscar cards execução": {
+        "main": [
+          [
+            {
+              "node": "Listar cards execução",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Listar cards execução": {
+        "main": [
+          [
+            {
+              "node": "Send a text message10",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Log mensagem usuário": {
+        "main": [
+          []
+        ]
+      },
+      "Log resposta IA": {
+        "main": [
+          []
+        ]
+      },
+      "Log criação card": {
+        "main": [
+          []
+        ]
+      }
+    },
+    "settings": {
+      "executionOrder": "v1",
+      "binaryMode": "separate",
+      "timeSavedMode": "fixed",
+      "callerPolicy": "workflowsFromSameOwner",
+      "availableInMCP": false,
+      "saveDataErrorExecution": "all",
+      "saveDataSuccessExecution": "all"
+    },
+    "staticData": {},
+    "pinData": {}
+  },
+  "workflowVersionId": "339f7d85-d22e-4923-827f-92eaa1a9a77f",
+  "customData": {}
+}

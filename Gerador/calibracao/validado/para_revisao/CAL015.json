@@ -1,0 +1,366 @@
+{
+  "userId": "CAL015",
+  "dates": [
+    "2026-05-06",
+    "2026-05-14",
+    "2026-05-18",
+    "2026-05-25",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-09",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL015-0015",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-06T08:10:00",
+      "text": "Continuando a revisão dos tickets, observei que o cliente Martins tem duas demandas simultâneas: uma de cancelamento e outra de reembolso parcial."
+    },
+    {
+      "messageId": "CAL015-0016",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-06T09:09:00",
+      "text": "Para o cancelamento, já enviei a confirmação de encerramento, porém o cliente questionou a política de retenção de dados; preciso esclarecer esse ponto com detalhes."
+    },
+    {
+      "messageId": "CAL015-0017",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-06T09:49:00",
+      "text": "A sugestão anterior de encaminhar a demanda ao setor de compliance não resolveu a dúvida sobre a retenção de dados; poderia me indicar a base legal específica que devemos citar?"
+    },
+    {
+      "messageId": "CAL015-0018",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-06T10:13:00",
+      "text": "Quanto ao reembolso, o cliente aguarda o comprovante bancário; preciso saber se o sistema gera o documento automaticamente ou se devo emitir manualmente."
+    },
+    {
+      "messageId": "CAL015-0019",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-06T15:10:00",
+      "text": "Além disso, o cliente solicitou a atualização do número de telefone de contato; qual procedimento interno devo seguir para garantir a alteração sem impactar os registros de auditoria?"
+    },
+    {
+      "messageId": "CAL015-0020",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-06T16:20:00",
+      "text": "A equipe de marketing informou que há uma campanha de fidelização que pode ser aplicada ao cliente Martins; poderia confirmar se a elegibilidade está atendida?"
+    },
+    {
+      "messageId": "CAL015-0021",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-06T17:40:00",
+      "text": "Por fim, preciso agendar uma reunião de alinhamento com o gestor de contas para revisar o status desses dois tickets antes do fechamento da semana."
+    },
+    {
+      "messageId": "CAL015-0059",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-14T08:13:00",
+      "text": "Recebi a confirmação de que o cliente Lima não realizou mais tentativas de acesso; preciso encerrar a investigação e registrar a conclusão."
+    },
+    {
+      "messageId": "CAL015-0060",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-14T12:49:00",
+      "text": "O assistente retornou com detalhes extensos sobre a configuração de taxa de serviço para o cliente Souza; preciso apenas da informação do valor atual, poderia resumir?"
+    },
+    {
+      "messageId": "CAL015-0061",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-14T16:00:00",
+      "text": "A reunião de compliance foi realizada; preciso registrar as decisões tomadas, especialmente sobre a política de prova de endereço."
+    },
+    {
+      "messageId": "CAL015-0062",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-14T16:43:00",
+      "text": "Finalizei a atualização da planilha de limites de crédito e enviei ao gestor; aguardo aprovação final para fechar a demanda."
+    },
+    {
+      "messageId": "CAL015-0072",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-18T08:30:00",
+      "text": "Bom dia, assistente. Estou iniciando o acompanhamento das solicitações pendentes da nova API de pagamentos; preciso da lista de clientes que ainda não migraram para a versão beta, para priorizar os contatos hoje."
+    },
+    {
+      "messageId": "CAL015-0073",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-18T08:39:00",
+      "text": "Acabei de enviar a planilha solicitada, mas a sua última mensagem pede novamente o mesmo arquivo; já o anexei ao ticket anterior. Poderia confirmar se recebeu?"
+    },
+    {
+      "messageId": "CAL015-0074",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-18T12:41:00",
+      "text": "Entendo, obrigado pela confirmação. Agora, preciso que verifique se há alguma restrição de horário nos atendimentos da equipe de risco, pois a revisão da política interna deve ser alinhada com a disponibilidade deles."
+    },
+    {
+      "messageId": "CAL015-0075",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-18T14:15:00",
+      "text": "Com base nas restrições identificadas, gostaria de agendar uma reunião de 30 minutos com a equipe de risco para o próximo dia útil, preferencialmente pela manhã. Poderia reservar o horário?"
+    },
+    {
+      "messageId": "CAL015-0076",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-18T14:50:00",
+      "text": "Agradeço a reserva. Por fim, poderia gerar um resumo das interações com o cliente Silva na última semana, destacando casos ainda em aberto para que eu inclua no relatório diário."
+    },
+    {
+      "messageId": "CAL015-0105",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-25T08:21:00",
+      "text": "Bom dia, assistente. Preciso iniciar a verificação dos tickets pendentes da API de pagamentos que ainda estão em homologação, especialmente o caso 4521 que apresenta falha de timeout nas chamadas de teste."
+    },
+    {
+      "messageId": "CAL015-0106",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-25T08:53:00",
+      "text": "Notei que a resposta anterior não considerou a restrição de horário do cliente para o teste; poderia ajustar a consulta incluindo o intervalo das 14h às 16h?"
+    },
+    {
+      "messageId": "CAL015-0107",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-25T10:20:00",
+      "text": "Além disso, preciso do histórico de alterações do contrato de risco que será revisado na próxima semana, para confirmar se houve atualizações recentes que impactem os limites de transação."
+    },
+    {
+      "messageId": "CAL015-0108",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-25T10:30:00",
+      "text": "Aproveitando, poderia gerar um relatório resumido dos incidentes de segurança abertos desde a última sexta, destacando aqueles que ainda não têm registro de resposta?"
+    },
+    {
+      "messageId": "CAL015-0109",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-25T12:00:00",
+      "text": "Recebi um e‑mail de um cliente solicitando a confirmação da data de implantação da nova funcionalidade de pagamento; preciso confirmar a agenda que está alinhada com a equipe de desenvolvimento."
+    },
+    {
+      "messageId": "CAL015-0110",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-25T15:11:00",
+      "text": "Também gostaria de saber se há alguma dependência pendente entre a API de pagamentos e o módulo de autenticação que possa atrasar a entrega."
+    },
+    {
+      "messageId": "CAL015-0111",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-25T15:22:00",
+      "text": "No fim do dia, preciso consolidar os feedbacks das sessões de teste para enviar ao gestor de produto; poderia preparar um esboço de apresentação com os pontos críticos?"
+    },
+    {
+      "messageId": "CAL015-0112",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-25T15:36:00",
+      "text": "Confirmando, a política interna de risco foi reclassificada para início na próxima semana; poderia me lembrar de agendar a reunião de alinhamento para a segunda-feira, 2026-06-03?"
+    },
+    {
+      "messageId": "CAL015-0113",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-05-25T17:39:00",
+      "text": "Por fim, preciso atualizar o status no sistema de gerenciamento de projetos para refletir que a homologação da API está em 80% concluído, conforme as últimas validações."
+    },
+    {
+      "messageId": "CAL015-0158",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-04T08:56:00",
+      "text": "Conforme o plano de ação da reunião de risco, preciso alinhar com a equipe de segurança a revisão dos parâmetros de autenticação para os clientes de alto valor."
+    },
+    {
+      "messageId": "CAL015-0159",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-04T09:18:00",
+      "text": "Além disso, solicito a exportação dos relatórios de incidentes críticos dos últimos quinze dias para avaliação de tendências."
+    },
+    {
+      "messageId": "CAL015-0160",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-04T12:04:00",
+      "text": "Verifiquei que ainda falta validar os certificados do cliente M; qual o procedimento interno para acelerar essa validação?"
+    },
+    {
+      "messageId": "CAL015-0161",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-04T12:21:00",
+      "text": "Em relação ao dashboard, percebi que o widget de tempo de resposta ainda exibe valores desatualizados; poderia indicar como forçar a atualização?"
+    },
+    {
+      "messageId": "CAL015-0162",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-04T12:38:00",
+      "text": "A equipe de desenvolvimento informou que a nova API está totalmente operacional; preciso de confirmação de que não há regressões pendentes."
+    },
+    {
+      "messageId": "CAL015-0163",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-04T17:45:00",
+      "text": "Por fim, registre que a política de risco será revisada na reunião agendada para 08/06, com foco nos indicadores de fraude."
+    },
+    {
+      "messageId": "CAL015-0164",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-05T08:47:00",
+      "text": "Iniciei a preparação da documentação para a revisão da política de risco, incorporando as métricas de incidentes recentes."
+    },
+    {
+      "messageId": "CAL015-0165",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-05T09:27:00",
+      "text": "A interpretação da minha solicitação sobre a extração de logs pareceu confusa; poderia focar especificamente nos registros de erro 502 entre 05/06 e 07/06?"
+    },
+    {
+      "messageId": "CAL015-0166",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-05T13:40:00",
+      "text": "Além disso, preciso que o assistente confirme se o backup de logs inclui os arquivos de auditoria criptografados."
+    },
+    {
+      "messageId": "CAL015-0167",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-05T14:31:00",
+      "text": "Sobre a validação de certificados, recebi a lista parcial; preciso do status final dos clientes N e O."
+    },
+    {
+      "messageId": "CAL015-0168",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-05T15:13:00",
+      "text": "A equipe de compliance solicitou um resumo dos limites de transação revisados; poderia gerar um relatório consolidado?"
+    },
+    {
+      "messageId": "CAL015-0169",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-05T16:14:00",
+      "text": "Confirmo que o dashboard de incidentes foi atualizado conforme orientação, mas ainda há discrepância nos totais de tempo de inatividade."
+    },
+    {
+      "messageId": "CAL015-0170",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-05T17:15:00",
+      "text": "Encerrando o dia, registro que a política de risco está pronta para revisão e que as pendências de certificação deverão ser concluídas até o final da próxima semana."
+    },
+    {
+      "messageId": "CAL015-0176",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-09T09:07:00",
+      "text": "Hoje continuei o acompanhamento dos backups de logs; a verificação final mostrou integridade, mas preciso confirmar a retenção de 30 dias com o time de compliance."
+    },
+    {
+      "messageId": "CAL015-0177",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-09T09:59:00",
+      "text": "Também revisei o ticket de duplicidade que ainda não recebeu resposta; perguntei ao assistente se há alguma atualização recente."
+    },
+    {
+      "messageId": "CAL015-0178",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-09T10:39:00",
+      "text": "A resposta sugeriu abrir um novo ticket, mas avalio que a reabertura do existente seria mais eficiente; poderia confirmar a melhor prática?"
+    },
+    {
+      "messageId": "CAL015-0179",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-09T10:51:00",
+      "text": "Em paralelo, iniciei o levantamento dos requisitos para a revisão da política de risco, alinhando com a agenda da reunião de amanhã."
+    },
+    {
+      "messageId": "CAL015-0180",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-09T15:37:00",
+      "text": "Recebi a primeira certificação pendente; preciso que o assistente gere o modelo de comunicado para o cliente finalizado."
+    },
+    {
+      "messageId": "CAL015-0181",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-09T16:38:00",
+      "text": "Além disso, verifiquei a disponibilidade de recursos para validar os limites críticos e encontrei uma restrição de horário que pode impactar o SLA."
+    },
+    {
+      "messageId": "CAL015-0182",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-09T16:42:00",
+      "text": "Encaminhei a questão da restrição ao gestor de operações e aguardo instruções para reorganizar as prioridades."
+    },
+    {
+      "messageId": "CAL015-0196",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-12T08:30:00",
+      "text": "Iniciei o dia revisando os limites de transação que ainda aguardam validação final e constatei que falta a aprovação da equipe de compliance."
+    },
+    {
+      "messageId": "CAL015-0197",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-12T10:45:00",
+      "text": "O assistente pediu a informação do número do ticket, a qual já forneci na mensagem anterior; poderia reutilizar o dado já informado?"
+    },
+    {
+      "messageId": "CAL015-0198",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-12T12:40:00",
+      "text": "Continuei o acompanhamento das certificações pendentes e solicitei ao assistente um resumo das pendências por cliente para priorização."
+    },
+    {
+      "messageId": "CAL015-0199",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-12T13:37:00",
+      "text": "Encaminhei ao time de infraestrutura o relatório de falhas intermitentes, reforçando a necessidade de investigação antes do próximo release."
+    },
+    {
+      "messageId": "CAL015-0200",
+      "userId": "CAL015",
+      "userName": "Colaborador CAL015",
+      "createdAt": "2026-06-12T16:10:00",
+      "text": "Concluí a revisão da política de risco, incorporando as últimas decisões, e agendei a publicação no portal interno para revisão da equipe de auditoria."
+    }
+  ],
+  "review_alert_message_ids": []
+}

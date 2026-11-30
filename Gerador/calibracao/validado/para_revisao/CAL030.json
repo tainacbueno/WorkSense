@@ -1,0 +1,401 @@
+{
+  "userId": "CAL030",
+  "dates": [
+    "2026-05-07",
+    "2026-05-12",
+    "2026-05-21",
+    "2026-05-26",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-08",
+    "2026-06-09"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL030-0022",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-07T08:30:00",
+      "text": "Na revisão de segurança, descobri que o módulo de login ainda aceita senhas com menos de 8 caracteres; precisamos reforçar a validação."
+    },
+    {
+      "messageId": "CAL030-0023",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-07T10:57:00",
+      "text": "Qual a melhor prática para implementar a verificação de comprimento usando a camada de validação já existente?"
+    },
+    {
+      "messageId": "CAL030-0024",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-07T11:32:00",
+      "text": "Já inseri a regra no validator, porém o front ainda permite submeter; talvez haja falta de chamada ao método de validação no controller."
+    },
+    {
+      "messageId": "CAL030-0025",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-07T14:36:00",
+      "text": "Preciso que me mostre como acionar a validação no controller antes de processar a requisição."
+    },
+    {
+      "messageId": "CAL030-0026",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-07T16:01:00",
+      "text": "Depois de ajustar o controller, os testes unitários falharam por causa de um mock desatualizado; como atualizar o mock para refletir a nova regra?"
+    },
+    {
+      "messageId": "CAL030-0027",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-07T16:35:00",
+      "text": "Atualizei os mocks e agora os testes passam; só falta atualizar a documentação de requisitos de senha no wiki."
+    },
+    {
+      "messageId": "CAL030-0037",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-12T08:54:00",
+      "text": "Sobre o chamado 3421, descobri que o erro de data vem de um formato ISO incorreto no serviço de agenda."
+    },
+    {
+      "messageId": "CAL030-0038",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-12T13:39:00",
+      "text": "Preciso de um script rápido que converta as datas para YYYY‑MM‑DD antes da inserção; pode gerar um snippet em Python?"
+    },
+    {
+      "messageId": "CAL030-0039",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-12T15:03:00",
+      "text": "Já testei a conversão, mas o relatório ainda mostra datas invertidas em algumas colunas específicas."
+    },
+    {
+      "messageId": "CAL030-0040",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-12T16:10:00",
+      "text": "Vou agendar um deploy para esta madrugada; confirma se a versão com a correção de formatação de datas está estável?"
+    },
+    {
+      "messageId": "CAL030-0086",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-21T10:00:00",
+      "text": "Revisei o diagrama e incluí o bloco de bloqueio de conta após 5 tentativas falhas, com reset de 15 minutos."
+    },
+    {
+      "messageId": "CAL030-0087",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-21T11:04:00",
+      "text": "Atualizei o script de teste unitário conforme o exemplo solicitado; agora simula falha de rede e verifica idempotência."
+    },
+    {
+      "messageId": "CAL030-0088",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-21T11:17:00",
+      "text": "O assistente sugeriu usar a biblioteca 'nock' para mock, mas minha equipe prefere 'msw' por integração com o framework de front‑end; preciso ajustar o exemplo."
+    },
+    {
+      "messageId": "CAL030-0089",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-21T11:22:00",
+      "text": "Sobre o FAQ, adicionei a seção de troubleshooting; faltam apenas exemplos de logs para exportação falha."
+    },
+    {
+      "messageId": "CAL030-0090",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-21T11:34:00",
+      "text": "Testei novamente o CSV streaming com arquivos de 50k linhas; agora não há perdas, porém o consumo de memória sobe a 800MB."
+    },
+    {
+      "messageId": "CAL030-0091",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-21T12:27:00",
+      "text": "Precisamos otimizar o consumo; será que a compressão gzip durante o streaming ajuda sem impactar performance?"
+    },
+    {
+      "messageId": "CAL030-0092",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-21T13:07:00",
+      "text": "A validação de senha já está com mensagem clara; só falta atualizar o guia de usuário para refletir a mudança."
+    },
+    {
+      "messageId": "CAL030-0093",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-21T15:14:00",
+      "text": "Aguardando confirmação da equipe de RH sobre o link de inscrição para o treinamento; assim consigo enviar convite final."
+    },
+    {
+      "messageId": "CAL030-0111",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-26T09:17:00",
+      "text": "Ontem o job de migração começou, mas percebi que arquivos acima de 2 GB ainda falham ao comprimir; tem solução para esse limite?"
+    },
+    {
+      "messageId": "CAL030-0112",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-26T10:01:00",
+      "text": "Sobre o stub de falha de conexão, preciso que ele retorne erro 503 após três tentativas bem‑sucedidas; como configurar?"
+    },
+    {
+      "messageId": "CAL030-0113",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-26T11:09:00",
+      "text": "A inconsistência nos relatórios de faturamento parece estar ligada ao campo \"data_vencimento\" que ainda usa o formato antigo; devo migrar esse campo também?"
+    },
+    {
+      "messageId": "CAL030-0114",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-26T12:46:00",
+      "text": "A mensagem de erro de senha já está clara, mas o front ainda exibe a senha digitada ao usuário; preciso esconder o campo após submissão."
+    },
+    {
+      "messageId": "CAL030-0115",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-26T12:54:00",
+      "text": "O manual de segurança agora inclui o diagrama de bloqueio; preciso que a versão PDF seja gerada automaticamente na pipeline CI."
+    },
+    {
+      "messageId": "CAL030-0116",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-26T14:41:00",
+      "text": "Testei o buffer sugerido para o streaming e a memória caiu 15 %; ainda não é o ideal, há otimizações adicionais?"
+    },
+    {
+      "messageId": "CAL030-0117",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-26T14:46:00",
+      "text": "Para o guia de usuário, a seção de exportação deve citar o parâmetro \"compress=gzip\"; qual o melhor local para inserir essa informação?"
+    },
+    {
+      "messageId": "CAL030-0118",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-05-26T17:08:00",
+      "text": "A equipe de QA confirmou a agenda do treinamento; podemos fechar a sala virtual para o dia 29?"
+    },
+    {
+      "messageId": "CAL030-0146",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-02T08:31:00",
+      "text": "Continuando o teste de streaming, notei que o buffer está sendo alocado em blocos de 64 KB; isso parece contribuir para o pico de memória."
+    },
+    {
+      "messageId": "CAL030-0147",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-02T10:39:00",
+      "text": "Seria viável reduzir o tamanho do buffer ou usar um iterador que processe linha a linha sem armazenar tudo na memória?"
+    },
+    {
+      "messageId": "CAL030-0148",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-02T11:16:00",
+      "text": "Ok, vou implementar a leitura linha a linha com readline_async e comparar o uso de RAM; avise se precisar de algum parâmetro específico."
+    },
+    {
+      "messageId": "CAL030-0149",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-02T12:20:00",
+      "text": "Enquanto isso, recebi um chamado sobre inconsistência nos relatórios de SLA; o campo de tempo de resposta aparece negativo em alguns casos."
+    },
+    {
+      "messageId": "CAL030-0150",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-02T14:38:00",
+      "text": "Para corrigir isso, preciso confirmar se a query está considerando o fuso horário correto; poderia me lembrar da configuração de timezone que usamos no banco de produção?"
+    },
+    {
+      "messageId": "CAL030-0151",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-02T17:04:00",
+      "text": "Obrigado, vou ajustar a query e rodar novamente; também vou atualizar o guia do usuário com a nova seção sobre compressão gzip."
+    },
+    {
+      "messageId": "CAL030-0152",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-02T17:58:00",
+      "text": "Por fim, preciso marcar na agenda a revisão final do guia antes de publicar; a revisão deve acontecer ainda esta semana, certo?"
+    },
+    {
+      "messageId": "CAL030-0153",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-03T08:32:00",
+      "text": "Testei a nova estratégia de streaming e o consumo de memória caiu 30 %; porém, o tempo de processamento aumentou significativamente."
+    },
+    {
+      "messageId": "CAL030-0154",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-03T08:37:00",
+      "text": "Precisamos equilibrar uso de memória e desempenho; há alguma forma de paralelizar a leitura sem comprometer a integridade dos dados?"
+    },
+    {
+      "messageId": "CAL030-0155",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-03T08:45:00",
+      "text": "A resposta sugeriu usar um pool de threads, mas parece que o assistente entendeu que eu queria paralelizar a escrita, não a leitura."
+    },
+    {
+      "messageId": "CAL030-0156",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-03T13:34:00",
+      "text": "Então, foco na leitura paralela; poderia me indicar como dividir o arquivo em chunks seguros para múltiplas threads?"
+    },
+    {
+      "messageId": "CAL030-0157",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-03T14:01:00",
+      "text": "Além disso, o manual de segurança foi publicado, mas ainda não vi o alerta de migração no canal do Slack; como posso programar a notificação automática?"
+    },
+    {
+      "messageId": "CAL030-0158",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-03T15:42:00",
+      "text": "Entendi, vou criar um webhook que dispara a mensagem ao detectar mudanças na tabela de configuração; preciso validar o formato da payload."
+    },
+    {
+      "messageId": "CAL030-0159",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-03T15:47:00",
+      "text": "Também preciso incluir no manual de usuário a seção sobre como configurar o webhook no ambiente de produção."
+    },
+    {
+      "messageId": "CAL030-0160",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-03T17:27:00",
+      "text": "Por fim, confirmar se a data de corte para a próxima migração permanece em 2026‑07‑01, conforme o cronograma anterior."
+    },
+    {
+      "messageId": "CAL030-0172",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-08T09:47:00",
+      "text": "Comecei a revisar os tickets de hoje e identifiquei três chamados que ainda precisam de investigação sobre o consumo de memória nas rotinas de exportação."
+    },
+    {
+      "messageId": "CAL030-0173",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-08T11:05:00",
+      "text": "Já enviei o log de uso de memória para a análise, mas o assistente pediu novamente o mesmo arquivo que acabei de anexar."
+    },
+    {
+      "messageId": "CAL030-0174",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-08T11:51:00",
+      "text": "Preciso de um exemplo de script para validar a migração de datas antes da implantação em 01/07; o script deve rodar em ambiente de teste sem alterar a base de produção."
+    },
+    {
+      "messageId": "CAL030-0175",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-08T11:54:00",
+      "text": "Sobre o guia de usuário gzip, gostaria de saber se há alguma restrição de versionamento para o navegador que precisamos mencionar na seção de compatibilidade."
+    },
+    {
+      "messageId": "CAL030-0176",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-08T13:31:00",
+      "text": "Finalizei a configuração do webhook no Slack; agora é só validar se ele dispara corretamente nas situações de alerta de falha de integração."
+    },
+    {
+      "messageId": "CAL030-0177",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-09T08:59:00",
+      "text": "O teste de streaming ainda mostra latência alta apesar da redução de memória; tem alguma recomendação de ajuste de buffer?"
+    },
+    {
+      "messageId": "CAL030-0178",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-09T10:24:00",
+      "text": "Também preciso confirmar se o parâmetro de timeout pode ser reduzido sem impactar as chamadas longas que ainda acontecem em alguns endpoints."
+    },
+    {
+      "messageId": "CAL030-0179",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-09T10:58:00",
+      "text": "Identifiquei um relatório que apresenta discrepância nos totais quando o filtro por data inclui o último dia do mês; preciso de ajuda para isolar a causa."
+    },
+    {
+      "messageId": "CAL030-0180",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-09T12:54:00",
+      "text": "A revisão de memória que ficou pendente inclui a análise dos objetos alocados nas transações de compra; pode gerar um sumário dos maiores consumidores?"
+    },
+    {
+      "messageId": "CAL030-0181",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-09T13:40:00",
+      "text": "Sobre a atualização do Jira, a tarefa de migração de tickets ainda não foi concluída; preciso saber qual campo está bloqueando a transição automática."
+    },
+    {
+      "messageId": "CAL030-0182",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-09T14:09:00",
+      "text": "Vi que o assistente sugeriu usar um mock server para os testes de API, mas ainda não tenho certeza de como integrar isso ao pipeline CI."
+    },
+    {
+      "messageId": "CAL030-0183",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-09T14:38:00",
+      "text": "Ainda estou aguardando a validação final da migração de datas; alguém pode confirmar se o QA já executou os casos de teste de regressão?"
+    },
+    {
+      "messageId": "CAL030-0184",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-09T14:57:00",
+      "text": "O guia gzip está quase pronto, porém preciso de um checklist de revisão antes de publicar; você pode listar os itens críticos?"
+    },
+    {
+      "messageId": "CAL030-0185",
+      "userId": "CAL030",
+      "userName": "Colaborador CAL030",
+      "createdAt": "2026-06-09T15:09:00",
+      "text": "Por fim, gostaria de agendar uma revisão de código para a nova funcionalidade de exportação em lote na próxima terça."
+    }
+  ],
+  "review_alert_message_ids": []
+}

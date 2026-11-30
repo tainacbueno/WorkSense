@@ -1,0 +1,11 @@
+﻿dimensao;configuracao;limiar;regra;unidade;VP;FN;FP;VN;sensibilidade;especificidade
+comunicacional;Score original;4.9915;>;points;2;18;1;19;0.1;0.95
+comunicacional;Pesos iguais;5.32325;>;points;2;18;1;19;0.1;0.95
+comunicacional;Sentimento;3.1015;>;points;0;20;0;20;0.0;1.0
+comunicacional;Proximidade Linguistica;10.3225;>;points;2;18;3;17;0.1;0.85
+comunicacional;Frequencia diaria;1.45;>;messages/day;0;20;0;20;0.0;1.0
+profissional;Score original;7;>=;points;11;9;0;20;0.55;1.0
+profissional;Progresso;7;>=;points;0;20;0;20;0.0;1.0
+profissional;Prazo;7;>=;points;17;3;3;17;0.85;0.85
+profissional;Qualidade;7;>=;points;6;14;2;18;0.3;0.9
+profissional;Pontualidade;7;>=;points;18;2;3;17;0.9;0.85

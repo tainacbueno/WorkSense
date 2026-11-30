@@ -1,0 +1,415 @@
+{
+  "userId": "CAL009",
+  "dates": [
+    "2026-05-06",
+    "2026-05-14",
+    "2026-05-18",
+    "2026-05-25",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-10",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL009-0015",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-06T08:25:00",
+      "text": "Bom tarde, preciso revisar o caso aberto nº 7789, onde o cliente relata falha intermitente no login."
+    },
+    {
+      "messageId": "CAL009-0016",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-06T09:54:00",
+      "text": "A análise anterior indicou que o problema seria de token expirado, porém o cliente ainda encontra erro 502 ao tentar acessar."
+    },
+    {
+      "messageId": "CAL009-0017",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-06T14:33:00",
+      "text": "A interpretação pareceu focar apenas no token; porém o log mostra também tentativas de conexão ao servidor DNS que falharam, poderia verificar essa camada?"
+    },
+    {
+      "messageId": "CAL009-0018",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-06T17:12:00",
+      "text": "Com base na nova verificação, parece que há um bloqueio de IP na firewall. Preciso que a equipe de rede libere o endereço 10.20.30.40."
+    },
+    {
+      "messageId": "CAL009-0019",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-06T17:34:00",
+      "text": "A liberação foi feita, e o cliente confirmou que o login está funcionando normalmente agora."
+    },
+    {
+      "messageId": "CAL009-0054",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-14T10:04:00",
+      "text": "Os logs de migração foram exportados, porém encontrei duas entradas duplicadas; como devo tratá‑las?"
+    },
+    {
+      "messageId": "CAL009-0055",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-14T11:25:00",
+      "text": "A equipe jurídica enviou o rascunho da política de privacidade; preciso que revise os termos de compartilhamento de dados com terceiros."
+    },
+    {
+      "messageId": "CAL009-0056",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-14T12:53:00",
+      "text": "Sobre a liberação de IP, o monitoramento indica tráfego normal, mas o cliente ainda reporta falha intermitente; pode abrir um incidente?"
+    },
+    {
+      "messageId": "CAL009-0057",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-14T13:10:00",
+      "text": "O cliente Alpha confirmou a cláusula de reajuste; preciso atualizar o contrato e gerar o novo PDF para assinatura."
+    },
+    {
+      "messageId": "CAL009-0058",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-14T14:17:00",
+      "text": "O workshop de LGPD teve um ajuste de horário; confirme se o novo horário (14h às 17h) foi comunicado a todos os participantes."
+    },
+    {
+      "messageId": "CAL009-0059",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-14T14:33:00",
+      "text": "A equipe de suporte solicitou um checklist de verificação pós‑migração; pode enviar o modelo padrão?"
+    },
+    {
+      "messageId": "CAL009-0060",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-14T17:16:00",
+      "text": "Ainda não recebi a assinatura do cliente Beta no documento de migração; qual a melhor estratégia de follow‑up?"
+    },
+    {
+      "messageId": "CAL009-0061",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-14T17:31:00",
+      "text": "Encerrando, preciso de um resumo das tarefas concluídas hoje para atualizar o board da sprint."
+    },
+    {
+      "messageId": "CAL009-0066",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-18T08:39:00",
+      "text": "Preciso confirmar o status do ticket 7789: a liberação de IP foi concluída, mas ainda não recebi o fechamento final da solicitação."
+    },
+    {
+      "messageId": "CAL009-0067",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-18T09:01:00",
+      "text": "A resposta anterior parece ter entendido que o IP ainda está pendente; na verdade a liberação já ocorreu, só falta o encerramento formal."
+    },
+    {
+      "messageId": "CAL009-0068",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-18T11:44:00",
+      "text": "Sobre a revisão jurídica da política de privacidade, poderia listar os pontos que ainda precisam de ajuste antes da aprovação?"
+    },
+    {
+      "messageId": "CAL009-0069",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-18T13:41:00",
+      "text": "Também preciso da agenda atualizada do workshop de LGPD, confirmando o horário revisado para 2026‑06‑05."
+    },
+    {
+      "messageId": "CAL009-0070",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-18T13:52:00",
+      "text": "O contrato do cliente Beta foi corrigido, mas preciso saber se há alguma pendência documental antes de arquivar."
+    },
+    {
+      "messageId": "CAL009-0071",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-18T15:17:00",
+      "text": "Um cliente acabou de solicitar a remoção de dados pessoais; qual o procedimento interno para iniciar a solicitação de exclusão?"
+    },
+    {
+      "messageId": "CAL009-0072",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-18T15:43:00",
+      "text": "Verifiquei que o caso 8152 está aguardando resposta da equipe de suporte; poderia enviar um lembrete para acelerar a devolução?"
+    },
+    {
+      "messageId": "CAL009-0073",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-18T15:49:00",
+      "text": "Preciso atualizar a planilha de métricas diárias com o número de tickets resolvidos hoje; qual a fórmula correta para calcular a taxa de fechamento?"
+    },
+    {
+      "messageId": "CAL009-0074",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-18T17:43:00",
+      "text": "Encerrando as demandas de hoje, aguardo confirmação do encerramento do ticket 7789 e a devolução da planilha atualizada."
+    },
+    {
+      "messageId": "CAL009-0106",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-25T11:00:00",
+      "text": "Bom dia, preciso confirmar se o cliente X já recebeu o link de ativação da nova funcionalidade do portal."
+    },
+    {
+      "messageId": "CAL009-0107",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-25T11:12:00",
+      "text": "A resposta parece referir-se ao histórico de login, mas eu havia pedido o status do envio do link; poderia focar nesse ponto?"
+    },
+    {
+      "messageId": "CAL009-0108",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-25T11:33:00",
+      "text": "Entendido, então você pode gerar o link novamente e encaminhar ao cliente, indicando prazo de validade de 48h."
+    },
+    {
+      "messageId": "CAL009-0109",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-25T11:34:00",
+      "text": "Acabei de disparar o e‑mail; poderia me dizer se há restrição de envio para domínios externos?"
+    },
+    {
+      "messageId": "CAL009-0110",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-25T12:46:00",
+      "text": "A política atual permite, porém precisamos registrar a exceção no relatório de auditoria; pode atualizar o registro?"
+    },
+    {
+      "messageId": "CAL009-0111",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-25T12:59:00",
+      "text": "Sobre o ticket 8152, após o reencaminhamento a equipe de compliance, qual a data prevista para o retorno?"
+    },
+    {
+      "messageId": "CAL009-0112",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-25T13:37:00",
+      "text": "Agradeço, vou monitorar até o fim do dia e aviso caso o cliente não confirme o acesso."
+    },
+    {
+      "messageId": "CAL009-0113",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-25T17:41:00",
+      "text": "Preciso incluir no workshop de LGPD a sessão sobre consentimento explícito; tem material pronto ou preciso adaptar?"
+    },
+    {
+      "messageId": "CAL009-0114",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-05-25T17:46:00",
+      "text": "Por fim, confirme se o contrato Beta foi arquivado na pasta correta e se o índice está atualizado."
+    },
+    {
+      "messageId": "CAL009-0137",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-01T08:22:00",
+      "text": "Preciso do resumo da política de privacidade que será revisada com o jurídico; foco nas mudanças de cláusula de compartilhamento de dados."
+    },
+    {
+      "messageId": "CAL009-0138",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-01T10:50:00",
+      "text": "A resposta trouxe todo o histórico de versões, mas só preciso da última alteração proposta."
+    },
+    {
+      "messageId": "CAL009-0139",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-01T11:33:00",
+      "text": "Entendi, então poderia listar apenas as seções que sofreram ajuste nesta rodada?"
+    },
+    {
+      "messageId": "CAL009-0140",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-01T12:02:00",
+      "text": "Também preciso confirmar se o workshop de LGPD já tem a agenda definida para o dia 12/06."
+    },
+    {
+      "messageId": "CAL009-0141",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-01T12:55:00",
+      "text": "A agenda está boa, mas falta o link de acesso ao material de apoio que ainda está em revisão."
+    },
+    {
+      "messageId": "CAL009-0142",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-01T13:32:00",
+      "text": "Sobre o ticket 8152, quais documentos faltam exatamente para avançarmos?"
+    },
+    {
+      "messageId": "CAL009-0143",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-01T13:33:00",
+      "text": "Acabei de receber o relatório da auditoria de exclusão; preciso que você registre o envio ao compliance."
+    },
+    {
+      "messageId": "CAL009-0144",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-01T16:02:00",
+      "text": "As métricas de churn mostraram aumento de 2%; preciso de um plano de ação rápido para mitigar o impacto."
+    },
+    {
+      "messageId": "CAL009-0145",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-01T16:19:00",
+      "text": "Vou agendar uma reunião com o diretor jurídico para validar a política revisada; confirma disponibilidade para amanhã às 10h?"
+    },
+    {
+      "messageId": "CAL009-0146",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-02T10:30:00",
+      "text": "Confirmei a reunião de amanhã; preciso que o assistente gere a pauta com os tópicos de revisão da política de privacidade."
+    },
+    {
+      "messageId": "CAL009-0147",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-02T11:07:00",
+      "text": "Além da pauta, inclua a lista de documentos pendentes do ticket 8152 para discussão."
+    },
+    {
+      "messageId": "CAL009-0148",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-02T12:19:00",
+      "text": "O material do workshop ainda está em revisão; pode-me enviar a versão mais recente do slide 5?"
+    },
+    {
+      "messageId": "CAL009-0149",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-02T12:34:00",
+      "text": "Recebi a última versão do slide, mas a numeração das páginas está fora de ordem; ajuste por favor."
+    },
+    {
+      "messageId": "CAL009-0150",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-02T16:11:00",
+      "text": "Sobre as métricas de churn, preciso de um comparativo mensal dos últimos três meses para embasar a reunião."
+    },
+    {
+      "messageId": "CAL009-0151",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-02T16:59:00",
+      "text": "Finalize o registro da reunião de amanhã e envie convite para o diretor jurídico e a equipe de compliance."
+    },
+    {
+      "messageId": "CAL009-0182",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-10T13:43:00",
+      "text": "Recebi a confirmação de que o workshop de LGPD foi disponibilizado na intranet; preciso enviar o link para a equipe de vendas antes do fim do dia."
+    },
+    {
+      "messageId": "CAL009-0183",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-10T14:03:00",
+      "text": "O assistente sugeriu usar o modelo de e‑mail padrão, mas o formato exigido pelo departamento de comunicação tem campos adicionais que não foram contemplados."
+    },
+    {
+      "messageId": "CAL009-0184",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-10T14:28:00",
+      "text": "A resposta anterior incluiu detalhes sobre a formatação de cabeçalho que não são necessários neste caso; preciso apenas do link e da data de disponibilidade."
+    },
+    {
+      "messageId": "CAL009-0185",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-10T15:45:00",
+      "text": "Além disso, o cliente A ainda não recebeu o relatório de uso da API; preciso gerar a extração e validar se há inconsistências nos parâmetros enviados."
+    },
+    {
+      "messageId": "CAL009-0186",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-10T16:16:00",
+      "text": "Confirmado que o relatório está pronto; vou anexar ao ticket e notificar o cliente, aguardando a confirmação de recebimento."
+    },
+    {
+      "messageId": "CAL009-0195",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-12T08:47:00",
+      "text": "Recebi feedback de que o assistente interpretou a solicitação de envio de relatório como se fosse para o cliente Z, mas na verdade era para o cliente W."
+    },
+    {
+      "messageId": "CAL009-0196",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-12T10:52:00",
+      "text": "Corrijo a interpretação: preciso do relatório de uso da API para o cliente W, incluindo métricas de chamadas mensais e taxa de erro, não para o Z."
+    },
+    {
+      "messageId": "CAL009-0197",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-12T11:07:00",
+      "text": "Além disso, o cliente W pediu a inclusão de um comparativo com o período anterior; preciso que a extração considere esses dois meses para gerar a análise."
+    },
+    {
+      "messageId": "CAL009-0198",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-12T13:25:00",
+      "text": "A equipe de analytics confirmou que pode gerar o comparativo, mas precisamos validar se há limites de exportação que impeçam o volume de dados solicitado."
+    },
+    {
+      "messageId": "CAL009-0199",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-12T14:56:00",
+      "text": "Solicitei ao suporte de plataforma que libere a exportação completa; aguardarei a confirmação antes de prosseguir com o envio ao cliente."
+    },
+    {
+      "messageId": "CAL009-0200",
+      "userId": "CAL009",
+      "userName": "Colaborador CAL009",
+      "createdAt": "2026-06-12T17:19:00",
+      "text": "Por fim, atualizei o registro interno de pendências com a nova demanda do cliente W e marquei como de alta prioridade para acompanhamento até a entrega."
+    }
+  ],
+  "review_alert_message_ids": []
+}

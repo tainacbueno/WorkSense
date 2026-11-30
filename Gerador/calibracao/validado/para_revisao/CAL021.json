@@ -1,0 +1,415 @@
+{
+  "userId": "CAL021",
+  "dates": [
+    "2026-05-04",
+    "2026-05-15",
+    "2026-05-20",
+    "2026-05-28",
+    "2026-06-03",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-10"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL021-0001",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T08:41:00",
+      "text": "Iniciei a análise do chamado 4521, que relata falha intermitente na geração de relatórios de SLA; verifiquei o log de exceções e identifiquei possíveis inconsistências na camada de agregação."
+    },
+    {
+      "messageId": "CAL021-0002",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T09:28:00",
+      "text": "A resposta trouxe detalhes sobre a configuração do servidor que não são relevantes para o problema identificado; poderia focar apenas nas linhas de código que manipulam os filtros de data?"
+    },
+    {
+      "messageId": "CAL021-0003",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T12:11:00",
+      "text": "Conforme sugerido, revisei a função calcSLA() e percebi que o parâmetro intervalo não está sendo validado corretamente quando o usuário seleciona períodos superiores a 30 dias."
+    },
+    {
+      "messageId": "CAL021-0004",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T14:29:00",
+      "text": "Preciso de um exemplo de teste unitário que cubra a validação desse parâmetro, considerando também o caso de valores nulos."
+    },
+    {
+      "messageId": "CAL021-0005",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T14:41:00",
+      "text": "Além disso, notei que o relatório ResumoMensal exibe valores duplicados; suspeito que a consulta JOIN está gerando linhas redundantes."
+    },
+    {
+      "messageId": "CAL021-0006",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T14:55:00",
+      "text": "Poderia indicar como otimizar a cláusula GROUP BY para eliminar as duplicações sem impactar o desempenho?"
+    },
+    {
+      "messageId": "CAL021-0007",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T15:23:00",
+      "text": "Aproveitando, gostaria de confirmar se a nova versão 1.4.3 já inclui o patch de correção de memória que discutimos na reunião de segunda‑feira."
+    },
+    {
+      "messageId": "CAL021-0008",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T16:04:00",
+      "text": "Caso ainda não tenha sido implantado, preciso do procedimento de migração para aplicar o patch manualmente em ambientes de produção críticos."
+    },
+    {
+      "messageId": "CAL021-0009",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T16:21:00",
+      "text": "Também recebi um chamado urgente sobre falha de autenticação no módulo LoginAPI; o stack trace aponta para um timeout na camada de cache Redis."
+    },
+    {
+      "messageId": "CAL021-0010",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-04T17:38:00",
+      "text": "Solicito um script de diagnóstico que permita validar a conectividade e a latência entre a aplicação e o cluster Redis, incluindo coleta de métricas de uso de memória."
+    },
+    {
+      "messageId": "CAL021-0072",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T10:34:00",
+      "text": "Com a janela de manutenção redefinida, reavaliei o plano de rollout do patch 1.4.3; o cronograma agora prevê implantação em 2026‑05‑28 às 02:00 UTC."
+    },
+    {
+      "messageId": "CAL021-0073",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T11:48:00",
+      "text": "A interpretação da minha solicitação anterior pareceu incorreta; eu precisava da lista de arquivos que serão alterados pelo patch, não da lista de dependências."
+    },
+    {
+      "messageId": "CAL021-0074",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T11:52:00",
+      "text": "Preciso ainda confirmar se o índice report_summary_idx está efetivamente sendo utilizado nas consultas do relatório Y após as últimas alterações."
+    },
+    {
+      "messageId": "CAL021-0075",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T12:54:00",
+      "text": "Caso o índice não esteja em uso, gostaria de receber instruções para forçar sua adoção via hint ou reescrita de query."
+    },
+    {
+      "messageId": "CAL021-0076",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T13:28:00",
+      "text": "Também há uma demanda emergente: o módulo de notificação por e‑mail falhou ao enviar alertas críticos; suspeito de incompatibilidade com a nova versão do cliente SMTP."
+    },
+    {
+      "messageId": "CAL021-0077",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T13:34:00",
+      "text": "Poderia indicar os passos para validar a configuração do servidor SMTP e testar a entrega de mensagens de forma isolada?"
+    },
+    {
+      "messageId": "CAL021-0078",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T13:36:00",
+      "text": "Enquanto isso, continuei a revisão dos logs de auditoria e identifiquei entradas duplicadas que podem impactar a geração de relatórios de compliance."
+    },
+    {
+      "messageId": "CAL021-0079",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T15:15:00",
+      "text": "Preciso de orientação sobre como deduplicar essas entradas de forma segura, preservando a integridade histórica."
+    },
+    {
+      "messageId": "CAL021-0080",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T16:16:00",
+      "text": "Finalmente, solicito um resumo das pendências restantes antes do deploy final, para garantir que não haja bloqueios inesperados."
+    },
+    {
+      "messageId": "CAL021-0081",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-15T17:07:00",
+      "text": "Agradeço antecipadamente e fico no aguardo das instruções finais."
+    },
+    {
+      "messageId": "CAL021-0092",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-20T08:03:00",
+      "text": "Recebi o retorno da QA sobre a documentação; apontaram que a seção de dependências de deploy carece de exemplos de rollback. Estou preparando um anexo com os passos detalhados."
+    },
+    {
+      "messageId": "CAL021-0093",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-20T11:03:00",
+      "text": "Durante o teste de integração, o ambiente de staging apresentou falha ao enviar e‑mail de notificação; a resposta do assistente solicitou o endereço IP do servidor, o qual já foi informado na mensagem anterior."
+    },
+    {
+      "messageId": "CAL021-0094",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-20T11:19:00",
+      "text": "Reitero que o IP 10.42.7.12 foi fornecido anteriormente; poderia focar na verificação da configuração do relay SMTP ao invés de solicitar novamente?"
+    },
+    {
+      "messageId": "CAL021-0095",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-20T12:33:00",
+      "text": "Ajustei o script de teste para incluir a verificação do status da fila de e‑mail; os resultados indicam que as mensagens ficam em estado \"pending\" por mais de 5 minutos."
+    },
+    {
+      "messageId": "CAL021-0096",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-20T16:15:00",
+      "text": "Preciso de orientação sobre como otimizar o timeout da fila sem comprometer a entrega garantida, levando em conta a retenção de logs recém‑ajustada."
+    },
+    {
+      "messageId": "CAL021-0132",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-28T10:25:00",
+      "text": "Bom dia, assistente. Iniciei a limpeza incremental das tabelas de log conforme o plano; já removi registros com mais de 180 dias e liberei 30 GB de espaço."
+    },
+    {
+      "messageId": "CAL021-0133",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-28T15:06:00",
+      "text": "Durante a revisão de código do módulo de autenticação, identifiquei um ponto onde o token é armazenado em um objeto estático; gostaria de saber a melhor prática para evitar esse padrão de vazamento."
+    },
+    {
+      "messageId": "CAL021-0134",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-28T16:01:00",
+      "text": "O QA finalizou a execução do teste de carga do patch 1.4.3 e reportou que o tempo médio de resposta ficou dentro do SLA; preciso apenas a aprovação formal para prosseguir com a implantação."
+    },
+    {
+      "messageId": "CAL021-0135",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-05-28T16:05:00",
+      "text": "Com relação ao rollback, o gerente pediu para incluir no plano uma verificação de integridade de banco antes da reversão. Você pode sugerir um comando SQL que faça essa checagem de forma segura?"
+    },
+    {
+      "messageId": "CAL021-0153",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T08:11:00",
+      "text": "Recebi a métrica de tempo médio de resolução e já estou ajustando o dashboard; entretanto, notei que o gráfico de tendência apresenta picos inesperados nos dias 10 e 11/05."
+    },
+    {
+      "messageId": "CAL021-0154",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T08:31:00",
+      "text": "Precisaria de uma análise das causas desses picos; poderia extrair os tickets que contribuíram para esses valores e listar seus IDs?"
+    },
+    {
+      "messageId": "CAL021-0155",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T10:05:00",
+      "text": "A resposta anterior trouxe informações detalhadas sobre todos os tickets, incluindo campos que não são pertinentes ao problema; poderia concentrar a saída apenas nos IDs e nos tempos de resolução?"
+    },
+    {
+      "messageId": "CAL021-0156",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T10:25:00",
+      "text": "Paralelamente, continuei a revisão do código de autenticação; identifiquei que a função de hashing não está tratando adequadamente salts rotativos, o que pode gerar falhas intermitentes."
+    },
+    {
+      "messageId": "CAL021-0157",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T15:37:00",
+      "text": "Preciso de um exemplo de implementação que incorpore salts dinâmicos de forma segura, mantendo compatibilidade com a base existente."
+    },
+    {
+      "messageId": "CAL021-0158",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T16:03:00",
+      "text": "Além disso, o teste de carga que agendamos para hoje mostrou degradação de 15% na taxa de resposta; qual seria a abordagem recomendada para isolar o gargalo?"
+    },
+    {
+      "messageId": "CAL021-0159",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T16:50:00",
+      "text": "Também verifiquei que a limpeza de logs programada para o fim de semana anterior deixou arquivos temporários em /tmp; preciso de um script que remova esses artefatos de forma segura."
+    },
+    {
+      "messageId": "CAL021-0160",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T17:09:00",
+      "text": "Em relação ao rollback plan, gostaria de incluir um passo que execute a validação de integridade dos relatórios antes de reverter; poderia sugerir a melhor prática para esse procedimento?"
+    },
+    {
+      "messageId": "CAL021-0161",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T17:33:00",
+      "text": "O assistente indicou várias ferramentas de monitoramento; entretanto, a política de segurança da empresa restringe o uso de agentes externos, preciso de uma solução que utilize apenas recursos nativos do servidor."
+    },
+    {
+      "messageId": "CAL021-0162",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-03T17:42:00",
+      "text": "Encerrando, confirmo que o patch 1.4.3 será implantado conforme cronograma e solicito um lembrete para revisar os logs de aplicação logo após a implantação."
+    },
+    {
+      "messageId": "CAL021-0167",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-05T12:13:00",
+      "text": "Iniciei a revisão final dos relatórios pós‑implantação e constatei que alguns indicadores ainda apresentam valores discrepantes em comparação com o baseline anterior."
+    },
+    {
+      "messageId": "CAL021-0168",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-05T13:12:00",
+      "text": "A sugestão anterior de aplicar um filtro adicional nas consultas não eliminou a diferença observada; poderia propor outra estratégia para garantir a consistência dos dados?"
+    },
+    {
+      "messageId": "CAL021-0169",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-05T16:56:00",
+      "text": "Além disso, recebi um chamado interno solicitando ajuste no relatório de performance para exibir a média móvel de 7 dias; preciso de um exemplo de cálculo que possa ser inserido na query."
+    },
+    {
+      "messageId": "CAL021-0170",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-05T17:33:00",
+      "text": "Reitero a necessidade de validar se a nova métrica de tempo médio de resolução será refletida corretamente no dashboard antes da liberação ao usuário final."
+    },
+    {
+      "messageId": "CAL021-0171",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-05T17:40:00",
+      "text": "Também estou preparando a documentação de implantação, incluindo a seção de verificação de integridade; gostaria de revisar o texto proposto para garantir clareza e completude."
+    },
+    {
+      "messageId": "CAL021-0172",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-05T17:59:00",
+      "text": "Encerrando o dia, deixo como pendente a revisão final do rollback plan, que deverá incluir a verificação automática dos relatórios e a comunicação ao time de suporte."
+    },
+    {
+      "messageId": "CAL021-0173",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-08T08:25:00",
+      "text": "Iniciei a análise do chamado #4521, que relata falha intermitente na geração de relatórios de performance; verifiquei os logs e identifiquei possíveis inconsistências nos joins das tabelas de métricas."
+    },
+    {
+      "messageId": "CAL021-0174",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-08T08:31:00",
+      "text": "Notei que a resposta anterior pareceu interpretar que eu precisava de um script de extração, porém a questão era sobre a origem dos joins; poderia focar na revisão da query que está gerando a discrepância?"
+    },
+    {
+      "messageId": "CAL021-0175",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-08T16:33:00",
+      "text": "Após a revisão, ajustei o alias da tabela de métricas e enviei a query modificada para validação; aguardo confirmação de que o erro foi sanado nos ambientes de teste."
+    },
+    {
+      "messageId": "CAL021-0176",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-08T17:33:00",
+      "text": "Confirmando, os testes mostraram que o relatório agora apresenta os valores corretos; por favor, registre a correção no ticket e indique a necessidade de atualização do documento de arquitetura."
+    },
+    {
+      "messageId": "CAL021-0182",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-10T08:08:00",
+      "text": "Iniciei o teste de integração para o patch 1.4.3 no ambiente de staging; os testes de carga indicam aumento de latência de 12 % nas rotas de autenticação, possivelmente relacionado ao novo algoritmo de hashing."
+    },
+    {
+      "messageId": "CAL021-0183",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-10T08:54:00",
+      "text": "Enviei o log detalhado da falha de autenticação ao assistente para análise; aguardei sugestões de otimização antes de prosseguir com ajustes de parâmetros."
+    },
+    {
+      "messageId": "CAL021-0184",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-10T10:30:00",
+      "text": "Observei que a resposta solicitou novamente a versão da biblioteca de hashing, embora eu já a tenha informado na mensagem anterior; poderia, por favor, considerar a informação já fornecida para avançar na solução?"
+    },
+    {
+      "messageId": "CAL021-0185",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-10T10:55:00",
+      "text": "Com base nas recomendações recebidas, alterei o parâmetro de timeout nas chamadas de API e retestei; a latência diminuiu para 8 %, ainda acima do limite desejado."
+    },
+    {
+      "messageId": "CAL021-0186",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-10T13:57:00",
+      "text": "Preciso agora validar a compatibilidade do novo algoritmo com o módulo de relatórios; há algum impacto conhecido nos cálculos de agregação que eu deva monitorar?"
+    },
+    {
+      "messageId": "CAL021-0187",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-10T14:52:00",
+      "text": "Além disso, gostaria de confirmar se a política de retenção de logs precisa ser adaptada para armazenar os novos eventos de segurança gerados pelo algoritmo."
+    },
+    {
+      "messageId": "CAL021-0188",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-10T15:22:00",
+      "text": "Aguardo retorno sobre os pontos acima para prosseguir com a atualização da documentação técnica do patch."
+    },
+    {
+      "messageId": "CAL021-0189",
+      "userId": "CAL021",
+      "userName": "Colaborador CAL021",
+      "createdAt": "2026-06-10T16:04:00",
+      "text": "Caso haja necessidade de ajuste adicional, planejo abrir um chamado de prioridade baixa para correções menores antes da implantação final."
+    }
+  ],
+  "review_alert_message_ids": []
+}

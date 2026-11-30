@@ -2,6 +2,7 @@
 Uso, na pasta dos notebooks:
     python teste_sensibilidade_linguistica.py \
         --oficial ../Logs/indicadores_chat.json \
+        --controle ../Logs/indicadores_chat_controle.json \
         --scores ../Logs/chat_scores.json
 
 Não altera indicadores nem scores oficiais. Reproduz a lógica do notebook
@@ -17,6 +18,8 @@ import json
 from collections import defaultdict, Counter
 from pathlib import Path
 from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
 
 WEIGHT_SENTIMENT = 8.0 / 15.0
 DEFAULTS = dict(
@@ -62,11 +65,16 @@ def prepare(source: dict[str, Any], control: bool):
             for user, items in source[name].items()
             for item in items
         }
-    lex = {
-        (user, item["period"]): item
-        for user, items in source["lexicalDiversityByPeriod"].items()
-        for item in items
-    }
+    lex = {}
+    for user, items in source["lexicalDiversityByPeriod"].items():
+        for item in items:
+            if "dates" not in item:
+                raise ValueError("Indicadores MATTR antigos: reexecute o pré-processamento.")
+            for day in item["dates"]:
+                key = (user, day)
+                if key in lex:
+                    raise ValueError(f"Blocos MATTR sobrepostos: {key}")
+                lex[key] = item
     keys = sorted(set(blocks["basicLinguistic"]) | set(blocks["sentimentAnalysis"]))
     return [
         {
@@ -75,7 +83,7 @@ def prepare(source: dict[str, Any], control: bool):
             "period": get_period(day, control),
             "basic": blocks["basicLinguistic"].get((user, day), {}),
             "sentiment": blocks["sentimentAnalysis"].get((user, day), {}),
-            "lexical": lex.get((user, get_period(day, control)), {}),
+            "lexical": lex.get((user, day), {}),
         }
         for user, day in keys
     ]
@@ -239,7 +247,8 @@ def markdown(result, validation):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--oficial", type=Path, default=Path("../Logs/indicadores_chat.json"))
+    ap.add_argument("--oficial", type=Path, default=ROOT / "Logs/indicadores_chat.json")
+    ap.add_argument("--controle", type=Path, default=ROOT / "Logs/indicadores_chat_controle.json")
     ap.add_argument("--scores", type=Path, default=None, help="arquivo opcional de scores oficiais para verificar reprodução")
     ap.add_argument("--saida", type=Path, default=Path("relatorio_sensibilidade_linguistica.md"))
     args = ap.parse_args()

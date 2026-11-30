@@ -1,0 +1,422 @@
+{
+  "userId": "CAL003",
+  "dates": [
+    "2026-05-04",
+    "2026-05-12",
+    "2026-05-22",
+    "2026-05-25",
+    "2026-06-01",
+    "2026-06-04",
+    "2026-06-10",
+    "2026-06-11"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL003-0001",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-04T09:02:00",
+      "text": "Preciso consolidar os pedidos de compra recebidos esta manhã e comparar com as notas fiscais dos fornecedores para validar os valores declarados."
+    },
+    {
+      "messageId": "CAL003-0002",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-04T10:03:00",
+      "text": "A resposta anterior contém informações excessivas; poderia resumir apenas os itens pendentes de confirmação?"
+    },
+    {
+      "messageId": "CAL003-0003",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-04T11:29:00",
+      "text": "Após a validação, identifiquei duas divergências nos códigos de produto e preciso de orientação sobre como registrar a correção no sistema interno."
+    },
+    {
+      "messageId": "CAL003-0004",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-04T14:58:00",
+      "text": "Também gostaria de incluir no relatório semanal um resumo das pendências de entrega, considerando os prazos acordados com cada fornecedor."
+    },
+    {
+      "messageId": "CAL003-0033",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-12T08:42:00",
+      "text": "Revisitei o documento do fornecedor Y e constatei que a duplicidade ainda persiste; preciso de orientação sobre a mesclagem automática de registros."
+    },
+    {
+      "messageId": "CAL003-0034",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-12T08:46:00",
+      "text": "Além disso, o pedido 1123 mudou de prioridade para crítico; preciso que o alerta automático seja ativado imediatamente."
+    },
+    {
+      "messageId": "CAL003-0035",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-12T10:25:00",
+      "text": "Solicito a geração de uma planilha que consolide as pendências críticas com seus respectivos responsáveis e prazos atualizados."
+    },
+    {
+      "messageId": "CAL003-0036",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-12T10:43:00",
+      "text": "Notei que a solicitação interna de revisão do cronograma ainda não foi encaminhada ao gestor; poderia providenciar o encaminhamento?"
+    },
+    {
+      "messageId": "CAL003-0037",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-12T12:57:00",
+      "text": "Preciso também validar se o fornecedor Z enviou a documentação fiscal atualizada para o último pedido entregue."
+    },
+    {
+      "messageId": "CAL003-0038",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-12T14:49:00",
+      "text": "Aguardo a confirmação de que o alerta de prioridade foi configurado, para que eu possa prosseguir com o monitoramento diário."
+    },
+    {
+      "messageId": "CAL003-0087",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-22T08:54:00",
+      "text": "Retomei a análise dos documentos do fornecedor V e identifiquei um requisito legal não atendido; preciso instruções para regularizar essa lacuna antes da auditoria interna."
+    },
+    {
+      "messageId": "CAL003-0088",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-22T09:51:00",
+      "text": "A resposta anterior parece ter interpretado que a questão era sobre prazo de entrega, mas a necessidade real é a adequação do campo de certificação ambiental; poderia focar nessa correção?"
+    },
+    {
+      "messageId": "CAL003-0089",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-22T12:37:00",
+      "text": "Aguardo o procedimento detalhado para atualização do campo de certificação, incluindo os formatos aceitos pelo sistema de compliance."
+    },
+    {
+      "messageId": "CAL003-0090",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-22T16:50:00",
+      "text": "Após a implementação, informarei a conclusão para atualização do registro de auditoria."
+    },
+    {
+      "messageId": "CAL003-0091",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T08:47:00",
+      "text": "Bom dia, preciso validar novamente os documentos consolidados do fornecedor Y, pois ainda há registros duplicados que podem impactar a classificação de risco."
+    },
+    {
+      "messageId": "CAL003-0092",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T10:59:00",
+      "text": "Percebi que a resposta anterior não capturou corretamente a parte referente ao campo de certificação ambiental do fornecedor V; poderia rever essa solicitação?"
+    },
+    {
+      "messageId": "CAL003-0093",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T11:21:00",
+      "text": "Além disso, gostaria de confirmar se as regras de alerta automático de prioridade foram ajustadas conforme a última reunião de alinhamento."
+    },
+    {
+      "messageId": "CAL003-0094",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T11:29:00",
+      "text": "Aproveito para solicitar a exportação em lote dos pedidos de compra pendentes, garantindo que o filtro de status esteja correto."
+    },
+    {
+      "messageId": "CAL003-0095",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T13:29:00",
+      "text": "Notei que ainda falta a correção da classificação de risco para o fornecedor X; poderia me indicar o procedimento para aplicar a atualização?"
+    },
+    {
+      "messageId": "CAL003-0096",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T13:35:00",
+      "text": "Estou organizando as solicitações internas para a equipe de finanças e preciso que o assistente gere um resumo dos últimos cinco dias de atividades relacionadas ao fornecedor Y."
+    },
+    {
+      "messageId": "CAL003-0097",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T14:26:00",
+      "text": "Aguardo a confirmação de que a falha de exportação em lote foi resolvida, pois precisamos enviar os dados ao sistema de auditoria até sexta-feira."
+    },
+    {
+      "messageId": "CAL003-0098",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T14:36:00",
+      "text": "Encontrei uma nova pendência: o fornecedor Z enviou documentos incompletos; preciso que sejam sinalizados no dashboard de acompanhamento."
+    },
+    {
+      "messageId": "CAL003-0099",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T15:01:00",
+      "text": "Por favor, inclua no relatório semanal a análise de risco atualizada e as métricas de tempo de resposta para as solicitações de documentos."
+    },
+    {
+      "messageId": "CAL003-0100",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-05-25T16:57:00",
+      "text": "Confirmo que o cronograma de follow‑up revisado está em vigor; caso haja alterações, avise-me imediatamente."
+    },
+    {
+      "messageId": "CAL003-0125",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-01T08:15:00",
+      "text": "Preciso iniciar a conferência dos pedidos de compra recebidos hoje, especialmente os referentes ao fornecedor Y, para validar se as informações de entrega estão corretas."
+    },
+    {
+      "messageId": "CAL003-0126",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-01T10:36:00",
+      "text": "Já havia informado o número da ordem de compra 4587 na mensagem anterior; poderia, por favor, considerar esse dado ao gerar o resumo solicitado?"
+    },
+    {
+      "messageId": "CAL003-0127",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-01T12:40:00",
+      "text": "Além disso, preciso que o assistente verifique a existência de documentos pendentes de assinatura para o fornecedor V nesta semana."
+    },
+    {
+      "messageId": "CAL003-0128",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-01T14:34:00",
+      "text": "Observando a lista de alertas, identifiquei duas regras que ainda apresentam falsos positivos; gostaria de revisar os parâmetros de classificação de risco."
+    },
+    {
+      "messageId": "CAL003-0129",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-01T16:08:00",
+      "text": "Solicito a exportação em lote dos relatórios de acompanhamento já consolidados, porém apenas dos registros que ainda não foram enviados ao auditor."
+    },
+    {
+      "messageId": "CAL003-0130",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-01T16:32:00",
+      "text": "Notei que a planilha de validação final apresenta duplicidades nos campos de CNPJ; poderia sugerir um método de remoção automática?"
+    },
+    {
+      "messageId": "CAL003-0131",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-01T16:48:00",
+      "text": "Confirmo que o cronograma de follow‑up está em vigor, mas preciso ajustar a periodicidade para que inclua revisões quinzenais."
+    },
+    {
+      "messageId": "CAL003-0132",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-01T17:48:00",
+      "text": "A certificação ambiental do fornecedor V foi atualizada; preciso que esse dado seja refletido nos relatórios de compliance."
+    },
+    {
+      "messageId": "CAL003-0133",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-01T17:49:00",
+      "text": "Por fim, gostaria de receber um resumo das pendências críticas para priorizar as ações de hoje."
+    },
+    {
+      "messageId": "CAL003-0147",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T08:06:00",
+      "text": "Iniciei a revisão das pendências de risco alto e identifiquei três casos que requerem atenção imediata; preciso de orientação para priorização."
+    },
+    {
+      "messageId": "CAL003-0148",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T10:56:00",
+      "text": "Sobre a exportação final, há necessidade de dividir o lote em dois arquivos devido ao limite de 5000 linhas por arquivo; poderia preparar essa segmentação?"
+    },
+    {
+      "messageId": "CAL003-0149",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T11:37:00",
+      "text": "A classificação de risco foi revisada conforme sugestão anterior, mas ainda há divergência nos critérios de risco médio; preciso de esclarecimento adicional."
+    },
+    {
+      "messageId": "CAL003-0150",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T12:10:00",
+      "text": "Os documentos consolidados do fornecedor Y foram enviados ao auditor; confirmo o recebimento da notificação de entrega."
+    },
+    {
+      "messageId": "CAL003-0151",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T12:51:00",
+      "text": "Ainda não recebi feedback sobre a validação das duplicidades; poderia verificar se há bloqueios no sistema de upload?"
+    },
+    {
+      "messageId": "CAL003-0152",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T14:18:00",
+      "text": "Ajustei a periodicidade do cronograma de follow‑up para quinzenal; preciso que o assistente atualize o calendário compartilhado."
+    },
+    {
+      "messageId": "CAL003-0153",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T16:17:00",
+      "text": "A certificação ambiental do fornecedor V foi incluída no relatório de compliance; solicito que isso seja refletido nas métricas de sustentabilidade."
+    },
+    {
+      "messageId": "CAL003-0154",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T16:42:00",
+      "text": "Observei que a planilha de alertas contém duas entradas duplicadas que não foram removidas; preciso de correção automática."
+    },
+    {
+      "messageId": "CAL003-0155",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T17:20:00",
+      "text": "Preciso de um resumo das ações concluídas até o momento para incluir no relatório de status semanal."
+    },
+    {
+      "messageId": "CAL003-0156",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-04T17:55:00",
+      "text": "Por fim, solicito que o assistente verifique se há novas solicitações internas pendentes para hoje."
+    },
+    {
+      "messageId": "CAL003-0180",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T10:34:00",
+      "text": "Bom dia, gostaria de saber se a correção das duplicidades dos documentos do fornecedor Z foi concluída conforme o plano de ação anterior."
+    },
+    {
+      "messageId": "CAL003-0181",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T11:30:00",
+      "text": "Preciso ainda que o assistente verifique a integridade dos arquivos exportados antes da auditoria final."
+    },
+    {
+      "messageId": "CAL003-0182",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T11:41:00",
+      "text": "A resposta anterior continha detalhes excessivos sobre a estrutura de arquivos; poderia resumir apenas os pontos críticos necessários para a validação?"
+    },
+    {
+      "messageId": "CAL003-0183",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T12:15:00",
+      "text": "Além disso, necessito de uma confirmação de que todas as regras de alerta foram reaplicadas após a correção das duplicidades."
+    },
+    {
+      "messageId": "CAL003-0184",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T12:38:00",
+      "text": "Existe alguma pendência relacionada ao risco médio que ainda não foi abordada?"
+    },
+    {
+      "messageId": "CAL003-0185",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T13:45:00",
+      "text": "Aproveitando, preciso que o relatório comparativo de regras inclua a coluna de status de validação para cada fornecedor."
+    },
+    {
+      "messageId": "CAL003-0186",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T14:42:00",
+      "text": "A certificação ambiental V ainda aparece desatualizada na interface; poderia verificar se há necessidade de recarregar os metadados?"
+    },
+    {
+      "messageId": "CAL003-0187",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T14:44:00",
+      "text": "Solicito também a atualização do cronograma de follow‑up com as novas prioridades do fornecedor X."
+    },
+    {
+      "messageId": "CAL003-0188",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T16:38:00",
+      "text": "Por favor, indique se há alguma anomalia nos documentos recém‑recebidos que exija atenção imediata."
+    },
+    {
+      "messageId": "CAL003-0189",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-10T17:56:00",
+      "text": "Encerrando o dia, preciso que o checklist reflita todas as atividades concluídas e as pendências remanescentes."
+    },
+    {
+      "messageId": "CAL003-0190",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-11T10:00:00",
+      "text": "Bom dia, preciso confirmar se a exportação aceita pelo auditor foi efetivamente registrada no sistema de logs."
+    },
+    {
+      "messageId": "CAL003-0191",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-11T10:30:00",
+      "text": "Também gostaria de revisar o resumo das regras de alerta aplicadas para garantir que não haja lacunas."
+    },
+    {
+      "messageId": "CAL003-0192",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-11T11:02:00",
+      "text": "Existe alguma atualização sobre as duplicidades restantes nos documentos do fornecedor Z?"
+    },
+    {
+      "messageId": "CAL003-0193",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-11T13:13:00",
+      "text": "Precisamos validar se o risco médio foi recalculado após as últimas alterações nos indicadores."
+    },
+    {
+      "messageId": "CAL003-0194",
+      "userId": "CAL003",
+      "userName": "Colaborador CAL003",
+      "createdAt": "2026-06-11T17:03:00",
+      "text": "Finalize, por favor, a atualização do checklist com as novas informações obtidas hoje."
+    }
+  ],
+  "review_alert_message_ids": []
+}

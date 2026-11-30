@@ -1,0 +1,7 @@
+{
+  "base": "calibracao",
+  "messages": 8000,
+  "profiles": 40,
+  "messages_sha256": "2f6755d8ee04a8e05c0c13d19999eb509f506338526a6de1749a58e825b18f10",
+  "freeze_sha256": "f7dea5cd2858d7368ac3daec328906d4e6ac2cc729043a07b35a18145f82882c"
+}

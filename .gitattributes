@@ -1,0 +1,4 @@
+/Gerador/calibracao/congelamento_calibracao.json -text
+/Gerador/calibracao/resultados/*.json -text
+/Gerador/calibracao/validado/para_analise/*.json -text
+/Gerador/teste/**/*.json -text

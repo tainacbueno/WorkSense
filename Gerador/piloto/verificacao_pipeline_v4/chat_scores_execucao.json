@@ -1,0 +1,8 @@
+{
+  "base": "piloto",
+  "indicators_sha256": "8f88e31d64a67c2e1e126d52d445fad8f47022968a5bcf0004bb112aab2ade7d",
+  "scores_sha256": "f8525f6502ae77ca1b33525466961bfb8d39f4855ad53455d49e0978fafab5b0",
+  "pln_record_sha256": null,
+  "freeze_sha256": null,
+  "score_count": 120
+}

@@ -1,0 +1,120 @@
+{
+  "dimension": "profissional",
+  "scores_sha256": "4c5ee3f4d3595f081290b2c8318a0b697533afab46e547aeaff56f6c4dfd3157",
+  "indicators_sha256": "01a17351e959b2e9c87edbae5a4425e150be22fa4b58c65aa5f4af2e77e24bb1",
+  "script_sha256": "32137fa4d7faed52bfb089bca678bb76e66c4e3a413f457b33c70ddc6a8d22a9",
+  "modules_sha256": {
+    "score_funcoes_originais.py": "538418ddc5f4da60637420c1706601640b6f18c7720fdb8a4e74ba85ea157a19",
+    "avaliar_sinalizacoes.py": "b4d686736fcdb5661cdf61a1127c994c3bd0e3a78b85a53a136cedc9ed5491e7"
+  },
+  "profiles": {
+    "member-perfil-a": {
+      "composto": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "pontualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      }
+    },
+    "member-perfil-b": {
+      "composto": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "pontualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      }
+    },
+    "member-perfil-c": {
+      "composto": {
+        "reference": "95.1",
+        "comparison": "70.47",
+        "drop": "24.63"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "87.74",
+        "comparison": "36.67",
+        "drop": "51.07"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "88.0",
+        "drop": "12.0"
+      },
+      "pontualidade": {
+        "reference": "71.4300",
+        "comparison": "25.00",
+        "drop": "46.4300"
+      }
+    },
+    "member-perfil-d": {
+      "composto": {
+        "reference": "100.0",
+        "comparison": "81.93",
+        "drop": "18.07"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "100.0",
+        "comparison": "69.42",
+        "drop": "30.58"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "83.33",
+        "drop": "16.67"
+      },
+      "pontualidade": {
+        "reference": "100.0",
+        "comparison": "60.0",
+        "drop": "40.0"
+      }
+    }
+  }
+}

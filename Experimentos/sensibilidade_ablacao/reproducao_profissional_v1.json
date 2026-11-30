@@ -1,0 +1,336 @@
+{
+  "dimension": "profissional",
+  "scores_sha256": "a378bb95e9f31b715355ba3980041635415f1d8c9edd64d6471f8fc94efb13a2",
+  "indicators_sha256": "bd88f6cb9287ac5a62c6f6e17295920aaad89a272774e49365574c195d5d6b20",
+  "script_sha256": "32137fa4d7faed52bfb089bca678bb76e66c4e3a413f457b33c70ddc6a8d22a9",
+  "modules_sha256": {
+    "score_funcoes_originais.py": "538418ddc5f4da60637420c1706601640b6f18c7720fdb8a4e74ba85ea157a19",
+    "avaliar_sinalizacoes.py": "b4d686736fcdb5661cdf61a1127c994c3bd0e3a78b85a53a136cedc9ed5491e7"
+  },
+  "profiles": {
+    "PP001": {
+      "composto": {
+        "reference": "100.0",
+        "comparison": "93.33",
+        "drop": "6.67"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "100.0",
+        "comparison": "83.33",
+        "drop": "16.67"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "pontualidade": {
+        "reference": "100.0",
+        "comparison": "83.3300",
+        "drop": "16.6700"
+      }
+    },
+    "PP002": {
+      "composto": {
+        "reference": "100.0",
+        "comparison": "86.13",
+        "drop": "13.87"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "100.0",
+        "comparison": "65.33",
+        "drop": "34.67"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "pontualidade": {
+        "reference": "100.0",
+        "comparison": "80.0",
+        "drop": "20.0"
+      }
+    },
+    "PP003": {
+      "composto": {
+        "reference": "94.0",
+        "comparison": "92.17",
+        "drop": "1.83"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "90.83",
+        "comparison": "80.42",
+        "drop": "10.41"
+      },
+      "qualidade": {
+        "reference": "93.33",
+        "comparison": "100.0",
+        "drop": "-6.67"
+      },
+      "pontualidade": {
+        "reference": "83.3300",
+        "comparison": "66.6700",
+        "drop": "16.6600"
+      }
+    },
+    "PP004": {
+      "composto": {
+        "reference": "95.33",
+        "comparison": "100.0",
+        "drop": "-4.67"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "88.33",
+        "comparison": "100.0",
+        "drop": "-11.67"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "pontualidade": {
+        "reference": "83.3300",
+        "comparison": "100.0",
+        "drop": "-16.6700"
+      }
+    },
+    "PP005": {
+      "composto": {
+        "reference": "92.83",
+        "comparison": "100.0",
+        "drop": "-7.17"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "90.83",
+        "comparison": "100.0",
+        "drop": "-9.17"
+      },
+      "qualidade": {
+        "reference": "90.0",
+        "comparison": "100.0",
+        "drop": "-10.0"
+      },
+      "pontualidade": {
+        "reference": "83.3300",
+        "comparison": "100.0",
+        "drop": "-16.6700"
+      }
+    },
+    "PP006": {
+      "composto": {
+        "reference": "95.33",
+        "comparison": "78.73",
+        "drop": "16.60"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "88.33",
+        "comparison": "57.33",
+        "drop": "31.00"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "88.0",
+        "drop": "12.0"
+      },
+      "pontualidade": {
+        "reference": "83.3300",
+        "comparison": "60.0",
+        "drop": "23.3300"
+      }
+    },
+    "PP007": {
+      "composto": {
+        "reference": "96.5",
+        "comparison": "91.0",
+        "drop": "5.5"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "100.0",
+        "comparison": "83.33",
+        "drop": "16.67"
+      },
+      "qualidade": {
+        "reference": "90.0",
+        "comparison": "93.33",
+        "drop": "-3.33"
+      },
+      "pontualidade": {
+        "reference": "100.0",
+        "comparison": "83.3300",
+        "drop": "16.6700"
+      }
+    },
+    "PP008": {
+      "composto": {
+        "reference": "96.33",
+        "comparison": "86.13",
+        "drop": "10.20"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "90.83",
+        "comparison": "65.33",
+        "drop": "25.50"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "pontualidade": {
+        "reference": "83.3300",
+        "comparison": "80.0",
+        "drop": "3.3300"
+      }
+    },
+    "PP009": {
+      "composto": {
+        "reference": "100.0",
+        "comparison": "82.93",
+        "drop": "17.07"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "100.0",
+        "comparison": "57.33",
+        "drop": "42.67"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "pontualidade": {
+        "reference": "100.0",
+        "comparison": "60.0",
+        "drop": "40.0"
+      }
+    },
+    "PP010": {
+      "composto": {
+        "reference": "96.5",
+        "comparison": "100.0",
+        "drop": "-3.5"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "qualidade": {
+        "reference": "90.0",
+        "comparison": "100.0",
+        "drop": "-10.0"
+      },
+      "pontualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      }
+    },
+    "PP011": {
+      "composto": {
+        "reference": "96.33",
+        "comparison": "95.33",
+        "drop": "1.00"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "90.83",
+        "comparison": "88.33",
+        "drop": "2.50"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "pontualidade": {
+        "reference": "83.3300",
+        "comparison": "83.3300",
+        "drop": "0.0000"
+      }
+    },
+    "PP012": {
+      "composto": {
+        "reference": "100.0",
+        "comparison": "88.17",
+        "drop": "11.83"
+      },
+      "progresso": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0"
+      },
+      "prazo": {
+        "reference": "100.0",
+        "comparison": "79.17",
+        "drop": "20.83"
+      },
+      "qualidade": {
+        "reference": "100.0",
+        "comparison": "90.0",
+        "drop": "10.0"
+      },
+      "pontualidade": {
+        "reference": "100.0",
+        "comparison": "66.6700",
+        "drop": "33.3300"
+      }
+    }
+  }
+}

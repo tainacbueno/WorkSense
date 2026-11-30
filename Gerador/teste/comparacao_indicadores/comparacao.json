@@ -1,0 +1,3161 @@
+{
+  "analysis": "complementary_after_label_disclosure",
+  "freeze_sha256": "ec89a1c4cbaf5ab8ea7f42f84d773972d3763f8e00768118909a6b1f01e06a6c",
+  "official_evaluation_sha256": "c2256a84de1eafd584e43f1dce4ef996744b7635a069b7d009e7bf7473f2ff8b",
+  "labels_sha256": "2e602f83e418e22f09df24ecdf76fea74804c7ae536f5daa7f7d84d2315bfc02",
+  "prediction_hashes": {
+    "comunicacional": "b1ef538d99d563f18c6b1a4b9c8552224f775c4c778fbe8a208b3958b54cd23f",
+    "profissional": "798b6c8ec788f89c93623a856b39af9473e145c896813340a6d830a32cefc83e"
+  },
+  "source_sha256": {
+    "cal_scores": "b360196ae2a03980b870fb6931484a12985b25c1addbd54f9d7be72b08852850",
+    "cal_indicators": "9921c75703086e2f611858aa074fc9dc00188245120ed3b8fd6067cdf5417460",
+    "tst_scores": "87c95fecbf220a441711f16fcdfcf40f6630dc73d32533e05887d3963ecc0eba",
+    "tst_indicators": "0c44c0cc27d67dbaa4c32e89cb3f0b7ede549c0a16874065d25175fb7f17a4a2",
+    "prof_scores": "9a92c4c6c7c2292541ea4486848f23b7ca157f6b65c17dc1487e7fb631b44263"
+  },
+  "script_sha256": "e2e38302b3bcbec570246d1f5512af217902527d9af5bc8c897a484ab90c1666",
+  "notes": "Pesos iguais: media exata dos componentes exportados, sem arredondamento adicional. Frequencia: queda unilateral da media diaria de mensagens. CAL por alternativa; profissional: 7 pontos para todas as alternativas, sem equivalencia de falsos positivos garantida.",
+  "results": [
+    {
+      "dimension": "comunicacional",
+      "configuration": "Score original",
+      "threshold": "4.9915",
+      "rule": ">",
+      "unit": "points",
+      "cal_flags": 1,
+      "matrix": {
+        "TP": 2,
+        "FN": 18,
+        "FP": 1,
+        "TN": 19
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 2,
+        "estimate": 0.1,
+        "ci95": [
+          0.027866481213768224,
+          0.3010336452284873
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 19,
+        "estimate": 0.95,
+        "ci95": [
+          0.763868806553258,
+          0.9911185511992047
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "66.416",
+          "comparison": "62.126",
+          "drop": "4.290",
+          "margin": "-0.7015",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "66.826",
+          "comparison": "66.312",
+          "drop": "0.514",
+          "margin": "-4.4775",
+          "flag": false
+        },
+        "TST003": {
+          "reference": "65.8245",
+          "comparison": "60.588",
+          "drop": "5.2365",
+          "margin": "0.2450",
+          "flag": true
+        },
+        "TST004": {
+          "reference": "68.9335",
+          "comparison": "65.839",
+          "drop": "3.0945",
+          "margin": "-1.8970",
+          "flag": false
+        },
+        "TST005": {
+          "reference": "66.5475",
+          "comparison": "63.418",
+          "drop": "3.1295",
+          "margin": "-1.8620",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "66.822",
+          "comparison": "63.486",
+          "drop": "3.336",
+          "margin": "-1.6555",
+          "flag": false
+        },
+        "TST007": {
+          "reference": "67.2945",
+          "comparison": "67.413",
+          "drop": "-0.1185",
+          "margin": "-5.1100",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "67.4925",
+          "comparison": "66.451",
+          "drop": "1.0415",
+          "margin": "-3.9500",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "67.73",
+          "comparison": "65.138",
+          "drop": "2.592",
+          "margin": "-2.3995",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "65.9305",
+          "comparison": "67.784",
+          "drop": "-1.8535",
+          "margin": "-6.8450",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "62.66",
+          "comparison": "67.002",
+          "drop": "-4.342",
+          "margin": "-9.3335",
+          "flag": false
+        },
+        "TST012": {
+          "reference": "66.9765",
+          "comparison": "62.649",
+          "drop": "4.3275",
+          "margin": "-0.6640",
+          "flag": false
+        },
+        "TST013": {
+          "reference": "64.385",
+          "comparison": "65.861",
+          "drop": "-1.476",
+          "margin": "-6.4675",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "68.1475",
+          "comparison": "65.298",
+          "drop": "2.8495",
+          "margin": "-2.1420",
+          "flag": false
+        },
+        "TST015": {
+          "reference": "65.5125",
+          "comparison": "66.897",
+          "drop": "-1.3845",
+          "margin": "-6.3760",
+          "flag": false
+        },
+        "TST016": {
+          "reference": "64.8265",
+          "comparison": "62.581",
+          "drop": "2.2455",
+          "margin": "-2.7460",
+          "flag": false
+        },
+        "TST017": {
+          "reference": "67.5775",
+          "comparison": "60.818",
+          "drop": "6.7595",
+          "margin": "1.7680",
+          "flag": true
+        },
+        "TST018": {
+          "reference": "69.054",
+          "comparison": "68.356",
+          "drop": "0.698",
+          "margin": "-4.2935",
+          "flag": false
+        },
+        "TST019": {
+          "reference": "67.7245",
+          "comparison": "66.975",
+          "drop": "0.7495",
+          "margin": "-4.2420",
+          "flag": false
+        },
+        "TST020": {
+          "reference": "65.3015",
+          "comparison": "64.574",
+          "drop": "0.7275",
+          "margin": "-4.2640",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "66.5975",
+          "comparison": "66.635",
+          "drop": "-0.0375",
+          "margin": "-5.0290",
+          "flag": false
+        },
+        "TST022": {
+          "reference": "67.247",
+          "comparison": "67.204",
+          "drop": "0.043",
+          "margin": "-4.9485",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "65.5895",
+          "comparison": "65.455",
+          "drop": "0.1345",
+          "margin": "-4.8570",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "66.192",
+          "comparison": "68.872",
+          "drop": "-2.680",
+          "margin": "-7.6715",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "63.096",
+          "comparison": "64.697",
+          "drop": "-1.601",
+          "margin": "-6.5925",
+          "flag": false
+        },
+        "TST026": {
+          "reference": "66.6165",
+          "comparison": "69.113",
+          "drop": "-2.4965",
+          "margin": "-7.4880",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "63.621",
+          "comparison": "67.227",
+          "drop": "-3.606",
+          "margin": "-8.5975",
+          "flag": false
+        },
+        "TST028": {
+          "reference": "67.889",
+          "comparison": "67.993",
+          "drop": "-0.104",
+          "margin": "-5.0955",
+          "flag": false
+        },
+        "TST029": {
+          "reference": "68.3055",
+          "comparison": "54.767",
+          "drop": "13.5385",
+          "margin": "8.5470",
+          "flag": true
+        },
+        "TST030": {
+          "reference": "67.161",
+          "comparison": "64.939",
+          "drop": "2.222",
+          "margin": "-2.7695",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "61.106",
+          "comparison": "65.106",
+          "drop": "-4.000",
+          "margin": "-8.9915",
+          "flag": false
+        },
+        "TST032": {
+          "reference": "67.831",
+          "comparison": "65.515",
+          "drop": "2.316",
+          "margin": "-2.6755",
+          "flag": false
+        },
+        "TST033": {
+          "reference": "66.341",
+          "comparison": "67.24",
+          "drop": "-0.899",
+          "margin": "-5.8905",
+          "flag": false
+        },
+        "TST034": {
+          "reference": "68.8905",
+          "comparison": "65.893",
+          "drop": "2.9975",
+          "margin": "-1.9940",
+          "flag": false
+        },
+        "TST035": {
+          "reference": "64.183",
+          "comparison": "67.474",
+          "drop": "-3.291",
+          "margin": "-8.2825",
+          "flag": false
+        },
+        "TST036": {
+          "reference": "66.1645",
+          "comparison": "67.223",
+          "drop": "-1.0585",
+          "margin": "-6.0500",
+          "flag": false
+        },
+        "TST037": {
+          "reference": "66.4515",
+          "comparison": "62.977",
+          "drop": "3.4745",
+          "margin": "-1.5170",
+          "flag": false
+        },
+        "TST038": {
+          "reference": "68.577",
+          "comparison": "63.673",
+          "drop": "4.904",
+          "margin": "-0.0875",
+          "flag": false
+        },
+        "TST039": {
+          "reference": "66.345",
+          "comparison": "64.105",
+          "drop": "2.240",
+          "margin": "-2.7515",
+          "flag": false
+        },
+        "TST040": {
+          "reference": "64.171",
+          "comparison": "69.377",
+          "drop": "-5.206",
+          "margin": "-10.1975",
+          "flag": false
+        }
+      }
+    },
+    {
+      "dimension": "comunicacional",
+      "configuration": "Pesos iguais",
+      "threshold": "5.32325",
+      "rule": ">",
+      "unit": "points",
+      "cal_flags": 1,
+      "matrix": {
+        "TP": 2,
+        "FN": 18,
+        "FP": 1,
+        "TN": 19
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 2,
+        "estimate": 0.1,
+        "ci95": [
+          0.027866481213768224,
+          0.3010336452284873
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 19,
+        "estimate": 0.95,
+        "ci95": [
+          0.763868806553258,
+          0.9911185511992047
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "67.646",
+          "comparison": "63.1905",
+          "drop": "4.4555",
+          "margin": "-0.86775",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "68.09275",
+          "comparison": "67.6295",
+          "drop": "0.46325",
+          "margin": "-4.86000",
+          "flag": false
+        },
+        "TST003": {
+          "reference": "67.21775",
+          "comparison": "61.508",
+          "drop": "5.70975",
+          "margin": "0.38650",
+          "flag": true
+        },
+        "TST004": {
+          "reference": "70.3945",
+          "comparison": "67.1685",
+          "drop": "3.2260",
+          "margin": "-2.09725",
+          "flag": false
+        },
+        "TST005": {
+          "reference": "67.91375",
+          "comparison": "64.6085",
+          "drop": "3.30525",
+          "margin": "-2.01800",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "68.1525",
+          "comparison": "64.5555",
+          "drop": "3.5970",
+          "margin": "-1.72625",
+          "flag": false
+        },
+        "TST007": {
+          "reference": "68.6755",
+          "comparison": "68.7685",
+          "drop": "-0.0930",
+          "margin": "-5.41625",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "68.84525",
+          "comparison": "67.7405",
+          "drop": "1.10475",
+          "margin": "-4.21850",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "69.11275",
+          "comparison": "66.3465",
+          "drop": "2.76625",
+          "margin": "-2.55700",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "67.24975",
+          "comparison": "69.308",
+          "drop": "-2.05825",
+          "margin": "-7.38150",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "63.72025",
+          "comparison": "68.4655",
+          "drop": "-4.74525",
+          "margin": "-10.06850",
+          "flag": false
+        },
+        "TST012": {
+          "reference": "68.40925",
+          "comparison": "63.7055",
+          "drop": "4.70375",
+          "margin": "-0.61950",
+          "flag": false
+        },
+        "TST013": {
+          "reference": "65.576",
+          "comparison": "67.1915",
+          "drop": "-1.6155",
+          "margin": "-6.93875",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "69.58825",
+          "comparison": "66.5585",
+          "drop": "3.02975",
+          "margin": "-2.29350",
+          "flag": false
+        },
+        "TST015": {
+          "reference": "66.8845",
+          "comparison": "68.3085",
+          "drop": "-1.4240",
+          "margin": "-6.74725",
+          "flag": false
+        },
+        "TST016": {
+          "reference": "66.02025",
+          "comparison": "63.6555",
+          "drop": "2.36475",
+          "margin": "-2.95850",
+          "flag": false
+        },
+        "TST017": {
+          "reference": "69.08825",
+          "comparison": "61.8205",
+          "drop": "7.26775",
+          "margin": "1.94450",
+          "flag": true
+        },
+        "TST018": {
+          "reference": "70.54525",
+          "comparison": "69.8095",
+          "drop": "0.73575",
+          "margin": "-4.58750",
+          "flag": false
+        },
+        "TST019": {
+          "reference": "69.1285",
+          "comparison": "68.281",
+          "drop": "0.8475",
+          "margin": "-4.47575",
+          "flag": false
+        },
+        "TST020": {
+          "reference": "66.583",
+          "comparison": "65.7995",
+          "drop": "0.7835",
+          "margin": "-4.53975",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "67.92575",
+          "comparison": "67.986",
+          "drop": "-0.06025",
+          "margin": "-5.38350",
+          "flag": false
+        },
+        "TST022": {
+          "reference": "68.65725",
+          "comparison": "68.658",
+          "drop": "-0.00075",
+          "margin": "-5.32400",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "66.86475",
+          "comparison": "66.7335",
+          "drop": "0.13125",
+          "margin": "-5.19200",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "67.537",
+          "comparison": "70.3355",
+          "drop": "-2.7985",
+          "margin": "-8.12175",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "64.27725",
+          "comparison": "65.9305",
+          "drop": "-1.65325",
+          "margin": "-6.97650",
+          "flag": false
+        },
+        "TST026": {
+          "reference": "67.92625",
+          "comparison": "70.592",
+          "drop": "-2.66575",
+          "margin": "-7.98900",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "64.83825",
+          "comparison": "68.532",
+          "drop": "-3.69375",
+          "margin": "-9.01700",
+          "flag": false
+        },
+        "TST028": {
+          "reference": "69.308",
+          "comparison": "69.4545",
+          "drop": "-0.1465",
+          "margin": "-5.46975",
+          "flag": false
+        },
+        "TST029": {
+          "reference": "69.76975",
+          "comparison": "55.209",
+          "drop": "14.56075",
+          "margin": "9.23750",
+          "flag": true
+        },
+        "TST030": {
+          "reference": "68.5755",
+          "comparison": "66.1815",
+          "drop": "2.3940",
+          "margin": "-2.92925",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "62.1385",
+          "comparison": "66.304",
+          "drop": "-4.1655",
+          "margin": "-9.48875",
+          "flag": false
+        },
+        "TST032": {
+          "reference": "69.21325",
+          "comparison": "66.760",
+          "drop": "2.45325",
+          "margin": "-2.87000",
+          "flag": false
+        },
+        "TST033": {
+          "reference": "67.644",
+          "comparison": "68.625",
+          "drop": "-0.981",
+          "margin": "-6.30425",
+          "flag": false
+        },
+        "TST034": {
+          "reference": "70.4045",
+          "comparison": "67.203",
+          "drop": "3.2015",
+          "margin": "-2.12175",
+          "flag": false
+        },
+        "TST035": {
+          "reference": "65.369",
+          "comparison": "68.858",
+          "drop": "-3.489",
+          "margin": "-8.81225",
+          "flag": false
+        },
+        "TST036": {
+          "reference": "67.4655",
+          "comparison": "68.634",
+          "drop": "-1.1685",
+          "margin": "-6.49175",
+          "flag": false
+        },
+        "TST037": {
+          "reference": "67.86325",
+          "comparison": "64.1525",
+          "drop": "3.71075",
+          "margin": "-1.61250",
+          "flag": false
+        },
+        "TST038": {
+          "reference": "70.06825",
+          "comparison": "64.7925",
+          "drop": "5.27575",
+          "margin": "-0.04750",
+          "flag": false
+        },
+        "TST039": {
+          "reference": "67.7065",
+          "comparison": "65.3715",
+          "drop": "2.3350",
+          "margin": "-2.98825",
+          "flag": false
+        },
+        "TST040": {
+          "reference": "65.35775",
+          "comparison": "70.9165",
+          "drop": "-5.55875",
+          "margin": "-10.88200",
+          "flag": false
+        }
+      }
+    },
+    {
+      "dimension": "comunicacional",
+      "configuration": "Sentimento",
+      "threshold": "3.1015",
+      "rule": ">",
+      "unit": "points",
+      "cal_flags": 1,
+      "matrix": {
+        "TP": 0,
+        "FN": 20,
+        "FP": 0,
+        "TN": 20
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 0,
+        "estimate": 0.0,
+        "ci95": [
+          0,
+          0.16112515805281938
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 20,
+        "estimate": 1.0,
+        "ci95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "49.1865",
+          "comparison": "47.259",
+          "drop": "1.9275",
+          "margin": "-1.1740",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "49.115",
+          "comparison": "47.835",
+          "drop": "1.280",
+          "margin": "-1.8215",
+          "flag": false
+        },
+        "TST003": {
+          "reference": "46.331",
+          "comparison": "47.703",
+          "drop": "-1.372",
+          "margin": "-4.4735",
+          "flag": false
+        },
+        "TST004": {
+          "reference": "48.4735",
+          "comparison": "47.231",
+          "drop": "1.2425",
+          "margin": "-1.8590",
+          "flag": false
+        },
+        "TST005": {
+          "reference": "47.409",
+          "comparison": "46.77",
+          "drop": "0.639",
+          "margin": "-2.4625",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "48.201",
+          "comparison": "48.489",
+          "drop": "-0.288",
+          "margin": "-3.3895",
+          "flag": false
+        },
+        "TST007": {
+          "reference": "47.966",
+          "comparison": "48.433",
+          "drop": "-0.467",
+          "margin": "-3.5685",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "48.579",
+          "comparison": "48.382",
+          "drop": "0.197",
+          "margin": "-2.9045",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "48.37",
+          "comparison": "48.215",
+          "drop": "0.155",
+          "margin": "-2.9465",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "47.454",
+          "comparison": "46.465",
+          "drop": "0.989",
+          "margin": "-2.1125",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "47.798",
+          "comparison": "46.531",
+          "drop": "1.267",
+          "margin": "-1.8345",
+          "flag": false
+        },
+        "TST012": {
+          "reference": "46.9235",
+          "comparison": "47.855",
+          "drop": "-0.9315",
+          "margin": "-4.0330",
+          "flag": false
+        },
+        "TST013": {
+          "reference": "47.6855",
+          "comparison": "47.284",
+          "drop": "0.4015",
+          "margin": "-2.7000",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "47.9745",
+          "comparison": "47.649",
+          "drop": "0.3255",
+          "margin": "-2.7760",
+          "flag": false
+        },
+        "TST015": {
+          "reference": "46.3125",
+          "comparison": "47.123",
+          "drop": "-0.8105",
+          "margin": "-3.9120",
+          "flag": false
+        },
+        "TST016": {
+          "reference": "48.1185",
+          "comparison": "47.554",
+          "drop": "0.5645",
+          "margin": "-2.5370",
+          "flag": false
+        },
+        "TST017": {
+          "reference": "46.4375",
+          "comparison": "46.783",
+          "drop": "-0.3455",
+          "margin": "-3.4470",
+          "flag": false
+        },
+        "TST018": {
+          "reference": "48.1715",
+          "comparison": "48.031",
+          "drop": "0.1405",
+          "margin": "-2.9610",
+          "flag": false
+        },
+        "TST019": {
+          "reference": "48.0605",
+          "comparison": "48.671",
+          "drop": "-0.6105",
+          "margin": "-3.7120",
+          "flag": false
+        },
+        "TST020": {
+          "reference": "47.3665",
+          "comparison": "47.433",
+          "drop": "-0.0665",
+          "margin": "-3.1680",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "47.9915",
+          "comparison": "47.751",
+          "drop": "0.2405",
+          "margin": "-2.8610",
+          "flag": false
+        },
+        "TST022": {
+          "reference": "47.4875",
+          "comparison": "46.813",
+          "drop": "0.6745",
+          "margin": "-2.4270",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "47.72",
+          "comparison": "47.566",
+          "drop": "0.154",
+          "margin": "-2.9475",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "47.3645",
+          "comparison": "48.365",
+          "drop": "-1.0005",
+          "margin": "-4.1020",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "46.5275",
+          "comparison": "47.397",
+          "drop": "-0.8695",
+          "margin": "-3.9710",
+          "flag": false
+        },
+        "TST026": {
+          "reference": "48.285",
+          "comparison": "48.415",
+          "drop": "-0.130",
+          "margin": "-3.2315",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "46.5665",
+          "comparison": "48.97",
+          "drop": "-2.4035",
+          "margin": "-5.5050",
+          "flag": false
+        },
+        "TST028": {
+          "reference": "48.027",
+          "comparison": "47.512",
+          "drop": "0.515",
+          "margin": "-2.5865",
+          "flag": false
+        },
+        "TST029": {
+          "reference": "47.789",
+          "comparison": "48.58",
+          "drop": "-0.791",
+          "margin": "-3.8925",
+          "flag": false
+        },
+        "TST030": {
+          "reference": "47.3595",
+          "comparison": "47.587",
+          "drop": "-0.2275",
+          "margin": "-3.3290",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "46.6575",
+          "comparison": "48.354",
+          "drop": "-1.6965",
+          "margin": "-4.7980",
+          "flag": false
+        },
+        "TST032": {
+          "reference": "48.4865",
+          "comparison": "48.102",
+          "drop": "0.3845",
+          "margin": "-2.7170",
+          "flag": false
+        },
+        "TST033": {
+          "reference": "48.093",
+          "comparison": "47.825",
+          "drop": "0.268",
+          "margin": "-2.8335",
+          "flag": false
+        },
+        "TST034": {
+          "reference": "47.682",
+          "comparison": "47.568",
+          "drop": "0.114",
+          "margin": "-2.9875",
+          "flag": false
+        },
+        "TST035": {
+          "reference": "47.58",
+          "comparison": "48.106",
+          "drop": "-0.526",
+          "margin": "-3.6275",
+          "flag": false
+        },
+        "TST036": {
+          "reference": "47.966",
+          "comparison": "47.499",
+          "drop": "0.467",
+          "margin": "-2.6345",
+          "flag": false
+        },
+        "TST037": {
+          "reference": "46.6855",
+          "comparison": "46.521",
+          "drop": "0.1645",
+          "margin": "-2.9370",
+          "flag": false
+        },
+        "TST038": {
+          "reference": "47.711",
+          "comparison": "48.005",
+          "drop": "-0.294",
+          "margin": "-3.3955",
+          "flag": false
+        },
+        "TST039": {
+          "reference": "47.288",
+          "comparison": "46.384",
+          "drop": "0.904",
+          "margin": "-2.1975",
+          "flag": false
+        },
+        "TST040": {
+          "reference": "47.5695",
+          "comparison": "47.835",
+          "drop": "-0.2655",
+          "margin": "-3.3670",
+          "flag": false
+        }
+      }
+    },
+    {
+      "dimension": "comunicacional",
+      "configuration": "Proximidade Linguistica",
+      "threshold": "10.3225",
+      "rule": ">",
+      "unit": "points",
+      "cal_flags": 1,
+      "matrix": {
+        "TP": 2,
+        "FN": 18,
+        "FP": 3,
+        "TN": 17
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 2,
+        "estimate": 0.1,
+        "ci95": [
+          0.027866481213768224,
+          0.3010336452284873
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 17,
+        "estimate": 0.85,
+        "ci95": [
+          0.6395811352592431,
+          0.9476312541037835
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "86.1055",
+          "comparison": "79.122",
+          "drop": "6.9835",
+          "margin": "-3.3390",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "87.0705",
+          "comparison": "87.424",
+          "drop": "-0.3535",
+          "margin": "-10.6760",
+          "flag": false
+        },
+        "TST003": {
+          "reference": "88.1045",
+          "comparison": "75.313",
+          "drop": "12.7915",
+          "margin": "2.4690",
+          "flag": true
+        },
+        "TST004": {
+          "reference": "92.3155",
+          "comparison": "87.106",
+          "drop": "5.2095",
+          "margin": "-5.1130",
+          "flag": false
+        },
+        "TST005": {
+          "reference": "88.4185",
+          "comparison": "82.447",
+          "drop": "5.9715",
+          "margin": "-4.3510",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "88.104",
+          "comparison": "80.622",
+          "drop": "7.482",
+          "margin": "-2.8405",
+          "flag": false
+        },
+        "TST007": {
+          "reference": "89.385",
+          "comparison": "89.104",
+          "drop": "0.281",
+          "margin": "-10.0415",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "89.1115",
+          "comparison": "87.099",
+          "drop": "2.0125",
+          "margin": "-8.3100",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "89.8555",
+          "comparison": "84.478",
+          "drop": "5.3775",
+          "margin": "-4.9450",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "87.0455",
+          "comparison": "92.151",
+          "drop": "-5.1055",
+          "margin": "-15.4280",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "79.6425",
+          "comparison": "90.40",
+          "drop": "-10.7575",
+          "margin": "-21.0800",
+          "flag": false
+        },
+        "TST012": {
+          "reference": "89.895",
+          "comparison": "79.556",
+          "drop": "10.339",
+          "margin": "0.0165",
+          "flag": true
+        },
+        "TST013": {
+          "reference": "83.4665",
+          "comparison": "87.099",
+          "drop": "-3.6325",
+          "margin": "-13.9550",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "91.202",
+          "comparison": "85.468",
+          "drop": "5.734",
+          "margin": "-4.5885",
+          "flag": false
+        },
+        "TST015": {
+          "reference": "87.4565",
+          "comparison": "89.494",
+          "drop": "-2.0375",
+          "margin": "-12.3600",
+          "flag": false
+        },
+        "TST016": {
+          "reference": "83.922",
+          "comparison": "79.757",
+          "drop": "4.165",
+          "margin": "-6.1575",
+          "flag": false
+        },
+        "TST017": {
+          "reference": "91.739",
+          "comparison": "76.858",
+          "drop": "14.881",
+          "margin": "4.5585",
+          "flag": true
+        },
+        "TST018": {
+          "reference": "92.919",
+          "comparison": "91.588",
+          "drop": "1.331",
+          "margin": "-8.9915",
+          "flag": false
+        },
+        "TST019": {
+          "reference": "90.1965",
+          "comparison": "87.891",
+          "drop": "2.3055",
+          "margin": "-8.0170",
+          "flag": false
+        },
+        "TST020": {
+          "reference": "85.7995",
+          "comparison": "84.166",
+          "drop": "1.6335",
+          "margin": "-8.6890",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "87.86",
+          "comparison": "88.221",
+          "drop": "-0.361",
+          "margin": "-10.6835",
+          "flag": false
+        },
+        "TST022": {
+          "reference": "89.827",
+          "comparison": "90.503",
+          "drop": "-0.676",
+          "margin": "-10.9985",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "86.0095",
+          "comparison": "85.901",
+          "drop": "0.1085",
+          "margin": "-10.2140",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "87.7095",
+          "comparison": "92.306",
+          "drop": "-4.5965",
+          "margin": "-14.9190",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "82.027",
+          "comparison": "84.464",
+          "drop": "-2.437",
+          "margin": "-12.7595",
+          "flag": false
+        },
+        "TST026": {
+          "reference": "87.5675",
+          "comparison": "92.769",
+          "drop": "-5.2015",
+          "margin": "-15.5240",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "83.11",
+          "comparison": "88.094",
+          "drop": "-4.984",
+          "margin": "-15.3065",
+          "flag": false
+        },
+        "TST028": {
+          "reference": "90.589",
+          "comparison": "91.397",
+          "drop": "-0.808",
+          "margin": "-11.1305",
+          "flag": false
+        },
+        "TST029": {
+          "reference": "91.7505",
+          "comparison": "61.838",
+          "drop": "29.9125",
+          "margin": "19.5900",
+          "flag": true
+        },
+        "TST030": {
+          "reference": "89.7915",
+          "comparison": "84.776",
+          "drop": "5.0155",
+          "margin": "-5.3070",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "77.6195",
+          "comparison": "84.254",
+          "drop": "-6.6345",
+          "margin": "-16.9570",
+          "flag": false
+        },
+        "TST032": {
+          "reference": "89.94",
+          "comparison": "85.418",
+          "drop": "4.522",
+          "margin": "-5.8005",
+          "flag": false
+        },
+        "TST033": {
+          "reference": "87.195",
+          "comparison": "89.425",
+          "drop": "-2.230",
+          "margin": "-12.5525",
+          "flag": false
+        },
+        "TST034": {
+          "reference": "93.127",
+          "comparison": "86.838",
+          "drop": "6.289",
+          "margin": "-4.0335",
+          "flag": false
+        },
+        "TST035": {
+          "reference": "83.158",
+          "comparison": "89.61",
+          "drop": "-6.452",
+          "margin": "-16.7745",
+          "flag": false
+        },
+        "TST036": {
+          "reference": "86.965",
+          "comparison": "89.769",
+          "drop": "-2.804",
+          "margin": "-13.1265",
+          "flag": false
+        },
+        "TST037": {
+          "reference": "89.041",
+          "comparison": "81.784",
+          "drop": "7.257",
+          "margin": "-3.0655",
+          "flag": false
+        },
+        "TST038": {
+          "reference": "92.4255",
+          "comparison": "81.58",
+          "drop": "10.8455",
+          "margin": "0.5230",
+          "flag": true
+        },
+        "TST039": {
+          "reference": "88.125",
+          "comparison": "84.359",
+          "drop": "3.766",
+          "margin": "-6.5565",
+          "flag": false
+        },
+        "TST040": {
+          "reference": "83.146",
+          "comparison": "93.998",
+          "drop": "-10.852",
+          "margin": "-21.1745",
+          "flag": false
+        }
+      }
+    },
+    {
+      "dimension": "comunicacional",
+      "configuration": "Frequencia diaria",
+      "threshold": "1.45",
+      "rule": ">",
+      "unit": "messages/day",
+      "cal_flags": 0,
+      "matrix": {
+        "TP": 0,
+        "FN": 20,
+        "FP": 0,
+        "TN": 20
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 0,
+        "estimate": 0.0,
+        "ci95": [
+          0,
+          0.16112515805281938
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 20,
+        "estimate": 1.0,
+        "ci95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "6.9",
+          "comparison": "6.2",
+          "drop": "0.7",
+          "margin": "-0.75",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "6.35",
+          "comparison": "7.3",
+          "drop": "-0.95",
+          "margin": "-2.40",
+          "flag": false
+        },
+        "TST003": {
+          "reference": "6.6",
+          "comparison": "6.8",
+          "drop": "-0.2",
+          "margin": "-1.65",
+          "flag": false
+        },
+        "TST004": {
+          "reference": "7.1",
+          "comparison": "5.8",
+          "drop": "1.3",
+          "margin": "-0.15",
+          "flag": false
+        },
+        "TST005": {
+          "reference": "6.75",
+          "comparison": "6.5",
+          "drop": "0.25",
+          "margin": "-1.20",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "6.8",
+          "comparison": "6.4",
+          "drop": "0.4",
+          "margin": "-1.05",
+          "flag": false
+        },
+        "TST007": {
+          "reference": "6.6",
+          "comparison": "6.8",
+          "drop": "-0.2",
+          "margin": "-1.65",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "6.35",
+          "comparison": "7.3",
+          "drop": "-0.95",
+          "margin": "-2.40",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "6.3",
+          "comparison": "7.4",
+          "drop": "-1.1",
+          "margin": "-2.55",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "6.9",
+          "comparison": "6.2",
+          "drop": "0.7",
+          "margin": "-0.75",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "6.9",
+          "comparison": "6.2",
+          "drop": "0.7",
+          "margin": "-0.75",
+          "flag": false
+        },
+        "TST012": {
+          "reference": "7",
+          "comparison": "6",
+          "drop": "1",
+          "margin": "-0.45",
+          "flag": false
+        },
+        "TST013": {
+          "reference": "6.5",
+          "comparison": "7",
+          "drop": "-0.5",
+          "margin": "-1.95",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "6.45",
+          "comparison": "7.1",
+          "drop": "-0.65",
+          "margin": "-2.10",
+          "flag": false
+        },
+        "TST015": {
+          "reference": "6.6",
+          "comparison": "6.8",
+          "drop": "-0.2",
+          "margin": "-1.65",
+          "flag": false
+        },
+        "TST016": {
+          "reference": "6.65",
+          "comparison": "6.7",
+          "drop": "-0.05",
+          "margin": "-1.50",
+          "flag": false
+        },
+        "TST017": {
+          "reference": "7",
+          "comparison": "6",
+          "drop": "1",
+          "margin": "-0.45",
+          "flag": false
+        },
+        "TST018": {
+          "reference": "6.75",
+          "comparison": "6.5",
+          "drop": "0.25",
+          "margin": "-1.20",
+          "flag": false
+        },
+        "TST019": {
+          "reference": "6.45",
+          "comparison": "7.1",
+          "drop": "-0.65",
+          "margin": "-2.10",
+          "flag": false
+        },
+        "TST020": {
+          "reference": "7.05",
+          "comparison": "5.9",
+          "drop": "1.15",
+          "margin": "-0.30",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "6.45",
+          "comparison": "7.1",
+          "drop": "-0.65",
+          "margin": "-2.10",
+          "flag": false
+        },
+        "TST022": {
+          "reference": "6.15",
+          "comparison": "7.7",
+          "drop": "-1.55",
+          "margin": "-3.00",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "6.75",
+          "comparison": "6.5",
+          "drop": "0.25",
+          "margin": "-1.20",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "6.55",
+          "comparison": "6.9",
+          "drop": "-0.35",
+          "margin": "-1.80",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "6.95",
+          "comparison": "6.1",
+          "drop": "0.85",
+          "margin": "-0.60",
+          "flag": false
+        },
+        "TST026": {
+          "reference": "6.65",
+          "comparison": "6.7",
+          "drop": "-0.05",
+          "margin": "-1.50",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "6.35",
+          "comparison": "7.3",
+          "drop": "-0.95",
+          "margin": "-2.40",
+          "flag": false
+        },
+        "TST028": {
+          "reference": "6.85",
+          "comparison": "6.3",
+          "drop": "0.55",
+          "margin": "-0.90",
+          "flag": false
+        },
+        "TST029": {
+          "reference": "7.15",
+          "comparison": "5.7",
+          "drop": "1.45",
+          "margin": "0.00",
+          "flag": false
+        },
+        "TST030": {
+          "reference": "6.75",
+          "comparison": "6.5",
+          "drop": "0.25",
+          "margin": "-1.20",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "6.25",
+          "comparison": "7.5",
+          "drop": "-1.25",
+          "margin": "-2.70",
+          "flag": false
+        },
+        "TST032": {
+          "reference": "6.75",
+          "comparison": "6.5",
+          "drop": "0.25",
+          "margin": "-1.20",
+          "flag": false
+        },
+        "TST033": {
+          "reference": "7.05",
+          "comparison": "5.9",
+          "drop": "1.15",
+          "margin": "-0.30",
+          "flag": false
+        },
+        "TST034": {
+          "reference": "6.9",
+          "comparison": "6.2",
+          "drop": "0.7",
+          "margin": "-0.75",
+          "flag": false
+        },
+        "TST035": {
+          "reference": "6.8",
+          "comparison": "6.4",
+          "drop": "0.4",
+          "margin": "-1.05",
+          "flag": false
+        },
+        "TST036": {
+          "reference": "6.55",
+          "comparison": "6.9",
+          "drop": "-0.35",
+          "margin": "-1.80",
+          "flag": false
+        },
+        "TST037": {
+          "reference": "7.1",
+          "comparison": "5.8",
+          "drop": "1.3",
+          "margin": "-0.15",
+          "flag": false
+        },
+        "TST038": {
+          "reference": "7.05",
+          "comparison": "5.9",
+          "drop": "1.15",
+          "margin": "-0.30",
+          "flag": false
+        },
+        "TST039": {
+          "reference": "6.7",
+          "comparison": "6.6",
+          "drop": "0.1",
+          "margin": "-1.35",
+          "flag": false
+        },
+        "TST040": {
+          "reference": "6.2",
+          "comparison": "7.6",
+          "drop": "-1.4",
+          "margin": "-2.85",
+          "flag": false
+        }
+      }
+    },
+    {
+      "dimension": "profissional",
+      "configuration": "Score original",
+      "threshold": "7",
+      "rule": ">=",
+      "unit": "points",
+      "cal_flags": null,
+      "matrix": {
+        "TP": 11,
+        "FN": 9,
+        "FP": 0,
+        "TN": 20
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 11,
+        "estimate": 0.55,
+        "ci95": [
+          0.34208534245034233,
+          0.7418021417443759
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 20,
+        "estimate": 1.0,
+        "ci95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "96.33",
+          "comparison": "100.0",
+          "drop": "-3.67",
+          "margin": "-10.67",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "96.33",
+          "comparison": "88.67",
+          "drop": "7.66",
+          "margin": "0.66",
+          "flag": true
+        },
+        "TST003": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST004": {
+          "reference": "96.33",
+          "comparison": "93.17",
+          "drop": "3.16",
+          "margin": "-3.84",
+          "flag": false
+        },
+        "TST005": {
+          "reference": "94.0",
+          "comparison": "96.5",
+          "drop": "-2.5",
+          "margin": "-9.5",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "100.0",
+          "comparison": "90.67",
+          "drop": "9.33",
+          "margin": "2.33",
+          "flag": true
+        },
+        "TST007": {
+          "reference": "96.33",
+          "comparison": "100.0",
+          "drop": "-3.67",
+          "margin": "-10.67",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "92.83",
+          "comparison": "96.33",
+          "drop": "-3.50",
+          "margin": "-10.50",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "95.33",
+          "comparison": "95.33",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "91.83",
+          "comparison": "96.5",
+          "drop": "-4.67",
+          "margin": "-11.67",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "91.83",
+          "comparison": "88.67",
+          "drop": "3.16",
+          "margin": "-3.84",
+          "flag": false
+        },
+        "TST012": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST013": {
+          "reference": "100.0",
+          "comparison": "97.67",
+          "drop": "2.33",
+          "margin": "-4.67",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "96.33",
+          "comparison": "96.5",
+          "drop": "-0.17",
+          "margin": "-7.17",
+          "flag": false
+        },
+        "TST015": {
+          "reference": "100.0",
+          "comparison": "81.93",
+          "drop": "18.07",
+          "margin": "11.07",
+          "flag": true
+        },
+        "TST016": {
+          "reference": "97.67",
+          "comparison": "92.17",
+          "drop": "5.50",
+          "margin": "-1.50",
+          "flag": false
+        },
+        "TST017": {
+          "reference": "95.33",
+          "comparison": "89.17",
+          "drop": "6.16",
+          "margin": "-0.84",
+          "flag": false
+        },
+        "TST018": {
+          "reference": "95.33",
+          "comparison": "78.73",
+          "drop": "16.60",
+          "margin": "9.60",
+          "flag": true
+        },
+        "TST019": {
+          "reference": "100.0",
+          "comparison": "96.33",
+          "drop": "3.67",
+          "margin": "-3.33",
+          "flag": false
+        },
+        "TST020": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "97.67",
+          "comparison": "82.93",
+          "drop": "14.74",
+          "margin": "7.74",
+          "flag": true
+        },
+        "TST022": {
+          "reference": "94.0",
+          "comparison": "96.5",
+          "drop": "-2.5",
+          "margin": "-9.5",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "94.0",
+          "comparison": "100.0",
+          "drop": "-6.0",
+          "margin": "-13.0",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "97.67",
+          "comparison": "97.67",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "100.0",
+          "comparison": "95.33",
+          "drop": "4.67",
+          "margin": "-2.33",
+          "flag": false
+        },
+        "TST026": {
+          "reference": "94.0",
+          "comparison": "95.33",
+          "drop": "-1.33",
+          "margin": "-8.33",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "91.83",
+          "comparison": "82.93",
+          "drop": "8.90",
+          "margin": "1.90",
+          "flag": true
+        },
+        "TST028": {
+          "reference": "95.33",
+          "comparison": "85.33",
+          "drop": "10.00",
+          "margin": "3.00",
+          "flag": true
+        },
+        "TST029": {
+          "reference": "100.0",
+          "comparison": "96.5",
+          "drop": "3.5",
+          "margin": "-3.5",
+          "flag": false
+        },
+        "TST030": {
+          "reference": "95.33",
+          "comparison": "97.67",
+          "drop": "-2.34",
+          "margin": "-9.34",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "96.5",
+          "comparison": "89.17",
+          "drop": "7.33",
+          "margin": "0.33",
+          "flag": true
+        },
+        "TST032": {
+          "reference": "91.83",
+          "comparison": "89.0",
+          "drop": "2.83",
+          "margin": "-4.17",
+          "flag": false
+        },
+        "TST033": {
+          "reference": "96.5",
+          "comparison": "93.17",
+          "drop": "3.33",
+          "margin": "-3.67",
+          "flag": false
+        },
+        "TST034": {
+          "reference": "100.0",
+          "comparison": "88.33",
+          "drop": "11.67",
+          "margin": "4.67",
+          "flag": true
+        },
+        "TST035": {
+          "reference": "100.0",
+          "comparison": "87.0",
+          "drop": "13.0",
+          "margin": "6.0",
+          "flag": true
+        },
+        "TST036": {
+          "reference": "96.5",
+          "comparison": "96.33",
+          "drop": "0.17",
+          "margin": "-6.83",
+          "flag": false
+        },
+        "TST037": {
+          "reference": "95.33",
+          "comparison": "91.83",
+          "drop": "3.50",
+          "margin": "-3.50",
+          "flag": false
+        },
+        "TST038": {
+          "reference": "100.0",
+          "comparison": "91.0",
+          "drop": "9.0",
+          "margin": "2.0",
+          "flag": true
+        },
+        "TST039": {
+          "reference": "96.33",
+          "comparison": "91.83",
+          "drop": "4.50",
+          "margin": "-2.50",
+          "flag": false
+        },
+        "TST040": {
+          "reference": "96.5",
+          "comparison": "95.33",
+          "drop": "1.17",
+          "margin": "-5.83",
+          "flag": false
+        }
+      }
+    },
+    {
+      "dimension": "profissional",
+      "configuration": "Progresso",
+      "threshold": "7",
+      "rule": ">=",
+      "unit": "points",
+      "cal_flags": null,
+      "matrix": {
+        "TP": 0,
+        "FN": 20,
+        "FP": 0,
+        "TN": 20
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 0,
+        "estimate": 0.0,
+        "ci95": [
+          0,
+          0.16112515805281938
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 20,
+        "estimate": 1.0,
+        "ci95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST003": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST004": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST005": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST007": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST012": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST013": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST015": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST016": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST017": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST018": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST019": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST020": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST022": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST026": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST028": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST029": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST030": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST032": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST033": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST034": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST035": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST036": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST037": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST038": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST039": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST040": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        }
+      }
+    },
+    {
+      "dimension": "profissional",
+      "configuration": "Prazo",
+      "threshold": "7",
+      "rule": ">=",
+      "unit": "points",
+      "cal_flags": null,
+      "matrix": {
+        "TP": 17,
+        "FN": 3,
+        "FP": 3,
+        "TN": 17
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 17,
+        "estimate": 0.85,
+        "ci95": [
+          0.6395811352592431,
+          0.9476312541037835
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 17,
+        "estimate": 0.85,
+        "ci95": [
+          0.6395811352592431,
+          0.9476312541037835
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "90.83",
+          "comparison": "100.0",
+          "drop": "-9.17",
+          "margin": "-16.17",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "90.83",
+          "comparison": "80.42",
+          "drop": "10.41",
+          "margin": "3.41",
+          "flag": true
+        },
+        "TST003": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST004": {
+          "reference": "90.83",
+          "comparison": "82.92",
+          "drop": "7.91",
+          "margin": "0.91",
+          "flag": true
+        },
+        "TST005": {
+          "reference": "90.83",
+          "comparison": "100.0",
+          "drop": "-9.17",
+          "margin": "-16.17",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "100.0",
+          "comparison": "76.67",
+          "drop": "23.33",
+          "margin": "16.33",
+          "flag": true
+        },
+        "TST007": {
+          "reference": "90.83",
+          "comparison": "100.0",
+          "drop": "-9.17",
+          "margin": "-16.17",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "90.83",
+          "comparison": "90.83",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "88.33",
+          "comparison": "88.33",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "88.33",
+          "comparison": "100.0",
+          "drop": "-11.67",
+          "margin": "-18.67",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "88.33",
+          "comparison": "71.67",
+          "drop": "16.66",
+          "margin": "9.66",
+          "flag": true
+        },
+        "TST012": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST013": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "90.83",
+          "comparison": "100.0",
+          "drop": "-9.17",
+          "margin": "-16.17",
+          "flag": false
+        },
+        "TST015": {
+          "reference": "100.0",
+          "comparison": "65.33",
+          "drop": "34.67",
+          "margin": "27.67",
+          "flag": true
+        },
+        "TST016": {
+          "reference": "100.0",
+          "comparison": "80.42",
+          "drop": "19.58",
+          "margin": "12.58",
+          "flag": true
+        },
+        "TST017": {
+          "reference": "88.33",
+          "comparison": "81.67",
+          "drop": "6.66",
+          "margin": "-0.34",
+          "flag": false
+        },
+        "TST018": {
+          "reference": "88.33",
+          "comparison": "57.33",
+          "drop": "31.00",
+          "margin": "24.00",
+          "flag": true
+        },
+        "TST019": {
+          "reference": "100.0",
+          "comparison": "90.83",
+          "drop": "9.17",
+          "margin": "2.17",
+          "flag": true
+        },
+        "TST020": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "100.0",
+          "comparison": "57.33",
+          "drop": "42.67",
+          "margin": "35.67",
+          "flag": true
+        },
+        "TST022": {
+          "reference": "90.83",
+          "comparison": "100.0",
+          "drop": "-9.17",
+          "margin": "-16.17",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "90.83",
+          "comparison": "100.0",
+          "drop": "-9.17",
+          "margin": "-16.17",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "100.0",
+          "comparison": "88.33",
+          "drop": "11.67",
+          "margin": "4.67",
+          "flag": true
+        },
+        "TST026": {
+          "reference": "90.83",
+          "comparison": "88.33",
+          "drop": "2.50",
+          "margin": "-4.50",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "88.33",
+          "comparison": "57.33",
+          "drop": "31.00",
+          "margin": "24.00",
+          "flag": true
+        },
+        "TST028": {
+          "reference": "88.33",
+          "comparison": "69.17",
+          "drop": "19.16",
+          "margin": "12.16",
+          "flag": true
+        },
+        "TST029": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST030": {
+          "reference": "88.33",
+          "comparison": "100.0",
+          "drop": "-11.67",
+          "margin": "-18.67",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "100.0",
+          "comparison": "81.67",
+          "drop": "18.33",
+          "margin": "11.33",
+          "flag": true
+        },
+        "TST032": {
+          "reference": "88.33",
+          "comparison": "72.5",
+          "drop": "15.83",
+          "margin": "8.83",
+          "flag": true
+        },
+        "TST033": {
+          "reference": "100.0",
+          "comparison": "82.92",
+          "drop": "17.08",
+          "margin": "10.08",
+          "flag": true
+        },
+        "TST034": {
+          "reference": "100.0",
+          "comparison": "70.83",
+          "drop": "29.17",
+          "margin": "22.17",
+          "flag": true
+        },
+        "TST035": {
+          "reference": "100.0",
+          "comparison": "67.5",
+          "drop": "32.5",
+          "margin": "25.5",
+          "flag": true
+        },
+        "TST036": {
+          "reference": "100.0",
+          "comparison": "90.83",
+          "drop": "9.17",
+          "margin": "2.17",
+          "flag": true
+        },
+        "TST037": {
+          "reference": "88.33",
+          "comparison": "88.33",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST038": {
+          "reference": "100.0",
+          "comparison": "83.33",
+          "drop": "16.67",
+          "margin": "9.67",
+          "flag": true
+        },
+        "TST039": {
+          "reference": "90.83",
+          "comparison": "88.33",
+          "drop": "2.50",
+          "margin": "-4.50",
+          "flag": false
+        },
+        "TST040": {
+          "reference": "100.0",
+          "comparison": "88.33",
+          "drop": "11.67",
+          "margin": "4.67",
+          "flag": true
+        }
+      }
+    },
+    {
+      "dimension": "profissional",
+      "configuration": "Qualidade",
+      "threshold": "7",
+      "rule": ">=",
+      "unit": "points",
+      "cal_flags": null,
+      "matrix": {
+        "TP": 6,
+        "FN": 14,
+        "FP": 2,
+        "TN": 18
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 6,
+        "estimate": 0.3,
+        "ci95": [
+          0.1454772448676043,
+          0.5189728183535235
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 18,
+        "estimate": 0.9,
+        "ci95": [
+          0.6989663547715128,
+          0.9721335187862319
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "100.0",
+          "comparison": "90.0",
+          "drop": "10.0",
+          "margin": "3.0",
+          "flag": true
+        },
+        "TST003": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST004": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST005": {
+          "reference": "93.33",
+          "comparison": "90.0",
+          "drop": "3.33",
+          "margin": "-3.67",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST007": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "90.0",
+          "comparison": "100.0",
+          "drop": "-10.0",
+          "margin": "-17.0",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "90.0",
+          "comparison": "90.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "90.0",
+          "comparison": "100.0",
+          "drop": "-10.0",
+          "margin": "-17.0",
+          "flag": false
+        },
+        "TST012": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST013": {
+          "reference": "100.0",
+          "comparison": "93.33",
+          "drop": "6.67",
+          "margin": "-0.33",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "100.0",
+          "comparison": "90.0",
+          "drop": "10.0",
+          "margin": "3.0",
+          "flag": true
+        },
+        "TST015": {
+          "reference": "100.0",
+          "comparison": "88.0",
+          "drop": "12.0",
+          "margin": "5.0",
+          "flag": true
+        },
+        "TST016": {
+          "reference": "93.33",
+          "comparison": "100.0",
+          "drop": "-6.67",
+          "margin": "-13.67",
+          "flag": false
+        },
+        "TST017": {
+          "reference": "100.0",
+          "comparison": "90.0",
+          "drop": "10.0",
+          "margin": "3.0",
+          "flag": true
+        },
+        "TST018": {
+          "reference": "100.0",
+          "comparison": "88.0",
+          "drop": "12.0",
+          "margin": "5.0",
+          "flag": true
+        },
+        "TST019": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST020": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "93.33",
+          "comparison": "100.0",
+          "drop": "-6.67",
+          "margin": "-13.67",
+          "flag": false
+        },
+        "TST022": {
+          "reference": "93.33",
+          "comparison": "90.0",
+          "drop": "3.33",
+          "margin": "-3.67",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "93.33",
+          "comparison": "100.0",
+          "drop": "-6.67",
+          "margin": "-13.67",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "93.33",
+          "comparison": "93.33",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST026": {
+          "reference": "93.33",
+          "comparison": "100.0",
+          "drop": "-6.67",
+          "margin": "-13.67",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "90.0",
+          "comparison": "100.0",
+          "drop": "-10.0",
+          "margin": "-17.0",
+          "flag": false
+        },
+        "TST028": {
+          "reference": "100.0",
+          "comparison": "93.33",
+          "drop": "6.67",
+          "margin": "-0.33",
+          "flag": false
+        },
+        "TST029": {
+          "reference": "100.0",
+          "comparison": "90.0",
+          "drop": "10.0",
+          "margin": "3.0",
+          "flag": true
+        },
+        "TST030": {
+          "reference": "100.0",
+          "comparison": "93.33",
+          "drop": "6.67",
+          "margin": "-0.33",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "90.0",
+          "comparison": "90.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST032": {
+          "reference": "90.0",
+          "comparison": "100.0",
+          "drop": "-10.0",
+          "margin": "-17.0",
+          "flag": false
+        },
+        "TST033": {
+          "reference": "90.0",
+          "comparison": "100.0",
+          "drop": "-10.0",
+          "margin": "-17.0",
+          "flag": false
+        },
+        "TST034": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST035": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST036": {
+          "reference": "90.0",
+          "comparison": "100.0",
+          "drop": "-10.0",
+          "margin": "-17.0",
+          "flag": false
+        },
+        "TST037": {
+          "reference": "100.0",
+          "comparison": "90.0",
+          "drop": "10.0",
+          "margin": "3.0",
+          "flag": true
+        },
+        "TST038": {
+          "reference": "100.0",
+          "comparison": "93.33",
+          "drop": "6.67",
+          "margin": "-0.33",
+          "flag": false
+        },
+        "TST039": {
+          "reference": "100.0",
+          "comparison": "90.0",
+          "drop": "10.0",
+          "margin": "3.0",
+          "flag": true
+        },
+        "TST040": {
+          "reference": "90.0",
+          "comparison": "100.0",
+          "drop": "-10.0",
+          "margin": "-17.0",
+          "flag": false
+        }
+      }
+    },
+    {
+      "dimension": "profissional",
+      "configuration": "Pontualidade",
+      "threshold": "7",
+      "rule": ">=",
+      "unit": "points",
+      "cal_flags": null,
+      "matrix": {
+        "TP": 18,
+        "FN": 2,
+        "FP": 3,
+        "TN": 17
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 18,
+        "estimate": 0.9,
+        "ci95": [
+          0.6989663547715128,
+          0.9721335187862319
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 17,
+        "estimate": 0.85,
+        "ci95": [
+          0.6395811352592431,
+          0.9476312541037835
+        ]
+      },
+      "predictions": {
+        "TST001": {
+          "reference": "83.33",
+          "comparison": "100.0",
+          "drop": "-16.67",
+          "margin": "-23.67",
+          "flag": false
+        },
+        "TST002": {
+          "reference": "83.33",
+          "comparison": "66.67",
+          "drop": "16.66",
+          "margin": "9.66",
+          "flag": true
+        },
+        "TST003": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST004": {
+          "reference": "83.33",
+          "comparison": "66.67",
+          "drop": "16.66",
+          "margin": "9.66",
+          "flag": true
+        },
+        "TST005": {
+          "reference": "83.33",
+          "comparison": "100.0",
+          "drop": "-16.67",
+          "margin": "-23.67",
+          "flag": false
+        },
+        "TST006": {
+          "reference": "100.0",
+          "comparison": "66.67",
+          "drop": "33.33",
+          "margin": "26.33",
+          "flag": true
+        },
+        "TST007": {
+          "reference": "83.33",
+          "comparison": "100.0",
+          "drop": "-16.67",
+          "margin": "-23.67",
+          "flag": false
+        },
+        "TST008": {
+          "reference": "83.33",
+          "comparison": "83.33",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST009": {
+          "reference": "83.33",
+          "comparison": "83.33",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST010": {
+          "reference": "83.33",
+          "comparison": "100.0",
+          "drop": "-16.67",
+          "margin": "-23.67",
+          "flag": false
+        },
+        "TST011": {
+          "reference": "83.33",
+          "comparison": "66.67",
+          "drop": "16.66",
+          "margin": "9.66",
+          "flag": true
+        },
+        "TST012": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST013": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST014": {
+          "reference": "83.33",
+          "comparison": "100.0",
+          "drop": "-16.67",
+          "margin": "-23.67",
+          "flag": false
+        },
+        "TST015": {
+          "reference": "100.0",
+          "comparison": "80.0",
+          "drop": "20.0",
+          "margin": "13.0",
+          "flag": true
+        },
+        "TST016": {
+          "reference": "100.0",
+          "comparison": "66.67",
+          "drop": "33.33",
+          "margin": "26.33",
+          "flag": true
+        },
+        "TST017": {
+          "reference": "83.33",
+          "comparison": "66.67",
+          "drop": "16.66",
+          "margin": "9.66",
+          "flag": true
+        },
+        "TST018": {
+          "reference": "83.33",
+          "comparison": "60.0",
+          "drop": "23.33",
+          "margin": "16.33",
+          "flag": true
+        },
+        "TST019": {
+          "reference": "100.0",
+          "comparison": "83.33",
+          "drop": "16.67",
+          "margin": "9.67",
+          "flag": true
+        },
+        "TST020": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST021": {
+          "reference": "100.0",
+          "comparison": "60.0",
+          "drop": "40.0",
+          "margin": "33.0",
+          "flag": true
+        },
+        "TST022": {
+          "reference": "83.33",
+          "comparison": "100.0",
+          "drop": "-16.67",
+          "margin": "-23.67",
+          "flag": false
+        },
+        "TST023": {
+          "reference": "83.33",
+          "comparison": "100.0",
+          "drop": "-16.67",
+          "margin": "-23.67",
+          "flag": false
+        },
+        "TST024": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST025": {
+          "reference": "100.0",
+          "comparison": "83.33",
+          "drop": "16.67",
+          "margin": "9.67",
+          "flag": true
+        },
+        "TST026": {
+          "reference": "83.33",
+          "comparison": "83.33",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST027": {
+          "reference": "83.33",
+          "comparison": "60.0",
+          "drop": "23.33",
+          "margin": "16.33",
+          "flag": true
+        },
+        "TST028": {
+          "reference": "83.33",
+          "comparison": "50.0",
+          "drop": "33.33",
+          "margin": "26.33",
+          "flag": true
+        },
+        "TST029": {
+          "reference": "100.0",
+          "comparison": "100.0",
+          "drop": "0.0",
+          "margin": "-7.0",
+          "flag": false
+        },
+        "TST030": {
+          "reference": "83.33",
+          "comparison": "100.0",
+          "drop": "-16.67",
+          "margin": "-23.67",
+          "flag": false
+        },
+        "TST031": {
+          "reference": "100.0",
+          "comparison": "66.67",
+          "drop": "33.33",
+          "margin": "26.33",
+          "flag": true
+        },
+        "TST032": {
+          "reference": "83.33",
+          "comparison": "50.0",
+          "drop": "33.33",
+          "margin": "26.33",
+          "flag": true
+        },
+        "TST033": {
+          "reference": "100.0",
+          "comparison": "66.67",
+          "drop": "33.33",
+          "margin": "26.33",
+          "flag": true
+        },
+        "TST034": {
+          "reference": "100.0",
+          "comparison": "50.0",
+          "drop": "50.0",
+          "margin": "43.0",
+          "flag": true
+        },
+        "TST035": {
+          "reference": "100.0",
+          "comparison": "50.0",
+          "drop": "50.0",
+          "margin": "43.0",
+          "flag": true
+        },
+        "TST036": {
+          "reference": "100.0",
+          "comparison": "83.33",
+          "drop": "16.67",
+          "margin": "9.67",
+          "flag": true
+        },
+        "TST037": {
+          "reference": "83.33",
+          "comparison": "83.33",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST038": {
+          "reference": "100.0",
+          "comparison": "83.33",
+          "drop": "16.67",
+          "margin": "9.67",
+          "flag": true
+        },
+        "TST039": {
+          "reference": "83.33",
+          "comparison": "83.33",
+          "drop": "0.00",
+          "margin": "-7.00",
+          "flag": false
+        },
+        "TST040": {
+          "reference": "100.0",
+          "comparison": "83.33",
+          "drop": "16.67",
+          "margin": "9.67",
+          "flag": true
+        }
+      }
+    }
+  ]
+}

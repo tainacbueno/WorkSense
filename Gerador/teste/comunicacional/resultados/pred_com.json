@@ -1,0 +1,290 @@
+{
+  "version": "profissional_v2_definitiva",
+  "dimension": "comunicacional",
+  "threshold": "4.9915",
+  "rule": ">",
+  "freeze_sha256": "ec89a1c4cbaf5ab8ea7f42f84d773972d3763f8e00768118909a6b1f01e06a6c",
+  "source_sha256": "87c95fecbf220a441711f16fcdfcf40f6630dc73d32533e05887d3963ecc0eba",
+  "predictions": {
+    "TST001": {
+      "reference": "66.416",
+      "comparison": "62.126",
+      "drop": "4.290",
+      "margin": "-0.7015",
+      "flag": false
+    },
+    "TST002": {
+      "reference": "66.826",
+      "comparison": "66.312",
+      "drop": "0.514",
+      "margin": "-4.4775",
+      "flag": false
+    },
+    "TST003": {
+      "reference": "65.8245",
+      "comparison": "60.588",
+      "drop": "5.2365",
+      "margin": "0.2450",
+      "flag": true
+    },
+    "TST004": {
+      "reference": "68.9335",
+      "comparison": "65.839",
+      "drop": "3.0945",
+      "margin": "-1.8970",
+      "flag": false
+    },
+    "TST005": {
+      "reference": "66.5475",
+      "comparison": "63.418",
+      "drop": "3.1295",
+      "margin": "-1.8620",
+      "flag": false
+    },
+    "TST006": {
+      "reference": "66.822",
+      "comparison": "63.486",
+      "drop": "3.336",
+      "margin": "-1.6555",
+      "flag": false
+    },
+    "TST007": {
+      "reference": "67.2945",
+      "comparison": "67.413",
+      "drop": "-0.1185",
+      "margin": "-5.1100",
+      "flag": false
+    },
+    "TST008": {
+      "reference": "67.4925",
+      "comparison": "66.451",
+      "drop": "1.0415",
+      "margin": "-3.9500",
+      "flag": false
+    },
+    "TST009": {
+      "reference": "67.73",
+      "comparison": "65.138",
+      "drop": "2.592",
+      "margin": "-2.3995",
+      "flag": false
+    },
+    "TST010": {
+      "reference": "65.9305",
+      "comparison": "67.784",
+      "drop": "-1.8535",
+      "margin": "-6.8450",
+      "flag": false
+    },
+    "TST011": {
+      "reference": "62.66",
+      "comparison": "67.002",
+      "drop": "-4.342",
+      "margin": "-9.3335",
+      "flag": false
+    },
+    "TST012": {
+      "reference": "66.9765",
+      "comparison": "62.649",
+      "drop": "4.3275",
+      "margin": "-0.6640",
+      "flag": false
+    },
+    "TST013": {
+      "reference": "64.385",
+      "comparison": "65.861",
+      "drop": "-1.476",
+      "margin": "-6.4675",
+      "flag": false
+    },
+    "TST014": {
+      "reference": "68.1475",
+      "comparison": "65.298",
+      "drop": "2.8495",
+      "margin": "-2.1420",
+      "flag": false
+    },
+    "TST015": {
+      "reference": "65.5125",
+      "comparison": "66.897",
+      "drop": "-1.3845",
+      "margin": "-6.3760",
+      "flag": false
+    },
+    "TST016": {
+      "reference": "64.8265",
+      "comparison": "62.581",
+      "drop": "2.2455",
+      "margin": "-2.7460",
+      "flag": false
+    },
+    "TST017": {
+      "reference": "67.5775",
+      "comparison": "60.818",
+      "drop": "6.7595",
+      "margin": "1.7680",
+      "flag": true
+    },
+    "TST018": {
+      "reference": "69.054",
+      "comparison": "68.356",
+      "drop": "0.698",
+      "margin": "-4.2935",
+      "flag": false
+    },
+    "TST019": {
+      "reference": "67.7245",
+      "comparison": "66.975",
+      "drop": "0.7495",
+      "margin": "-4.2420",
+      "flag": false
+    },
+    "TST020": {
+      "reference": "65.3015",
+      "comparison": "64.574",
+      "drop": "0.7275",
+      "margin": "-4.2640",
+      "flag": false
+    },
+    "TST021": {
+      "reference": "66.5975",
+      "comparison": "66.635",
+      "drop": "-0.0375",
+      "margin": "-5.0290",
+      "flag": false
+    },
+    "TST022": {
+      "reference": "67.247",
+      "comparison": "67.204",
+      "drop": "0.043",
+      "margin": "-4.9485",
+      "flag": false
+    },
+    "TST023": {
+      "reference": "65.5895",
+      "comparison": "65.455",
+      "drop": "0.1345",
+      "margin": "-4.8570",
+      "flag": false
+    },
+    "TST024": {
+      "reference": "66.192",
+      "comparison": "68.872",
+      "drop": "-2.680",
+      "margin": "-7.6715",
+      "flag": false
+    },
+    "TST025": {
+      "reference": "63.096",
+      "comparison": "64.697",
+      "drop": "-1.601",
+      "margin": "-6.5925",
+      "flag": false
+    },
+    "TST026": {
+      "reference": "66.6165",
+      "comparison": "69.113",
+      "drop": "-2.4965",
+      "margin": "-7.4880",
+      "flag": false
+    },
+    "TST027": {
+      "reference": "63.621",
+      "comparison": "67.227",
+      "drop": "-3.606",
+      "margin": "-8.5975",
+      "flag": false
+    },
+    "TST028": {
+      "reference": "67.889",
+      "comparison": "67.993",
+      "drop": "-0.104",
+      "margin": "-5.0955",
+      "flag": false
+    },
+    "TST029": {
+      "reference": "68.3055",
+      "comparison": "54.767",
+      "drop": "13.5385",
+      "margin": "8.5470",
+      "flag": true
+    },
+    "TST030": {
+      "reference": "67.161",
+      "comparison": "64.939",
+      "drop": "2.222",
+      "margin": "-2.7695",
+      "flag": false
+    },
+    "TST031": {
+      "reference": "61.106",
+      "comparison": "65.106",
+      "drop": "-4.000",
+      "margin": "-8.9915",
+      "flag": false
+    },
+    "TST032": {
+      "reference": "67.831",
+      "comparison": "65.515",
+      "drop": "2.316",
+      "margin": "-2.6755",
+      "flag": false
+    },
+    "TST033": {
+      "reference": "66.341",
+      "comparison": "67.24",
+      "drop": "-0.899",
+      "margin": "-5.8905",
+      "flag": false
+    },
+    "TST034": {
+      "reference": "68.8905",
+      "comparison": "65.893",
+      "drop": "2.9975",
+      "margin": "-1.9940",
+      "flag": false
+    },
+    "TST035": {
+      "reference": "64.183",
+      "comparison": "67.474",
+      "drop": "-3.291",
+      "margin": "-8.2825",
+      "flag": false
+    },
+    "TST036": {
+      "reference": "66.1645",
+      "comparison": "67.223",
+      "drop": "-1.0585",
+      "margin": "-6.0500",
+      "flag": false
+    },
+    "TST037": {
+      "reference": "66.4515",
+      "comparison": "62.977",
+      "drop": "3.4745",
+      "margin": "-1.5170",
+      "flag": false
+    },
+    "TST038": {
+      "reference": "68.577",
+      "comparison": "63.673",
+      "drop": "4.904",
+      "margin": "-0.0875",
+      "flag": false
+    },
+    "TST039": {
+      "reference": "66.345",
+      "comparison": "64.105",
+      "drop": "2.240",
+      "margin": "-2.7515",
+      "flag": false
+    },
+    "TST040": {
+      "reference": "64.171",
+      "comparison": "69.377",
+      "drop": "-5.206",
+      "margin": "-10.1975",
+      "flag": false
+    }
+  }
+}

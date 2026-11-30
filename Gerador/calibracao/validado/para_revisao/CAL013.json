@@ -1,0 +1,1438 @@
+{
+  "userId": "CAL013",
+  "dates": [
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-25",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL013-0001",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-04T08:18:00",
+      "text": "Estou revisando o chamado 4521 sobre falha de geração de relatório; a consulta SQL parece estar retornando valores nulos em campos de data, preciso validar a origem desses nulos."
+    },
+    {
+      "messageId": "CAL013-0002",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-04T14:24:00",
+      "text": "A resposta trouxe muitos detalhes de configuração que já revisamos; poderia focar apenas na validação dos campos de data?"
+    },
+    {
+      "messageId": "CAL013-0003",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-04T14:39:00",
+      "text": "Acabei de rodar o script de teste com o parâmetro de data atual e o relatório ainda apresenta linhas vazias; qual seria a melhor forma de filtrar esses registros?"
+    },
+    {
+      "messageId": "CAL013-0004",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-04T15:02:00",
+      "text": "Depois da sua sugestão, incluí um `WHERE` para excluir datas nulas, mas o desempenho caiu; há alguma otimização que posso aplicar sem perder precisão?"
+    },
+    {
+      "messageId": "CAL013-0005",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-04T16:54:00",
+      "text": "Ajustei o índice conforme indicado, o tempo de execução melhorou, porém ainda há divergência nos totais comparado ao ambiente de produção."
+    },
+    {
+      "messageId": "CAL013-0006",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-04T16:57:00",
+      "text": "Vou abrir um ticket de revisão de índice para validar se há outros gargalos; aviso quando houver retorno da equipe de DB."
+    },
+    {
+      "messageId": "CAL013-0007",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-05T10:32:00",
+      "text": "Hoje preciso analisar o chamado 4678, que relata inconsistência nos gráficos de KPI; suspeito que o cálculo de média móvel esteja usando janela errada."
+    },
+    {
+      "messageId": "CAL013-0008",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-05T12:09:00",
+      "text": "Já verifiquei o código da função `calc_media_movel`; a janela está configurada para 30 dias, porém o requisito é 7 dias. Preciso adaptar isso."
+    },
+    {
+      "messageId": "CAL013-0009",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-05T13:38:00",
+      "text": "Modifiquei a janela para 7 dias, mas o gráfico ainda mostra valores discrepantes em períodos de feriados; como tratar datas sem atividade?"
+    },
+    {
+      "messageId": "CAL013-0010",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-05T13:42:00",
+      "text": "Vou incluir uma regra para ignorar dias sem registros; se precisar de ajuste adicional, avise."
+    },
+    {
+      "messageId": "CAL013-0011",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-06T08:01:00",
+      "text": "Continuando a investigação do chamado 4678, implementei a exceção para feriados, porém o relatório de desempenho ainda diverge em relação ao histórico anterior."
+    },
+    {
+      "messageId": "CAL013-0012",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-06T09:28:00",
+      "text": "Revisitei os logs e notei que alguns eventos são registrados com fuso horário UTC, enquanto o restante usa horário local; isso pode estar afetando a média."
+    },
+    {
+      "messageId": "CAL013-0013",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-06T10:54:00",
+      "text": "Já informei o fuso, mas a resposta pediu a data de início novamente; a data de início foi 2026-04-01, conforme já mencionado."
+    },
+    {
+      "messageId": "CAL013-0014",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-06T11:47:00",
+      "text": "Preciso que a conversão de fuso seja aplicada antes do cálculo da média para garantir consistência."
+    },
+    {
+      "messageId": "CAL013-0015",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-06T13:29:00",
+      "text": "Além disso, gostaria de validar se a nova regra de exclusão de feriados está sendo aplicada nos relatórios de teste."
+    },
+    {
+      "messageId": "CAL013-0016",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-06T13:47:00",
+      "text": "Aguardo confirmação dos ajustes para prosseguir com o deploy na homologação."
+    },
+    {
+      "messageId": "CAL013-0017",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-07T10:13:00",
+      "text": "Na manhã de hoje, o chamado 4890 chegou pedindo atualização do módulo de exportação CSV para incluir campos de auditoria."
+    },
+    {
+      "messageId": "CAL013-0018",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-07T11:28:00",
+      "text": "O assistente sugeriu usar a biblioteca `csv-writer`; já estou avaliando a integração com o nosso framework interno."
+    },
+    {
+      "messageId": "CAL013-0019",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-07T12:31:00",
+      "text": "Identifiquei que o módulo atual utiliza `StringBuilder` para montar linhas; migrar para a nova biblioteca pode impactar performance, preciso de benchmark."
+    },
+    {
+      "messageId": "CAL013-0020",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-07T13:14:00",
+      "text": "Executei um teste rápido comparando ambos os métodos; o `csv-writer` ficou levemente mais lento, mas oferece melhor tratamento de escapes."
+    },
+    {
+      "messageId": "CAL013-0021",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-07T14:00:00",
+      "text": "Considerando o impacto, talvez seja melhor adaptar o `StringBuilder` para lidar com os novos campos sem mudar a biblioteca. O que acha?"
+    },
+    {
+      "messageId": "CAL013-0022",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-07T14:01:00",
+      "text": "A sugestão anterior trouxe detalhes além do necessário; poderia focar apenas nos passos de adaptação do `StringBuilder`?"
+    },
+    {
+      "messageId": "CAL013-0023",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-07T14:26:00",
+      "text": "Já adicionei os campos `created_by` e `created_at` ao objeto de exportação; falta ajustar o mapeamento na camada de serviço."
+    },
+    {
+      "messageId": "CAL013-0024",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-07T17:02:00",
+      "text": "Preciso confirmar se o formato de data deve ser ISO 8601 ou padrão BR; qual padrão está definido no contrato de integração?"
+    },
+    {
+      "messageId": "CAL013-0025",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-07T17:51:00",
+      "text": "Após alinhar o formato, farei o commit e abrirei o merge request para revisão da equipe de QA."
+    },
+    {
+      "messageId": "CAL013-0026",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-08T11:19:00",
+      "text": "Hoje comecei a validar a atualização do módulo CSV em ambiente de teste; os novos campos aparecem corretamente, porém o parser da aplicação cliente falha ao ler o arquivo."
+    },
+    {
+      "messageId": "CAL013-0027",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-08T12:28:00",
+      "text": "A sugestão de ajustar o delimitador não resolveu o problema; o erro persiste ao importar o CSV no cliente legacy."
+    },
+    {
+      "messageId": "CAL013-0028",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-08T15:20:00",
+      "text": "Acredito que o cliente espere um cabeçalho específico; preciso saber se devemos incluir a linha de cabeçalho ou removê‑la conforme a documentação antiga."
+    },
+    {
+      "messageId": "CAL013-0029",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-08T17:12:00",
+      "text": "Enquanto isso, vou gerar um arquivo de exemplo manualmente para comparar com o gerado pela aplicação e identificar diferenças de codificação."
+    },
+    {
+      "messageId": "CAL013-0030",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-08T17:39:00",
+      "text": "Assim que tiver o comparativo, retorno com os detalhes para ajustar o módulo ou orientar o cliente sobre a necessidade de atualização."
+    },
+    {
+      "messageId": "CAL013-0031",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-11T08:38:00",
+      "text": "Bom dia, estou revisando o chamado 4521; ainda preciso validar os campos de data antes de fechar o ticket."
+    },
+    {
+      "messageId": "CAL013-0032",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-11T09:09:00",
+      "text": "Acabei de ver que você solicitou o formato das datas novamente, mas já havia enviado o padrão ISO 8601 na mensagem anterior."
+    },
+    {
+      "messageId": "CAL013-0033",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-11T09:30:00",
+      "text": "Sobre o chamado 4678, iniciei o ajuste do fuso horário e a média móvel, mas encontrei divergência nos logs de horário de verão."
+    },
+    {
+      "messageId": "CAL013-0034",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-11T10:59:00",
+      "text": "Preciso que me confirme se o cálculo da média móvel deve considerar os últimos 30 dias ou 60 dias, pois o relatório atual parece truncado."
+    },
+    {
+      "messageId": "CAL013-0035",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-11T11:57:00",
+      "text": "Também verifiquei a compatibilidade do módulo CSV com o cliente legacy; o parser falha ao ler linhas com codificação UTF‑16."
+    },
+    {
+      "messageId": "CAL013-0036",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-11T15:20:00",
+      "text": "Vou preparar um teste unitário para o parser e preciso que você valide a estratégia de fallback que sugeri anteriormente."
+    },
+    {
+      "messageId": "CAL013-0037",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T08:34:00",
+      "text": "Continuando a validação do 4521, ajustei o campo de data para aceitar ambos os formatos dd/MM/yyyy e yyyy-MM-dd."
+    },
+    {
+      "messageId": "CAL013-0038",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T09:28:00",
+      "text": "Para o 4678, apliquei o ajuste de fuso horário usando a zona America/Sao_Paulo e reexecutei o job de média móvel."
+    },
+    {
+      "messageId": "CAL013-0039",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T10:17:00",
+      "text": "O job ainda está gerando valores nulos em alguns registros; suspeito que haja registros sem timestamp válido."
+    },
+    {
+      "messageId": "CAL013-0040",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T11:17:00",
+      "text": "Você poderia me indicar como filtrar esses registros nulos de forma eficiente no SQL?"
+    },
+    {
+      "messageId": "CAL013-0041",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T12:07:00",
+      "text": "Além disso, preciso que o relatório exporte o índice de desempenho como percentual com duas casas decimais."
+    },
+    {
+      "messageId": "CAL013-0042",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T13:10:00",
+      "text": "Sobre o benchmark de exportação, o último teste mostrou 45 s para 2 mil registros; gostaria de melhorar esse tempo para menos de 30 s."
+    },
+    {
+      "messageId": "CAL013-0043",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T13:18:00",
+      "text": "Existe alguma recomendação de compressão ou chunking que eu possa aplicar ao processo de exportação?"
+    },
+    {
+      "messageId": "CAL013-0044",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T14:22:00",
+      "text": "Também surgiu uma demanda urgente da equipe de suporte: revisar a query que gera o cabeçalho CSV para garantir ordem alfabética dos campos."
+    },
+    {
+      "messageId": "CAL013-0045",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T14:26:00",
+      "text": "Ajustei a query, mas preciso confirmar se a ordem está correta conforme o cliente legacy exige."
+    },
+    {
+      "messageId": "CAL013-0046",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-12T16:27:00",
+      "text": "Por fim, solicito que valide se as alterações no módulo CSV mantêm a compatibilidade com a versão 2.1 do cliente."
+    },
+    {
+      "messageId": "CAL013-0047",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T08:08:00",
+      "text": "Retomei o benchmark de exportação e implementei compressão gzip; o tempo caiu para 32 s, mas ainda está acima da meta."
+    },
+    {
+      "messageId": "CAL013-0048",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T09:42:00",
+      "text": "Teste adicional: usei paralelismo com 4 threads e o tempo ficou em 28 s, porém o consumo de memória aumentou significativamente."
+    },
+    {
+      "messageId": "CAL013-0049",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T11:40:00",
+      "text": "A sugestão de reduzir o batch size para 500 não resolveu o problema de consumo; ainda ultrapassamos 1,5 GB de RAM."
+    },
+    {
+      "messageId": "CAL013-0050",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T11:57:00",
+      "text": "Preciso de outra abordagem para otimizar o uso de memória sem sacrificar performance."
+    },
+    {
+      "messageId": "CAL013-0051",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T12:04:00",
+      "text": "Sobre o índice de desempenho, consegui calcular o percentil 95, mas falta validar se o cálculo está correto para filtros regionais."
+    },
+    {
+      "messageId": "CAL013-0052",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T13:48:00",
+      "text": "Você pode me enviar a fórmula exata usada no relatório anterior para comparar com a minha implementação?"
+    },
+    {
+      "messageId": "CAL013-0053",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T14:16:00",
+      "text": "Também preciso alinhar o formato do cabeçalho CSV com o cliente legacy: campos devem estar em caixa baixa e separados por ponto‑e‑vírgula."
+    },
+    {
+      "messageId": "CAL013-0054",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T15:03:00",
+      "text": "Ajustei o script de geração, porém o teste de importação ainda falha com erro de campo inesperado."
+    },
+    {
+      "messageId": "CAL013-0055",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T17:09:00",
+      "text": "Existe alguma configuração de importação no cliente legacy que eu deva habilitar para aceitar o ponto‑e‑vírgula?"
+    },
+    {
+      "messageId": "CAL013-0056",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-13T17:53:00",
+      "text": "Encerrando o dia, deixo o benchmark em aberto e aguardo sua orientação sobre memória e cabeçalho."
+    },
+    {
+      "messageId": "CAL013-0057",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-14T11:14:00",
+      "text": "Iniciei a validação final do chamado 4521; os campos de data estão corretos e o ticket pode ser fechado após revisão da QA."
+    },
+    {
+      "messageId": "CAL013-0058",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-14T11:35:00",
+      "text": "No ajuste de fuso horário do 4678, concluí a correção e o job está rodando sem erros nos últimos três ciclos."
+    },
+    {
+      "messageId": "CAL013-0059",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-14T11:47:00",
+      "text": "Ainda preciso validar a média móvel com a nova configuração antes do deploy programado para amanhã."
+    },
+    {
+      "messageId": "CAL013-0060",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-14T12:33:00",
+      "text": "Sobre o módulo CSV, implementei a correção de compatibilidade para o cliente legacy; o parser agora aceita UTF‑16 e delimitador ponto‑e‑vírgula."
+    },
+    {
+      "messageId": "CAL013-0061",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-14T14:20:00",
+      "text": "Testei a exportação com 5 mil registros; o tempo foi de 27 s, dentro da meta, mas notei pequenos atrasos na escrita do arquivo temporário."
+    },
+    {
+      "messageId": "CAL013-0062",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-14T16:04:00",
+      "text": "Preciso de sugestão para melhorar o desempenho da escrita em disco durante a exportação em alta carga."
+    },
+    {
+      "messageId": "CAL013-0063",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-14T16:41:00",
+      "text": "Por fim, deixo como pendência a validação do índice de desempenho e o benchmark final antes da entrega ao cliente."
+    },
+    {
+      "messageId": "CAL013-0064",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-15T08:13:00",
+      "text": "Revisitei o índice de desempenho; os cálculos agora consideram corretamente os filtros regionais e o percentil 95 está alinhado com a especificação."
+    },
+    {
+      "messageId": "CAL013-0065",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-15T09:09:00",
+      "text": "A resposta anterior interpretou que eu precisava mudar o delimitador para vírgula, mas eu já havia definido ponto‑e‑vírgula conforme o cliente legacy."
+    },
+    {
+      "messageId": "CAL013-0066",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-15T12:28:00",
+      "text": "Com relação ao benchmark, a compressão gzip está funcionando, porém o tempo ainda oscila entre 26 s e 29 s dependendo da carga de rede."
+    },
+    {
+      "messageId": "CAL013-0067",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-15T12:34:00",
+      "text": "Preciso de orientação para estabilizar o tempo de exportação, talvez ajustando o número de threads ou o tamanho dos buffers."
+    },
+    {
+      "messageId": "CAL013-0068",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-15T14:11:00",
+      "text": "Sobre a QA, o time pediu um teste de regressão que inclua o novo cálculo de média móvel e o fuso horário ajustado."
+    },
+    {
+      "messageId": "CAL013-0069",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-15T14:13:00",
+      "text": "Já preparei o script de teste automatizado, mas preciso confirmar se a cobertura de casos de borda está suficiente."
+    },
+    {
+      "messageId": "CAL013-0070",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-15T16:21:00",
+      "text": "Também surgiu um novo requisito: acrescentar a coluna 'versão_modulo' no CSV para rastrear a versão usada em cada exportação."
+    },
+    {
+      "messageId": "CAL013-0071",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-15T16:59:00",
+      "text": "Adicionei a coluna ao script, porém preciso validar se o cliente legacy aceita esse campo extra sem falha."
+    },
+    {
+      "messageId": "CAL013-0072",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-15T17:40:00",
+      "text": "Encerrando a semana, deixo em aberto a validação final do benchmark e a liberação do deploy do 4678 para sexta‑feira."
+    },
+    {
+      "messageId": "CAL013-0073",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-18T08:09:00",
+      "text": "Bom dia, preciso retomar o benchmark do módulo CSV; o último teste mostrou variação entre 26 s e 29 s. Pode me ajudar a gerar um script que capture o tempo médio em diferentes cargas?"
+    },
+    {
+      "messageId": "CAL013-0074",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-18T08:17:00",
+      "text": "A resposta trouxe vários exemplos de código que não preciso agora, poderia focar apenas na parte que calcula a média dos tempos?"
+    },
+    {
+      "messageId": "CAL013-0075",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-18T08:45:00",
+      "text": "Entendi, então ajustamos o script para incluir apenas a métrica de tempo médio. Também preciso que ele registre o número de linhas processadas por teste."
+    },
+    {
+      "messageId": "CAL013-0076",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-18T09:56:00",
+      "text": "Acabei de rodar a nova versão do script e percebi que o tempo ainda varia acima de 28 s quando o CSV tem mais de 200 k linhas. Alguma sugestão de otimização?"
+    },
+    {
+      "messageId": "CAL013-0077",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-18T10:48:00",
+      "text": "Obrigado pela sugestão de usar streaming; já implementei a leitura em blocos e o tempo caiu para 24 s. Vou validar no próximo commit."
+    },
+    {
+      "messageId": "CAL013-0078",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-18T17:15:00",
+      "text": "Confirmado, o benchmark está dentro da meta agora. Preciso preparar a documentação de mudança para o deploy da atualização do módulo."
+    },
+    {
+      "messageId": "CAL013-0079",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T09:28:00",
+      "text": "Sobre o chamado 4521, a validação QA foi concluída, mas o cliente solicitou um detalhe extra no relatório de logs. Como posso adicionar esse campo sem impactar o formato atual?"
+    },
+    {
+      "messageId": "CAL013-0080",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T09:32:00",
+      "text": "A proposta de incluir o campo na última linha do CSV pode quebrar o parser legado. Existe alternativa que mantenha compatibilidade?"
+    },
+    {
+      "messageId": "CAL013-0081",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T09:53:00",
+      "text": "Ok, vamos criar um arquivo de metadados separado. Preciso de um exemplo de como gerar esse JSON ao final da exportação."
+    },
+    {
+      "messageId": "CAL013-0082",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T10:05:00",
+      "text": "Recebi o exemplo, porém o caminho de saída ainda está hardcoded. Poderia parametrizar o diretório via variável de ambiente?"
+    },
+    {
+      "messageId": "CAL013-0083",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T12:23:00",
+      "text": "Ajustei o código; agora o caminho vem da variável EXPORT_PATH. Testei localmente e tudo parece ok. Preciso validar no ambiente de integração."
+    },
+    {
+      "messageId": "CAL013-0084",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T12:45:00",
+      "text": "A integração está rodando, mas o job falhou por falta de permissão na pasta temporária. Qual seria a melhor prática para lidar com isso no CI?"
+    },
+    {
+      "messageId": "CAL013-0085",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T13:35:00",
+      "text": "Entendi, vou usar um diretório temporário criado pelo próprio pipeline. Obrigado pela orientação."
+    },
+    {
+      "messageId": "CAL013-0086",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T14:51:00",
+      "text": "Com o ajuste feito, o job passou. Agora preciso atualizar a documentação de deploy para refletir a nova variável de ambiente."
+    },
+    {
+      "messageId": "CAL013-0087",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T14:53:00",
+      "text": "Já incluí a seção de variáveis no README, mas falta indicar a ordem de execução dos scripts. Pode me sugerir um fluxo claro?"
+    },
+    {
+      "messageId": "CAL013-0088",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-19T15:46:00",
+      "text": "Perfeito, vou seguir o fluxo sugerido e fechar o chamado 4521 após a última validação."
+    },
+    {
+      "messageId": "CAL013-0089",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-20T08:23:00",
+      "text": "No dia de hoje iniciei os testes de regressão do módulo CSV; preciso que o assistente valide se todos os casos de borda estão cobertos. Pode listar os cenários que já temos?"
+    },
+    {
+      "messageId": "CAL013-0090",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-20T09:23:00",
+      "text": "A lista inclui arquivos vazios, colunas adicionais e valores nulos, mas não vejo teste para encoding UTF‑8. É necessário acrescentar?"
+    },
+    {
+      "messageId": "CAL013-0091",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-20T09:42:00",
+      "text": "A resposta parece ter entendido que eu queria um teste novo, mas eu só precisava confirmar se o caso UTF‑8 já estava na suíte. Pode confirmar isso, por favor?"
+    },
+    {
+      "messageId": "CAL013-0092",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-20T10:11:00",
+      "text": "Confirmado, o caso UTF‑8 está incluído. Vou rodar a suíte completa e monitorar o tempo de execução."
+    },
+    {
+      "messageId": "CAL013-0093",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-20T15:51:00",
+      "text": "A suíte terminou em 7 minutos, dentro do limite esperado. Falhou apenas o teste de fuso horário quando o CSV tem horário de verão ativo."
+    },
+    {
+      "messageId": "CAL013-0094",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-20T17:06:00",
+      "text": "Preciso de um ajuste no parser para tratar corretamente o horário de verão; pode me indicar onde está a lógica de conversão de fuso?"
+    },
+    {
+      "messageId": "CAL013-0095",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T08:28:00",
+      "text": "Retomando o ajuste do fuso horário, encontrei a função convertTimeZone no utils.js. Quero refatorar para usar a biblioteca Intl. Pode gerar o trecho de código adequado?"
+    },
+    {
+      "messageId": "CAL013-0096",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T09:23:00",
+      "text": "A sugestão está boa, porém preciso garantir que o fallback para ambientes sem suporte a Intl continue funcionando. Como incluir esse fallback?"
+    },
+    {
+      "messageId": "CAL013-0097",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T09:54:00",
+      "text": "Implementado o fallback com try/catch; testei localmente e tudo funciona. Agora preciso atualizar o pipeline de CI para incluir um teste de compatibilidade com Node 10."
+    },
+    {
+      "messageId": "CAL013-0098",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T10:31:00",
+      "text": "Qual seria a melhor forma de configurar o CI para simular Node 10 sem mudar a versão global do runner?"
+    },
+    {
+      "messageId": "CAL013-0099",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T13:44:00",
+      "text": "A solução de usar nvm dentro do job parece viável. Vou adicionar o comando de instalação no script de build."
+    },
+    {
+      "messageId": "CAL013-0100",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T14:47:00",
+      "text": "Depois de configurar nvm, o job ainda usa Node 14 por padrão. Acho que preciso definir a variável NVM\ng\nde\nde\nde..."
+    },
+    {
+      "messageId": "CAL013-0101",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T14:58:00",
+      "text": "Ok, defini a variável NVM\ng\nde\nde\nde... e o job agora roda com Node 10. Todos os testes passaram."
+    },
+    {
+      "messageId": "CAL013-0102",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T15:58:00",
+      "text": "Com a compatibilidade garantida, podemos avançar para o deploy do módulo CSV. Preciso do checklist final de pré‑deploy."
+    },
+    {
+      "messageId": "CAL013-0103",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T16:02:00",
+      "text": "Checklist incluído: revisão de código, testes de regressão, validação de benchmark, verificação de variáveis de ambiente e backup da base de dados."
+    },
+    {
+      "messageId": "CAL013-0104",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-21T16:52:00",
+      "text": "Tudo pronto, vou agendar o deploy para amanhã cedo e comunicar a equipe."
+    },
+    {
+      "messageId": "CAL013-0105",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-22T08:50:00",
+      "text": "Bom dia, antes do deploy de amanhã, preciso confirmar se o backup da base de dados foi concluído ontem à noite. Já tenho o log de sucesso, mas o assistente pediu a data do backup novamente."
+    },
+    {
+      "messageId": "CAL013-0106",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-22T09:15:00",
+      "text": "A data já foi informada (2026‑05‑21 02:00), não é necessário repetir; só preciso da confirmação de que o backup está íntegro."
+    },
+    {
+      "messageId": "CAL013-0107",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-22T10:36:00",
+      "text": "Além disso, gostaria de validar se o script de migração de versão_modulo já está versionado no repositório. Pode checar o commit mais recente?"
+    },
+    {
+      "messageId": "CAL013-0108",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-22T10:42:00",
+      "text": "O commit está presente, mas o comentário não menciona a migração. Preciso atualizar a mensagem para refletir a mudança de schema."
+    },
+    {
+      "messageId": "CAL013-0109",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-22T12:21:00",
+      "text": "Atualizei o commit com a mensagem adequada e criei um tag v2.3.0. Agora preciso que o assistente gere um resumo das mudanças para o release notes."
+    },
+    {
+      "messageId": "CAL013-0110",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-22T15:44:00",
+      "text": "O resumo está ok, porém falta incluir a informação sobre a nova coluna versão_modulo no CSV. Pode acrescentar esse ponto?"
+    },
+    {
+      "messageId": "CAL013-0111",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-22T16:45:00",
+      "text": "Incluído o detalhe da coluna versão_modulo. O release notes está pronto para publicação."
+    },
+    {
+      "messageId": "CAL013-0112",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-22T17:45:00",
+      "text": "Com tudo validado, confirmo que o deploy ocorrerá conforme planejado amanhã às 09:00. Obrigado pelo apoio."
+    },
+    {
+      "messageId": "CAL013-0113",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-25T08:23:00",
+      "text": "Bom dia, preciso confirmar se o deploy do chamado 4678 ainda está previsto para amanhã, após a validação do benchmark final."
+    },
+    {
+      "messageId": "CAL013-0114",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-25T09:36:00",
+      "text": "A resposta anterior trouxe mais detalhes do que eu precisava, poderia resumir só o ponto sobre o horário do deploy?"
+    },
+    {
+      "messageId": "CAL013-0115",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-25T10:26:00",
+      "text": "Você pode me enviar o log do benchmark que foi rodado na última hora? Quero garantir que não há variações."
+    },
+    {
+      "messageId": "CAL013-0116",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-25T10:53:00",
+      "text": "A exportação CSV está agora estabilizada em cerca de 24 s, conforme o último teste."
+    },
+    {
+      "messageId": "CAL013-0117",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-25T12:47:00",
+      "text": "Precisamos ajustar o fuso horário com fallback Intl; já tem alguma configuração pronta?"
+    },
+    {
+      "messageId": "CAL013-0118",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-25T12:49:00",
+      "text": "Concluí os testes de regressão, só falta revisar os release notes."
+    },
+    {
+      "messageId": "CAL013-0119",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-25T14:19:00",
+      "text": "Pode gerar um modelo de release notes que inclua as mudanças de benchmark e CSV?"
+    },
+    {
+      "messageId": "CAL013-0120",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-25T15:22:00",
+      "text": "Acabei de receber prioridade alta no ticket 5021, preciso reavaliar o tempo de deploy."
+    },
+    {
+      "messageId": "CAL013-0121",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-25T16:20:00",
+      "text": "Confirmando: o deploy do 4678 está programado para 2026‑05‑23 09:00, tudo certo?"
+    },
+    {
+      "messageId": "CAL013-0122",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-26T08:53:00",
+      "text": "Validando o benchmark novamente, tudo parece dentro dos limites esperados."
+    },
+    {
+      "messageId": "CAL013-0123",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-26T14:43:00",
+      "text": "Qual a política de retenção dos logs de benchmark que precisamos seguir?"
+    },
+    {
+      "messageId": "CAL013-0124",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-26T15:20:00",
+      "text": "CSV está consistentemente em 24 s, não vejo mais regressão."
+    },
+    {
+      "messageId": "CAL013-0125",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-26T15:46:00",
+      "text": "Tem alguma atualização sobre o patch de segurança que foi anunciado ontem?"
+    },
+    {
+      "messageId": "CAL013-0126",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-26T15:58:00",
+      "text": "Planejo iniciar os testes de integração amanhã, preciso que o ambiente esteja pronto."
+    },
+    {
+      "messageId": "CAL013-0127",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-27T11:42:00",
+      "text": "Iniciei os testes da nova funcionalidade de filtro avançado no módulo de relatórios."
+    },
+    {
+      "messageId": "CAL013-0128",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-27T12:55:00",
+      "text": "Falha no teste unitário: a função getFilteredData retorna null em casos de campo vazio."
+    },
+    {
+      "messageId": "CAL013-0129",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-27T14:01:00",
+      "text": "A sugestão anterior não resolveu o problema; o erro persiste mesmo ajustando o parâmetro."
+    },
+    {
+      "messageId": "CAL013-0130",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-27T14:42:00",
+      "text": "Existe algum método alternativo para depurar esse caso sem alterar a lógica principal?"
+    },
+    {
+      "messageId": "CAL013-0131",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-28T10:55:00",
+      "text": "Analisando o stack trace, parece que o erro vem da camada de serviço ao lidar com valores nulos."
+    },
+    {
+      "messageId": "CAL013-0132",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-28T11:52:00",
+      "text": "Qual a configuração recomendada para o parâmetro maxRetries na chamada ao serviço externo?"
+    },
+    {
+      "messageId": "CAL013-0133",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-28T12:51:00",
+      "text": "Ajustei maxRetries para 5 e o erro desapareceu nos testes locais."
+    },
+    {
+      "messageId": "CAL013-0134",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-28T13:03:00",
+      "text": "Pode revisar o código que alterei e confirmar se está alinhado com as boas práticas?"
+    },
+    {
+      "messageId": "CAL013-0135",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-28T15:35:00",
+      "text": "Recebi um chamado urgente (ticket 6184) que requer correção de cálculo de imposto."
+    },
+    {
+      "messageId": "CAL013-0136",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-28T16:15:00",
+      "text": "Qual o horário de janela de deploy permitido nesta semana? Preciso encaixar as mudanças."
+    },
+    {
+      "messageId": "CAL013-0137",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-28T16:38:00",
+      "text": "Release notes já está quase finalizado, só faltam os detalhes do ajuste de timezone."
+    },
+    {
+      "messageId": "CAL013-0138",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-28T17:06:00",
+      "text": "Preciso de um resumo das principais mudanças para enviar ao gestor até o fim do dia."
+    },
+    {
+      "messageId": "CAL013-0139",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-28T17:46:00",
+      "text": "Encerrando as atividades de hoje, deixo tudo pronto para o deploy de amanhã."
+    },
+    {
+      "messageId": "CAL013-0140",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-29T09:55:00",
+      "text": "Release notes finalizado, incluí benchmark, CSV e fallback de timezone."
+    },
+    {
+      "messageId": "CAL013-0141",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-29T14:31:00",
+      "text": "Já informei o horário do deploy, não é necessário repetir a informação novamente."
+    },
+    {
+      "messageId": "CAL013-0142",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-29T16:43:00",
+      "text": "Confirmo que o deploy está agendado para 2026‑05‑30 09:00, conforme o planejamento."
+    },
+    {
+      "messageId": "CAL013-0143",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-05-29T17:07:00",
+      "text": "Preciso de um checklist de monitoramento pós‑deploy para garantir que tudo está estável."
+    },
+    {
+      "messageId": "CAL013-0144",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-01T11:37:00",
+      "text": "Bom dia, preciso retomar o benchmark do chamado 4678; o deploy ainda está pendente e preciso validar o tempo de resposta da nova query antes de liberar."
+    },
+    {
+      "messageId": "CAL013-0145",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-01T12:06:00",
+      "text": "A sugestão de usar o parâmetro --max-time no curl não trouxe a clareza que eu precisava; o tempo ainda varia muito entre execuções."
+    },
+    {
+      "messageId": "CAL013-0146",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-01T12:31:00",
+      "text": "Então, vamos analisar o log de consultas do banco para identificar gargalos; poderia me mostrar os últimos 1000 registros de query_time?"
+    },
+    {
+      "messageId": "CAL013-0147",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-01T14:18:00",
+      "text": "Obrigado, já consegui filtrar o período. Notei que há picos de latência às 10h e 15h; devo ajustar o pool de conexões?"
+    },
+    {
+      "messageId": "CAL013-0148",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-01T14:27:00",
+      "text": "Confirmei que o ajuste do pool reduz o pico, mas ainda há um outlier acima de 5 s; preciso de um índice adicional no campo status."
+    },
+    {
+      "messageId": "CAL013-0149",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-01T14:50:00",
+      "text": "Qual seria a melhor estratégia de indexação para melhorar a filtragem por status sem causar overhead nas inserções?"
+    },
+    {
+      "messageId": "CAL013-0150",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-01T14:52:00",
+      "text": "Entendi, vou criar um índice composto (status, created_at). Enquanto isso, preciso validar a exportação CSV que ficou em ~24 s; poderia sugerir um paralelismo de leitura?"
+    },
+    {
+      "messageId": "CAL013-0151",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-01T15:04:00",
+      "text": "Testei a leitura em duas threads, o tempo caiu para 18 s, mas o fuso horário ainda apresenta inconsistência em alguns registros; preciso de fallback para Intl?"
+    },
+    {
+      "messageId": "CAL013-0152",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-01T17:49:00",
+      "text": "Ajustei o fallback e tudo parece correto; vou fechar a revisão de código e aguardar o checklist pós‑deploy antes da release de 2026‑05‑30."
+    },
+    {
+      "messageId": "CAL013-0153",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-02T11:11:00",
+      "text": "Iniciei a revisão de código do módulo de geração de relatórios; encontrei um warning de depreciação no uso de moment.js."
+    },
+    {
+      "messageId": "CAL013-0154",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-02T11:49:00",
+      "text": "Qual seria a alternativa recomendada para substituir moment.js mantendo suporte a fuso horário?"
+    },
+    {
+      "messageId": "CAL013-0155",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-02T13:33:00",
+      "text": "Obrigado pela sugestão do date-fns‑tz; já atualizei as dependências e estou rodando os testes unitários."
+    },
+    {
+      "messageId": "CAL013-0156",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-02T14:50:00",
+      "text": "Os testes de regressão concluíram sem falhas, mas preciso confirmar se o novo parser de CSV trata corretamente campos com aspas duplas."
+    },
+    {
+      "messageId": "CAL013-0157",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-02T16:17:00",
+      "text": "Poderia me indicar um caso de teste que cubra campos contendo aspas internas e delimitadores?"
+    },
+    {
+      "messageId": "CAL013-0158",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-02T17:27:00",
+      "text": "Incluí o caso de teste e tudo passou; agora preciso validar a integração com o pipeline CI que falhou na última build por timeout."
+    },
+    {
+      "messageId": "CAL013-0159",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-02T17:39:00",
+      "text": "Ajustei o timeout do job para 30 min, a build está estável. Vou seguir para a documentação das notas de release."
+    },
+    {
+      "messageId": "CAL013-0160",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-03T12:09:00",
+      "text": "Revisitei o checklist pós‑deploy; falta confirmar a limpeza de cache nas instâncias de staging antes da liberação final."
+    },
+    {
+      "messageId": "CAL013-0161",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-03T13:16:00",
+      "text": "Qual comando você recomenda para invalidar o cache Redis de forma segura em todas as réplicas?"
+    },
+    {
+      "messageId": "CAL013-0162",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-03T14:20:00",
+      "text": "A resposta pediu novamente o endereço IP das réplicas, mas eu já havia informado que são 10.2.1.10‑12 no bloco anterior."
+    },
+    {
+      "messageId": "CAL013-0163",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-03T15:23:00",
+      "text": "Utilizando o script de invalidação, consegui limpar o cache; preciso agora validar a consistência dos relatórios gerados em staging."
+    },
+    {
+      "messageId": "CAL013-0164",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-03T16:20:00",
+      "text": "Os relatórios batem com produção, exceto por um desvio de 0,02 % nos totais; isso pode ser efeito de arredondamento?"
+    },
+    {
+      "messageId": "CAL013-0165",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-04T10:32:00",
+      "text": "Sobre o desvio de arredondamento, o assistente sugeriu revisar a configuração de precision no ORM; estou verificando as definições atuais."
+    },
+    {
+      "messageId": "CAL013-0166",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-04T10:42:00",
+      "text": "Ajustei a precisão para 4 casas decimais, mas o desvio persiste; acredito que a causa esteja na agregação feita na camada de serviço."
+    },
+    {
+      "messageId": "CAL013-0167",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-04T10:46:00",
+      "text": "Preciso de um exemplo de como refatorar a agregação para usar a função SUM no nível de banco ao invés de processamento em memória."
+    },
+    {
+      "messageId": "CAL013-0168",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-04T10:52:00",
+      "text": "Implementado o SUM direto no SELECT; o desvio desapareceu nos testes. Próximo passo: validar o impacto de performance nas consultas de grande volume."
+    },
+    {
+      "messageId": "CAL013-0169",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-04T11:39:00",
+      "text": "Os testes de carga mostram aumento de 12 % no tempo de resposta, ainda dentro do SLA; vou preparar o plano de rollout para a próxima semana."
+    },
+    {
+      "messageId": "CAL013-0170",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-05T09:14:00",
+      "text": "Com o plano de rollout pronto, preciso comunicar a equipe de suporte sobre a janela de manutenção programada para 2026‑06‑12."
+    },
+    {
+      "messageId": "CAL013-0171",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-05T10:28:00",
+      "text": "A resposta trouxe um detalhamento extenso de todos os passos de comunicação, mas eu só precisava do modelo de e‑mail resumido."
+    },
+    {
+      "messageId": "CAL013-0172",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-05T11:11:00",
+      "text": "Segue o modelo de e‑mail que pretendo usar; caso precise de ajustes, me avise antes de enviar ao time."
+    },
+    {
+      "messageId": "CAL013-0173",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-05T16:59:00",
+      "text": "Tudo pronto, aguardo a aprovação final do manager para disparar a notificação e prosseguir com o deploy."
+    },
+    {
+      "messageId": "CAL013-0174",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-08T11:07:00",
+      "text": "Bom dia, preciso retomar o chamado 4678; ainda aguardando a liberação do deploy, mas gostaria de validar se o script de migração que ajusta o fuso horário está pronto para o próximo rollout."
+    },
+    {
+      "messageId": "CAL013-0175",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-08T11:17:00",
+      "text": "Acabei de conferir o log, mas o assistente ainda pediu a data de início da migração que já havia informado na mensagem anterior. A informação continua: 2026‑06‑12 às 02:00 UTC."
+    },
+    {
+      "messageId": "CAL013-0176",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-08T12:40:00",
+      "text": "Entendo, então preciso apenas confirmar se o fallback de horário está incluído no pacote de export CSV otimizada que já está em 18 s. Pode validar a configuração?"
+    },
+    {
+      "messageId": "CAL013-0177",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-08T13:54:00",
+      "text": "Perfeito, assim que o assistente confirmar, vou atualizar a checklist pós‑deploy e fechar a tarefa de revisão de código."
+    },
+    {
+      "messageId": "CAL013-0178",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-09T08:21:00",
+      "text": "Hoje encontrei um desvio nos relatórios financeiros que parece relacionado ao índice composto que criamos na base de dados; preciso de ajuda para gerar a query que isola os registros afetados."
+    },
+    {
+      "messageId": "CAL013-0179",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-09T09:08:00",
+      "text": "A query deve considerar a coluna data_ref e o novo índice (cliente_id, data_ref); também preciso ordenar por data_ref desc para facilitar a inspeção."
+    },
+    {
+      "messageId": "CAL013-0180",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-09T12:20:00",
+      "text": "Além disso, poderia sugerir um teste unitário que cubra o caso de fuso horário cruzado que já impactou a exportação CSV?"
+    },
+    {
+      "messageId": "CAL013-0181",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-09T12:51:00",
+      "text": "Aproveitando, preciso que o assistente verifique se há dependências pendentes no módulo de relatórios que possam impedir o rollout de 12/06."
+    },
+    {
+      "messageId": "CAL013-0182",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-09T13:52:00",
+      "text": "Vi que o checklist pós‑deploy tem ainda a etapa ‘validar integridade de logs’; preciso de um modelo de verificação rápida para usar nessa fase."
+    },
+    {
+      "messageId": "CAL013-0183",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-09T14:49:00",
+      "text": "Também gostaria de confirmar se o backup incremental programado para o fim de semana está configurado corretamente após a inclusão do novo índice."
+    },
+    {
+      "messageId": "CAL013-0184",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-09T17:44:00",
+      "text": "Por fim, preciso de um resumo das alterações de schema feitas nos últimos dois sprints para anexar na comunicação final com a equipe de produto."
+    },
+    {
+      "messageId": "CAL013-0185",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-10T09:32:00",
+      "text": "Na manhã de hoje, o teste de carga falhou ao simular 1500 requisições simultâneas; parece que o limitador de taxa não está respeitando a nova regra de burst."
+    },
+    {
+      "messageId": "CAL013-0186",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-10T11:39:00",
+      "text": "Preciso que o assistente me mostre como ajustar a configuração do limitador para suportar burst de 200 pedidos sem erro 429."
+    },
+    {
+      "messageId": "CAL013-0187",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-10T13:52:00",
+      "text": "A resposta anterior do assistente interpretou que eu queria mudar o limite máximo, mas na verdade preciso apenas alterar o parâmetro de burst temporário; poderia focar nessa correção?"
+    },
+    {
+      "messageId": "CAL013-0188",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-10T14:16:00",
+      "text": "Depois de ajustar, vou rodar novamente o teste de carga e preciso que o assistente registre os resultados para comparação com a baseline anterior."
+    },
+    {
+      "messageId": "CAL013-0189",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-10T17:40:00",
+      "text": "Também preciso de um lembrete de que o rollout está marcado para 12/06, portanto qualquer mudança deve ser compatível com a janela de manutenção."
+    },
+    {
+      "messageId": "CAL013-0190",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-11T09:37:00",
+      "text": "Bom dia, comecei a validar os relatórios de auditoria após a atualização do índice; encontrei duas linhas com valores nulos inesperados no campo status."
+    },
+    {
+      "messageId": "CAL013-0191",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-11T10:27:00",
+      "text": "Esses valores nulos podem estar ligados à migração de fuso horário; preciso de uma análise de qual etapa da ETL está gerando o problema."
+    },
+    {
+      "messageId": "CAL013-0192",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-11T12:26:00",
+      "text": "Se for o caso, gostaria de um script de correção que preencha o status padrão 'PENDENTE' quando o campo vier nulo."
+    },
+    {
+      "messageId": "CAL013-0193",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-11T14:29:00",
+      "text": "Além disso, preciso que o assistente verifique se a configuração do fallback CSV ainda está ativa após a última rodada de testes."
+    },
+    {
+      "messageId": "CAL013-0194",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-11T15:23:00",
+      "text": "Confirmando, o rollout está confirmado para 12/06; preciso que o assistente gere um checklist resumido das pendências finais para a comunicação com o time de suporte."
+    },
+    {
+      "messageId": "CAL013-0195",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-11T15:54:00",
+      "text": "Por fim, gostaria de agendar um lembrete para revisar a documentação de deploy às 15:00, assim garantimos que tudo esteja alinhado antes do release."
+    },
+    {
+      "messageId": "CAL013-0196",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-12T09:46:00",
+      "text": "Revisando a checklist, notei que ainda falta validar a exportação CSV em ambiente de staging com o novo fuso horário; preciso de um passo a passo para esse teste."
+    },
+    {
+      "messageId": "CAL013-0197",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-12T12:55:00",
+      "text": "A resposta anterior incluiu detalhes extensos sobre todo o processo de deploy, mas eu só preciso do procedimento resumido para a validação de CSV em staging agora."
+    },
+    {
+      "messageId": "CAL013-0198",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-12T12:56:00",
+      "text": "Também preciso confirmar se o backup incremental já foi disparado hoje; caso não, solicito a execução manual antes do fim do dia."
+    },
+    {
+      "messageId": "CAL013-0199",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-12T14:41:00",
+      "text": "Outra demanda: o assistente pode gerar um resumo das alterações de código dos últimos três commits para incluir no release notes?"
+    },
+    {
+      "messageId": "CAL013-0200",
+      "userId": "CAL013",
+      "userName": "Colaborador CAL013",
+      "createdAt": "2026-06-12T15:07:00",
+      "text": "Encerrando, aguardo a confirmação de que todas as pendências do checklist foram marcadas como concluídas; assim finalizo a preparação para o rollout de 12/06."
+    }
+  ],
+  "review_alert_message_ids": []
+}

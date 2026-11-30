@@ -1,0 +1,345 @@
+{
+  "userId": "CAL007",
+  "dates": [
+    "2026-05-06",
+    "2026-05-13",
+    "2026-05-22",
+    "2026-05-29",
+    "2026-06-03",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-10"
+  ],
+  "messages": [
+    {
+      "messageId": "CAL007-0012",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-06T08:40:00",
+      "text": "Oi, ainda estou sem resposta do cliente Y sobre a proposta enviada. Você tem como disparar um lembrete automático?"
+    },
+    {
+      "messageId": "CAL007-0013",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-06T10:37:00",
+      "text": "Além disso, preciso validar se o script de migração que usamos ontem rodou sem erros nos servidores de teste."
+    },
+    {
+      "messageId": "CAL007-0014",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-06T14:49:00",
+      "text": "A sugestão que você deu pra usar o script padrão não funcionou, ainda aparece o erro 0x80070005. Tem outra alternativa?"
+    },
+    {
+      "messageId": "CAL007-0015",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-06T16:08:00",
+      "text": "Ok, então vamos tentar outra abordagem: preciso que o log de exceção seja exportado em CSV para eu analisar manualmente."
+    },
+    {
+      "messageId": "CAL007-0016",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-06T17:02:00",
+      "text": "Também preciso checar se o cliente Z já recebeu a documentação de onboarding que prometemos na sexta."
+    },
+    {
+      "messageId": "CAL007-0017",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-06T17:16:00",
+      "text": "Se puder abrir um chamado de follow‑up pra garantir que ele receba tudo até amanhã, agradeço."
+    },
+    {
+      "messageId": "CAL007-0054",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-13T08:05:00",
+      "text": "Bom dia, hoje preciso validar a informação de contato do cliente C antes de encaminhar a demanda para o time de integração."
+    },
+    {
+      "messageId": "CAL007-0055",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-13T12:10:00",
+      "text": "A resposta anterior do assistente pareceu confundir o número do cliente com o ID do ticket. Pode esclarecer?"
+    },
+    {
+      "messageId": "CAL007-0056",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-13T16:53:00",
+      "text": "Entendi que você misturou os campos, mas eu preciso do telefone do cliente C, não do ID do ticket. Pode me passar o número correto?"
+    },
+    {
+      "messageId": "CAL007-0057",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-13T17:11:00",
+      "text": "Além disso, preciso agendar a reunião de follow‑up para quinta-feira às 15h, confirma a disponibilidade?"
+    },
+    {
+      "messageId": "CAL007-0105",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-22T09:26:00",
+      "text": "Bom dia, vamos finalizar o relatório final que está quase pronto. Preciso apenas da última revisão de texto antes de enviar ao gerente."
+    },
+    {
+      "messageId": "CAL007-0106",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-22T09:55:00",
+      "text": "Você pediu a data de entrega novamente, mas eu já tinha informado que é até sexta às 17h, então não precisa repetir."
+    },
+    {
+      "messageId": "CAL007-0107",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-22T11:03:00",
+      "text": "Confirma se o gestor de qualidade já assinou o relatório de SLA? Preciso fechar essa etapa hoje."
+    },
+    {
+      "messageId": "CAL007-0108",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-22T14:25:00",
+      "text": "Se ainda não assinou, me avisa para eu entrar em contato direto com ele."
+    },
+    {
+      "messageId": "CAL007-0109",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-22T15:33:00",
+      "text": "Por fim, preciso que você agende o envio do relatório final ao gerente para amanhã de manhã, assim garantimos o prazo."
+    },
+    {
+      "messageId": "CAL007-0135",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-29T09:54:00",
+      "text": "Já temos a assinatura do gestor no relatório de SLA ou ainda está pendente?"
+    },
+    {
+      "messageId": "CAL007-0136",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-29T14:01:00",
+      "text": "Você acabou de pedir a data de envio do relatório, mas eu já informei que será amanhã; precisamos só das assinaturas restantes."
+    },
+    {
+      "messageId": "CAL007-0137",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-29T16:14:00",
+      "text": "A assinatura do gerente ainda não chegou, precisamos confirmar se ele vai assinar ainda hoje."
+    },
+    {
+      "messageId": "CAL007-0138",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-29T16:15:00",
+      "text": "Assim que tivermos ambas as assinaturas, pode disparar o relatório final para o cliente B?"
+    },
+    {
+      "messageId": "CAL007-0139",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-05-29T17:32:00",
+      "text": "Para a próxima semana, quero focar na revisão dos tickets críticos e na preparação do novo dashboard de performance."
+    },
+    {
+      "messageId": "CAL007-0150",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T08:32:00",
+      "text": "Acabei de receber um retorno do cliente E dizendo que o documento enviado está incompleto; preciso de um modelo de e‑mail para solicitar a versão correta."
+    },
+    {
+      "messageId": "CAL007-0151",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T08:59:00",
+      "text": "Sobre a interrupção de serviço, o monitor mostrou que o incidente começou às 09:30; pode gerar um timeline resumido para o relatório?"
+    },
+    {
+      "messageId": "CAL007-0152",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T09:37:00",
+      "text": "A sugestão do assistente de apenas atualizar o campo de status não resolve a necessidade de detalhar as causas raízes; preciso de um plano de ação mais completo."
+    },
+    {
+      "messageId": "CAL007-0153",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T11:28:00",
+      "text": "Voltando ao SLA, o gestor ainda não assinou; tem como criar um alerta de follow‑up para a tarde?"
+    },
+    {
+      "messageId": "CAL007-0154",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T11:32:00",
+      "text": "O ticket 5789 ficou em espera porque falta a aprovação do cliente F; pode enviar um lembrete automático para ele?"
+    },
+    {
+      "messageId": "CAL007-0155",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T11:35:00",
+      "text": "Precisamos revisar a política de retenção de dados antes da auditoria; tem algum documento modelo que eu possa adaptar?"
+    },
+    {
+      "messageId": "CAL007-0156",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T13:27:00",
+      "text": "Sobre o relatório final, já inseri as assinaturas pendentes, mas quero incluir um resumo executivo de 150 palavras; pode gerar esse texto?"
+    },
+    {
+      "messageId": "CAL007-0157",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T14:30:00",
+      "text": "O cliente G perguntou sobre a disponibilidade da nova feature; preciso de uma resposta rápida com os próximos passos de implantação."
+    },
+    {
+      "messageId": "CAL007-0158",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T14:35:00",
+      "text": "Acabei de notar que o assistente não considerou a janela de manutenção programada ao sugerir a migração; como ajustamos isso?"
+    },
+    {
+      "messageId": "CAL007-0159",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-03T17:56:00",
+      "text": "Por fim, gostaria de marcar um check‑in rápido com a equipe de QA para validar o teste de regressão que planejamos para a próxima semana."
+    },
+    {
+      "messageId": "CAL007-0166",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-05T15:30:00",
+      "text": "Manhã, verifiquei que o assistente entendeu que eu queria a data de vencimento do SLA, mas eu estava pedindo a data de assinatura; pode corrigir isso?"
+    },
+    {
+      "messageId": "CAL007-0167",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-05T15:32:00",
+      "text": "A interpretação ficou errada, então ainda não tenho a confirmação da assinatura do gerente de performance; preciso do status atualizado da assinatura."
+    },
+    {
+      "messageId": "CAL007-0168",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-05T16:57:00",
+      "text": "O cliente I solicitou um upgrade urgente; vamos abrir o ticket 7093 e priorizar como crítico, certo?"
+    },
+    {
+      "messageId": "CAL007-0169",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-05T17:40:00",
+      "text": "Para fechar a semana, quero deixar um resumo das pendências: assinaturas do SLA, acompanhamento da interrupção e revisão dos tickets críticos. Pode gerar esse resumo?"
+    },
+    {
+      "messageId": "CAL007-0170",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-08T12:54:00",
+      "text": "Bom dia, preciso checar o status do ticket 5789 que está aberto há três dias; o cliente quer saber se já tem previsão de solução."
+    },
+    {
+      "messageId": "CAL007-0171",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-08T14:14:00",
+      "text": "Na resposta anterior você entendeu que eu queria fechar o ticket, mas ainda preciso da atualização de andamento, pode confirmar?"
+    },
+    {
+      "messageId": "CAL007-0172",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-08T14:33:00",
+      "text": "Também queria saber se o SLA que está pendente já tem alguma movimentação da parte do gestor, tem algum documento que eu possa encaminhar?"
+    },
+    {
+      "messageId": "CAL007-0173",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-08T15:58:00",
+      "text": "Ok, então vou aguardar a confirmação e depois preparar o envio do relatório final amanhã."
+    },
+    {
+      "messageId": "CAL007-0180",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-10T09:37:00",
+      "text": "Bom dia, preciso atualizar o cliente da conta 578 sobre o ticket 7093; ele quer saber se o problema já foi isolado."
+    },
+    {
+      "messageId": "CAL007-0181",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-10T10:24:00",
+      "text": "Também gostaria de confirmar se a retenção de dados está dentro do prazo da política nova que entrou em vigor na última semana."
+    },
+    {
+      "messageId": "CAL007-0182",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-10T11:09:00",
+      "text": "Na sua última mensagem você pediu o número do ticket novamente, mas eu já tinha informado que era 5789; pode usar essa informação para prosseguir?"
+    },
+    {
+      "messageId": "CAL007-0183",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-10T11:53:00",
+      "text": "Sobre o checklist do servidor X, ainda falta validar o backup incremental; você pode marcar isso como pendente?"
+    },
+    {
+      "messageId": "CAL007-0184",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-10T12:31:00",
+      "text": "Tem algum detalhe novo do time de segurança que eu deva incluir no relatório de auditoria?"
+    },
+    {
+      "messageId": "CAL007-0185",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-10T12:40:00",
+      "text": "O cliente da conta 342 quer saber se o resumo das interações já está pronto; podemos enviar agora?"
+    },
+    {
+      "messageId": "CAL007-0186",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-10T13:22:00",
+      "text": "Precisamos alinhar a assinatura do gerente de performance; tem alguma data prevista para a aprovação?"
+    },
+    {
+      "messageId": "CAL007-0187",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-10T13:57:00",
+      "text": "Verifiquei que o SLA ainda está aguardando assinatura; há alguma etapa que eu possa acelerar?"
+    },
+    {
+      "messageId": "CAL007-0188",
+      "userId": "CAL007",
+      "userName": "Colaborador CAL007",
+      "createdAt": "2026-06-10T15:02:00",
+      "text": "Encerrando, só confirmo que o relatório final está pronto e será enviado amanhã, conforme planejado."
+    }
+  ],
+  "review_alert_message_ids": []
+}

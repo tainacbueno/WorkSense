@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Experimental private data
+[Pp][Rr][Ii][Vv][Aa][Dd][Oo]/
+relatorio_privado/
+plano_privado.json
+plano_comunicacional.json
+manifesto_experimental.json
+rotulos_revelados.json
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini

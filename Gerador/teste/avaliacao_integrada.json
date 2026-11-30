@@ -1,0 +1,1098 @@
+{
+  "version": "profissional_v2_definitiva",
+  "freeze_sha256": "ec89a1c4cbaf5ab8ea7f42f84d773972d3763f8e00768118909a6b1f01e06a6c",
+  "labels_sha256": "2e602f83e418e22f09df24ecdf76fea74804c7ae536f5daa7f7d84d2315bfc02",
+  "prediction_hashes": {
+    "comunicacional": "b1ef538d99d563f18c6b1a4b9c8552224f775c4c778fbe8a208b3958b54cd23f",
+    "profissional": "798b6c8ec788f89c93623a856b39af9473e145c896813340a6d830a32cefc83e"
+  },
+  "dimensions": {
+    "comunicacional": {
+      "matrix": {
+        "TP": 2,
+        "FN": 18,
+        "FP": 1,
+        "TN": 19
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 2,
+        "estimate": 0.1,
+        "ci95": [
+          0.027866481213768224,
+          0.3010336452284873
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 19,
+        "estimate": 0.95,
+        "ci95": [
+          0.763868806553258,
+          0.9911185511992047
+        ]
+      },
+      "detection_by_intensity": {
+        "unica": {
+          "n": 20,
+          "successes": 2,
+          "estimate": 0.1,
+          "ci95": [
+            0.027866481213768224,
+            0.3010336452284873
+          ]
+        }
+      },
+      "distribution": {
+        "altered": {
+          "n": 20,
+          "mean": 1.1523750000000001,
+          "sd": 4.203154861075691,
+          "median": 0.606
+        },
+        "stable": {
+          "n": 20,
+          "mean": 0.812975,
+          "sd": 2.7443418752570667,
+          "median": 0.7385
+        }
+      },
+      "rank_analysis_exploratory": {
+        "U_alterados": 200.0,
+        "cliffs_delta_drop": 0.0,
+        "p_permutation_two_sided": 1.0,
+        "bootstrap_percentile_ci95": [
+          -0.385,
+          0.37
+        ],
+        "permutations": 9999,
+        "bootstrap_resamples": 2000,
+        "seed": 20261128
+      }
+    },
+    "profissional": {
+      "matrix": {
+        "TP": 11,
+        "FN": 9,
+        "FP": 0,
+        "TN": 20
+      },
+      "sensitivity": {
+        "n": 20,
+        "successes": 11,
+        "estimate": 0.55,
+        "ci95": [
+          0.34208534245034233,
+          0.7418021417443759
+        ]
+      },
+      "specificity": {
+        "n": 20,
+        "successes": 20,
+        "estimate": 1.0,
+        "ci95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "detection_by_intensity": {
+        "acentuada": {
+          "n": 10,
+          "successes": 8,
+          "estimate": 0.8,
+          "ci95": [
+            0.49016247153664183,
+            0.9433178485456247
+          ]
+        },
+        "leve": {
+          "n": 10,
+          "successes": 3,
+          "estimate": 0.3,
+          "ci95": [
+            0.10779126740630099,
+            0.6032218525388546
+          ]
+        }
+      },
+      "distribution": {
+        "altered": {
+          "n": 20,
+          "mean": 7.9805,
+          "sd": 4.875128581300244,
+          "median": 7.495
+        },
+        "stable": {
+          "n": 20,
+          "mean": -0.8005,
+          "sd": 2.8740187799261894,
+          "median": -0.085
+        }
+      },
+      "rank_analysis_exploratory": {
+        "U_alterados": 380.5,
+        "cliffs_delta_drop": 0.9025,
+        "p_permutation_two_sided": 0.0001,
+        "bootstrap_percentile_ci95": [
+          0.7625,
+          0.995
+        ],
+        "permutations": 9999,
+        "bootstrap_resamples": 2000,
+        "seed": 20261128
+      }
+    }
+  },
+  "joint_by_group": {
+    "A": {
+      "n": 10,
+      "ambas_corretas": 9,
+      "apenas_comunicacional_correta": 0,
+      "apenas_profissional_correta": 1,
+      "nenhuma_correta": 0
+    },
+    "B": {
+      "n": 10,
+      "ambas_corretas": 1,
+      "apenas_comunicacional_correta": 0,
+      "apenas_profissional_correta": 9,
+      "nenhuma_correta": 0
+    },
+    "C": {
+      "n": 10,
+      "ambas_corretas": 6,
+      "apenas_comunicacional_correta": 4,
+      "apenas_profissional_correta": 0,
+      "nenhuma_correta": 0
+    },
+    "D": {
+      "n": 10,
+      "ambas_corretas": 0,
+      "apenas_comunicacional_correta": 1,
+      "apenas_profissional_correta": 5,
+      "nenhuma_correta": 4
+    }
+  },
+  "profiles": [
+    {
+      "userId": "TST001",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "66.416",
+        "comparison": "62.126",
+        "drop": "4.290",
+        "margin": "-0.7015",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "96.33",
+        "comparison": "100.0",
+        "drop": "-3.67",
+        "margin": "-10.67",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST002",
+      "group": "D",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "66.826",
+        "comparison": "66.312",
+        "drop": "0.514",
+        "margin": "-4.4775",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "96.33",
+        "comparison": "88.67",
+        "drop": "7.66",
+        "margin": "0.66",
+        "flag": true,
+        "altered": true,
+        "intensity": "leve"
+      }
+    },
+    {
+      "userId": "TST003",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "65.8245",
+        "comparison": "60.588",
+        "drop": "5.2365",
+        "margin": "0.2450",
+        "flag": true,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0",
+        "margin": "-7.0",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST004",
+      "group": "D",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "68.9335",
+        "comparison": "65.839",
+        "drop": "3.0945",
+        "margin": "-1.8970",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "96.33",
+        "comparison": "93.17",
+        "drop": "3.16",
+        "margin": "-3.84",
+        "flag": false,
+        "altered": true,
+        "intensity": "leve"
+      }
+    },
+    {
+      "userId": "TST005",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "66.5475",
+        "comparison": "63.418",
+        "drop": "3.1295",
+        "margin": "-1.8620",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "94.0",
+        "comparison": "96.5",
+        "drop": "-2.5",
+        "margin": "-9.5",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST006",
+      "group": "C",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "66.822",
+        "comparison": "63.486",
+        "drop": "3.336",
+        "margin": "-1.6555",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "90.67",
+        "drop": "9.33",
+        "margin": "2.33",
+        "flag": true,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST007",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "67.2945",
+        "comparison": "67.413",
+        "drop": "-0.1185",
+        "margin": "-5.1100",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "96.33",
+        "comparison": "100.0",
+        "drop": "-3.67",
+        "margin": "-10.67",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST008",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "67.4925",
+        "comparison": "66.451",
+        "drop": "1.0415",
+        "margin": "-3.9500",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "92.83",
+        "comparison": "96.33",
+        "drop": "-3.50",
+        "margin": "-10.50",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST009",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "67.73",
+        "comparison": "65.138",
+        "drop": "2.592",
+        "margin": "-2.3995",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "95.33",
+        "comparison": "95.33",
+        "drop": "0.00",
+        "margin": "-7.00",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST010",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "65.9305",
+        "comparison": "67.784",
+        "drop": "-1.8535",
+        "margin": "-6.8450",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "91.83",
+        "comparison": "96.5",
+        "drop": "-4.67",
+        "margin": "-11.67",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST011",
+      "group": "D",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "62.66",
+        "comparison": "67.002",
+        "drop": "-4.342",
+        "margin": "-9.3335",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "91.83",
+        "comparison": "88.67",
+        "drop": "3.16",
+        "margin": "-3.84",
+        "flag": false,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST012",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "66.9765",
+        "comparison": "62.649",
+        "drop": "4.3275",
+        "margin": "-0.6640",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0",
+        "margin": "-7.0",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST013",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "64.385",
+        "comparison": "65.861",
+        "drop": "-1.476",
+        "margin": "-6.4675",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "97.67",
+        "drop": "2.33",
+        "margin": "-4.67",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST014",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "68.1475",
+        "comparison": "65.298",
+        "drop": "2.8495",
+        "margin": "-2.1420",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "96.33",
+        "comparison": "96.5",
+        "drop": "-0.17",
+        "margin": "-7.17",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST015",
+      "group": "D",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "65.5125",
+        "comparison": "66.897",
+        "drop": "-1.3845",
+        "margin": "-6.3760",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "81.93",
+        "drop": "18.07",
+        "margin": "11.07",
+        "flag": true,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST016",
+      "group": "C",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "64.8265",
+        "comparison": "62.581",
+        "drop": "2.2455",
+        "margin": "-2.7460",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "97.67",
+        "comparison": "92.17",
+        "drop": "5.50",
+        "margin": "-1.50",
+        "flag": false,
+        "altered": true,
+        "intensity": "leve"
+      }
+    },
+    {
+      "userId": "TST017",
+      "group": "D",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "67.5775",
+        "comparison": "60.818",
+        "drop": "6.7595",
+        "margin": "1.7680",
+        "flag": true,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "95.33",
+        "comparison": "89.17",
+        "drop": "6.16",
+        "margin": "-0.84",
+        "flag": false,
+        "altered": true,
+        "intensity": "leve"
+      }
+    },
+    {
+      "userId": "TST018",
+      "group": "D",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "69.054",
+        "comparison": "68.356",
+        "drop": "0.698",
+        "margin": "-4.2935",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "95.33",
+        "comparison": "78.73",
+        "drop": "16.60",
+        "margin": "9.60",
+        "flag": true,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST019",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "67.7245",
+        "comparison": "66.975",
+        "drop": "0.7495",
+        "margin": "-4.2420",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "96.33",
+        "drop": "3.67",
+        "margin": "-3.33",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST020",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "65.3015",
+        "comparison": "64.574",
+        "drop": "0.7275",
+        "margin": "-4.2640",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "100.0",
+        "drop": "0.0",
+        "margin": "-7.0",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST021",
+      "group": "C",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "66.5975",
+        "comparison": "66.635",
+        "drop": "-0.0375",
+        "margin": "-5.0290",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "97.67",
+        "comparison": "82.93",
+        "drop": "14.74",
+        "margin": "7.74",
+        "flag": true,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST022",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "67.247",
+        "comparison": "67.204",
+        "drop": "0.043",
+        "margin": "-4.9485",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "94.0",
+        "comparison": "96.5",
+        "drop": "-2.5",
+        "margin": "-9.5",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST023",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "65.5895",
+        "comparison": "65.455",
+        "drop": "0.1345",
+        "margin": "-4.8570",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "94.0",
+        "comparison": "100.0",
+        "drop": "-6.0",
+        "margin": "-13.0",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST024",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "66.192",
+        "comparison": "68.872",
+        "drop": "-2.680",
+        "margin": "-7.6715",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "97.67",
+        "comparison": "97.67",
+        "drop": "0.00",
+        "margin": "-7.00",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST025",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "63.096",
+        "comparison": "64.697",
+        "drop": "-1.601",
+        "margin": "-6.5925",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "95.33",
+        "drop": "4.67",
+        "margin": "-2.33",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST026",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "66.6165",
+        "comparison": "69.113",
+        "drop": "-2.4965",
+        "margin": "-7.4880",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "94.0",
+        "comparison": "95.33",
+        "drop": "-1.33",
+        "margin": "-8.33",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST027",
+      "group": "C",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "63.621",
+        "comparison": "67.227",
+        "drop": "-3.606",
+        "margin": "-8.5975",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "91.83",
+        "comparison": "82.93",
+        "drop": "8.90",
+        "margin": "1.90",
+        "flag": true,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST028",
+      "group": "D",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "67.889",
+        "comparison": "67.993",
+        "drop": "-0.104",
+        "margin": "-5.0955",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "95.33",
+        "comparison": "85.33",
+        "drop": "10.00",
+        "margin": "3.00",
+        "flag": true,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST029",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "68.3055",
+        "comparison": "54.767",
+        "drop": "13.5385",
+        "margin": "8.5470",
+        "flag": true,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "96.5",
+        "drop": "3.5",
+        "margin": "-3.5",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST030",
+      "group": "A",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "67.161",
+        "comparison": "64.939",
+        "drop": "2.222",
+        "margin": "-2.7695",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "95.33",
+        "comparison": "97.67",
+        "drop": "-2.34",
+        "margin": "-9.34",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST031",
+      "group": "C",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "61.106",
+        "comparison": "65.106",
+        "drop": "-4.000",
+        "margin": "-8.9915",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "96.5",
+        "comparison": "89.17",
+        "drop": "7.33",
+        "margin": "0.33",
+        "flag": true,
+        "altered": true,
+        "intensity": "leve"
+      }
+    },
+    {
+      "userId": "TST032",
+      "group": "C",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "67.831",
+        "comparison": "65.515",
+        "drop": "2.316",
+        "margin": "-2.6755",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "91.83",
+        "comparison": "89.0",
+        "drop": "2.83",
+        "margin": "-4.17",
+        "flag": false,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST033",
+      "group": "C",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "66.341",
+        "comparison": "67.24",
+        "drop": "-0.899",
+        "margin": "-5.8905",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "96.5",
+        "comparison": "93.17",
+        "drop": "3.33",
+        "margin": "-3.67",
+        "flag": false,
+        "altered": true,
+        "intensity": "leve"
+      }
+    },
+    {
+      "userId": "TST034",
+      "group": "D",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "68.8905",
+        "comparison": "65.893",
+        "drop": "2.9975",
+        "margin": "-1.9940",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "88.33",
+        "drop": "11.67",
+        "margin": "4.67",
+        "flag": true,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST035",
+      "group": "C",
+      "professional_intensity": "acentuada",
+      "comunicacional": {
+        "reference": "64.183",
+        "comparison": "67.474",
+        "drop": "-3.291",
+        "margin": "-8.2825",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "87.0",
+        "drop": "13.0",
+        "margin": "6.0",
+        "flag": true,
+        "altered": true,
+        "intensity": "acentuada"
+      }
+    },
+    {
+      "userId": "TST036",
+      "group": "B",
+      "professional_intensity": "estavel",
+      "comunicacional": {
+        "reference": "66.1645",
+        "comparison": "67.223",
+        "drop": "-1.0585",
+        "margin": "-6.0500",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "96.5",
+        "comparison": "96.33",
+        "drop": "0.17",
+        "margin": "-6.83",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      }
+    },
+    {
+      "userId": "TST037",
+      "group": "D",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "66.4515",
+        "comparison": "62.977",
+        "drop": "3.4745",
+        "margin": "-1.5170",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "95.33",
+        "comparison": "91.83",
+        "drop": "3.50",
+        "margin": "-3.50",
+        "flag": false,
+        "altered": true,
+        "intensity": "leve"
+      }
+    },
+    {
+      "userId": "TST038",
+      "group": "C",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "68.577",
+        "comparison": "63.673",
+        "drop": "4.904",
+        "margin": "-0.0875",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "100.0",
+        "comparison": "91.0",
+        "drop": "9.0",
+        "margin": "2.0",
+        "flag": true,
+        "altered": true,
+        "intensity": "leve"
+      }
+    },
+    {
+      "userId": "TST039",
+      "group": "C",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "66.345",
+        "comparison": "64.105",
+        "drop": "2.240",
+        "margin": "-2.7515",
+        "flag": false,
+        "altered": false,
+        "intensity": null
+      },
+      "profissional": {
+        "reference": "96.33",
+        "comparison": "91.83",
+        "drop": "4.50",
+        "margin": "-2.50",
+        "flag": false,
+        "altered": true,
+        "intensity": "leve"
+      }
+    },
+    {
+      "userId": "TST040",
+      "group": "D",
+      "professional_intensity": "leve",
+      "comunicacional": {
+        "reference": "64.171",
+        "comparison": "69.377",
+        "drop": "-5.206",
+        "margin": "-10.1975",
+        "flag": false,
+        "altered": true,
+        "intensity": "unica"
+      },
+      "profissional": {
+        "reference": "96.5",
+        "comparison": "95.33",
+        "drop": "1.17",
+        "margin": "-5.83",
+        "flag": false,
+        "altered": true,
+        "intensity": "leve"
+      }
+    }
+  ]
+}
