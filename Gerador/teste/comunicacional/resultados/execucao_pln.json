@@ -1,0 +1,47 @@
+{
+  "base": "teste",
+  "environment": {
+    "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "packages": {
+      "spacy": "3.8.18",
+      "pt_core_news_sm": "3.8.0",
+      "pysentimiento": "0.7.3",
+      "sentence-transformers": "6.3.0",
+      "transformers": "5.24.0",
+      "torch": "2.15.0",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.9.1",
+      "tokenizers": "0.23.3",
+      "huggingface-hub": "2.4.0",
+      "tzdata": "2026.6"
+    },
+    "models": {
+      "spacy": "pt_core_news_sm",
+      "sentiment": "pysentimiento task=sentiment lang=pt",
+      "semantic": "paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "model_identity": {
+      "spacy": {
+        "name": "core_news_sm",
+        "version": "3.8.0",
+        "lang": "pt"
+      },
+      "sentiment": {
+        "name_or_path": "pysentimiento/bertweet-pt-sentiment",
+        "commit_hash": null
+      },
+      "semantic": {
+        "name_or_path": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "commit_hash": null
+      }
+    }
+  },
+  "input_sha256": "b32029faa81e3558d83f6bb766228812cdff6af3bf41c25feabb0b8690d0c78b",
+  "output_sha256": "0c44c0cc27d67dbaa4c32e89cb3f0b7ede549c0a16874065d25175fb7f17a4a2",
+  "freeze_sha256": "ec89a1c4cbaf5ab8ea7f42f84d773972d3763f8e00768118909a6b1f01e06a6c",
+  "declared_review_fixed": false,
+  "qualitative_review": "dispensada",
+  "review_decision_sha256": "4249a61fd0707012337e75d522286542d202a604a1eef3aad65873311db296f6",
+  "execution_adapter_sha256": "8b04ab353f069cb39aa6442c44557d013511865b40b2e9de7a60dfd4ae7d4aaa"
+}
