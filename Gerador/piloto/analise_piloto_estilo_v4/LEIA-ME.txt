@@ -1,0 +1,1 @@
+Extraia em Gerador/piloto. Abra Notebooks/Pré-Processamento.ipynb com o mesmo kernel das versões anteriores e execute Run All. Saída: Logs/indicadores_chat.json. Dados do piloto, não oficiais.

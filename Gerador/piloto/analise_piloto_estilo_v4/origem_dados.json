@@ -1,0 +1,9 @@
+{
+  "origem": "estilo_cerebras_v4.zip",
+  "arquivo": "estilo_cerebras_v4/validado/para_analise/mensagens.json",
+  "sha256_zip_origem": "c350733992b328e51ff66eb54ef93d4ce54366f807fbdd44b3c9bf4c2b9083be",
+  "sha256_mensagens": "c3d309b4bd4d8b394a094c3013fa5014b53bf9fe0e73ad95382dd1b821fdbf78",
+  "notebook_origem": "analise_piloto_estilo_v3.zip",
+  "alteracao": "Caminho de entrada e mapeamento/ordem de exibição de perfis; saídas limpas. Nenhuma função analítica alterada.",
+  "mensagens": 800
+}
