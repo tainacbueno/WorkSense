@@ -1,0 +1,1530 @@
+[
+  {
+    "userId": "TST001",
+    "date": "",
+    "score": 96.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST002",
+    "date": "",
+    "score": 96.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST003",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST004",
+    "date": "",
+    "score": 96.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST005",
+    "date": "",
+    "score": 94.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST006",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST007",
+    "date": "",
+    "score": 96.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST008",
+    "date": "",
+    "score": 92.83,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST009",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST010",
+    "date": "",
+    "score": 91.83,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST011",
+    "date": "",
+    "score": 91.83,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST012",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST013",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST014",
+    "date": "",
+    "score": 96.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST015",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST016",
+    "date": "",
+    "score": 97.67,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST017",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST018",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST019",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST020",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST021",
+    "date": "",
+    "score": 97.67,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST022",
+    "date": "",
+    "score": 94.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST023",
+    "date": "",
+    "score": 94.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST024",
+    "date": "",
+    "score": 97.67,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST025",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST026",
+    "date": "",
+    "score": 94.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST027",
+    "date": "",
+    "score": 91.83,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST028",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST029",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST030",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST031",
+    "date": "",
+    "score": 96.5,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST032",
+    "date": "",
+    "score": 91.83,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST033",
+    "date": "",
+    "score": 96.5,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST034",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST035",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST036",
+    "date": "",
+    "score": 96.5,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST037",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST038",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST039",
+    "date": "",
+    "score": 96.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST040",
+    "date": "",
+    "score": 96.5,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "baseline"
+  },
+  {
+    "userId": "TST001",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST002",
+    "date": "",
+    "score": 88.67,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 80.42,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 66.67,
+      "deadlineLateSeverityScore": 68.75,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST003",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST004",
+    "date": "",
+    "score": 93.17,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 82.92,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 66.67,
+      "deadlineLateSeverityScore": 81.25,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST005",
+    "date": "",
+    "score": 96.5,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST006",
+    "date": "",
+    "score": 90.67,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 76.67,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 66.67,
+      "deadlineLateSeverityScore": 50.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST007",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST008",
+    "date": "",
+    "score": 96.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST009",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST010",
+    "date": "",
+    "score": 96.5,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST011",
+    "date": "",
+    "score": 88.67,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 71.67,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 66.67,
+      "deadlineLateSeverityScore": 25.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST012",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST013",
+    "date": "",
+    "score": 97.67,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST014",
+    "date": "",
+    "score": 96.5,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST015",
+    "date": "",
+    "score": 81.93,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 65.33,
+      "qualityScore": 88.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 83.33,
+      "deadlineOnTimeScore": 80.0,
+      "deadlineLateSeverityScore": 0.0,
+      "reworkScore": 80.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [
+      "1 card(s) vencido(s) permaneceu(ram) aberto(s) no fechamento da janela."
+    ],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST016",
+    "date": "",
+    "score": 92.17,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 80.42,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 66.67,
+      "deadlineLateSeverityScore": 68.75,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST017",
+    "date": "",
+    "score": 89.17,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 81.67,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 66.67,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST018",
+    "date": "",
+    "score": 78.73,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 57.33,
+      "qualityScore": 88.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 83.33,
+      "deadlineOnTimeScore": 60.0,
+      "deadlineLateSeverityScore": 0.0,
+      "reworkScore": 80.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [
+      "1 card(s) vencido(s) permaneceu(ram) aberto(s) no fechamento da janela."
+    ],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST019",
+    "date": "",
+    "score": 96.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST020",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST021",
+    "date": "",
+    "score": 82.93,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 57.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 83.33,
+      "deadlineOnTimeScore": 60.0,
+      "deadlineLateSeverityScore": 0.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [
+      "1 card(s) vencido(s) permaneceu(ram) aberto(s) no fechamento da janela."
+    ],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST022",
+    "date": "",
+    "score": 96.5,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST023",
+    "date": "",
+    "score": 100.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST024",
+    "date": "",
+    "score": 97.67,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST025",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST026",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST027",
+    "date": "",
+    "score": 82.93,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 57.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 83.33,
+      "deadlineOnTimeScore": 60.0,
+      "deadlineLateSeverityScore": 0.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [
+      "1 card(s) vencido(s) permaneceu(ram) aberto(s) no fechamento da janela."
+    ],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST028",
+    "date": "",
+    "score": 85.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 69.17,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 50.0,
+      "deadlineLateSeverityScore": 45.83,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST029",
+    "date": "",
+    "score": 96.5,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST030",
+    "date": "",
+    "score": 97.67,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 100.0,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 100.0,
+      "deadlineLateSeverityScore": 100.0,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST031",
+    "date": "",
+    "score": 89.17,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 81.67,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 66.67,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST032",
+    "date": "",
+    "score": 89.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 72.5,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 50.0,
+      "deadlineLateSeverityScore": 62.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST033",
+    "date": "",
+    "score": 93.17,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 82.92,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 66.67,
+      "deadlineLateSeverityScore": 81.25,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST034",
+    "date": "",
+    "score": 88.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 70.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 50.0,
+      "deadlineLateSeverityScore": 54.17,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST035",
+    "date": "",
+    "score": 87.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 67.5,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 50.0,
+      "deadlineLateSeverityScore": 37.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST036",
+    "date": "",
+    "score": 96.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 90.83,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 87.5,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST037",
+    "date": "",
+    "score": 91.83,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST038",
+    "date": "",
+    "score": 91.0,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 83.33,
+      "qualityScore": 93.33,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 50.0,
+      "reworkScore": 100.0,
+      "checklistScore": 83.33
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST039",
+    "date": "",
+    "score": 91.83,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 90.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 83.33,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  },
+  {
+    "userId": "TST040",
+    "date": "",
+    "score": 95.33,
+    "components": {
+      "workflowProgressionScore": 100.0,
+      "deadlineScore": 88.33,
+      "qualityScore": 100.0,
+      "workflowStageCoverageScore": 100.0,
+      "deliveryScore": 100.0,
+      "deadlineOnTimeScore": 83.33,
+      "deadlineLateSeverityScore": 75.0,
+      "reworkScore": 100.0,
+      "checklistScore": 100.0
+    },
+    "evidenceCoverage": 1.0,
+    "warnings": [],
+    "period": "reanalise"
+  }
+]

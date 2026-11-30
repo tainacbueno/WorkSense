@@ -1,0 +1,290 @@
+{
+  "version": "profissional_v2_definitiva",
+  "dimension": "profissional",
+  "threshold": "7",
+  "rule": ">=",
+  "freeze_sha256": "ec89a1c4cbaf5ab8ea7f42f84d773972d3763f8e00768118909a6b1f01e06a6c",
+  "source_sha256": "9a92c4c6c7c2292541ea4486848f23b7ca157f6b65c17dc1487e7fb631b44263",
+  "predictions": {
+    "TST001": {
+      "reference": "96.33",
+      "comparison": "100.0",
+      "drop": "-3.67",
+      "margin": "-10.67",
+      "flag": false
+    },
+    "TST002": {
+      "reference": "96.33",
+      "comparison": "88.67",
+      "drop": "7.66",
+      "margin": "0.66",
+      "flag": true
+    },
+    "TST003": {
+      "reference": "100.0",
+      "comparison": "100.0",
+      "drop": "0.0",
+      "margin": "-7.0",
+      "flag": false
+    },
+    "TST004": {
+      "reference": "96.33",
+      "comparison": "93.17",
+      "drop": "3.16",
+      "margin": "-3.84",
+      "flag": false
+    },
+    "TST005": {
+      "reference": "94.0",
+      "comparison": "96.5",
+      "drop": "-2.5",
+      "margin": "-9.5",
+      "flag": false
+    },
+    "TST006": {
+      "reference": "100.0",
+      "comparison": "90.67",
+      "drop": "9.33",
+      "margin": "2.33",
+      "flag": true
+    },
+    "TST007": {
+      "reference": "96.33",
+      "comparison": "100.0",
+      "drop": "-3.67",
+      "margin": "-10.67",
+      "flag": false
+    },
+    "TST008": {
+      "reference": "92.83",
+      "comparison": "96.33",
+      "drop": "-3.50",
+      "margin": "-10.50",
+      "flag": false
+    },
+    "TST009": {
+      "reference": "95.33",
+      "comparison": "95.33",
+      "drop": "0.00",
+      "margin": "-7.00",
+      "flag": false
+    },
+    "TST010": {
+      "reference": "91.83",
+      "comparison": "96.5",
+      "drop": "-4.67",
+      "margin": "-11.67",
+      "flag": false
+    },
+    "TST011": {
+      "reference": "91.83",
+      "comparison": "88.67",
+      "drop": "3.16",
+      "margin": "-3.84",
+      "flag": false
+    },
+    "TST012": {
+      "reference": "100.0",
+      "comparison": "100.0",
+      "drop": "0.0",
+      "margin": "-7.0",
+      "flag": false
+    },
+    "TST013": {
+      "reference": "100.0",
+      "comparison": "97.67",
+      "drop": "2.33",
+      "margin": "-4.67",
+      "flag": false
+    },
+    "TST014": {
+      "reference": "96.33",
+      "comparison": "96.5",
+      "drop": "-0.17",
+      "margin": "-7.17",
+      "flag": false
+    },
+    "TST015": {
+      "reference": "100.0",
+      "comparison": "81.93",
+      "drop": "18.07",
+      "margin": "11.07",
+      "flag": true
+    },
+    "TST016": {
+      "reference": "97.67",
+      "comparison": "92.17",
+      "drop": "5.50",
+      "margin": "-1.50",
+      "flag": false
+    },
+    "TST017": {
+      "reference": "95.33",
+      "comparison": "89.17",
+      "drop": "6.16",
+      "margin": "-0.84",
+      "flag": false
+    },
+    "TST018": {
+      "reference": "95.33",
+      "comparison": "78.73",
+      "drop": "16.60",
+      "margin": "9.60",
+      "flag": true
+    },
+    "TST019": {
+      "reference": "100.0",
+      "comparison": "96.33",
+      "drop": "3.67",
+      "margin": "-3.33",
+      "flag": false
+    },
+    "TST020": {
+      "reference": "100.0",
+      "comparison": "100.0",
+      "drop": "0.0",
+      "margin": "-7.0",
+      "flag": false
+    },
+    "TST021": {
+      "reference": "97.67",
+      "comparison": "82.93",
+      "drop": "14.74",
+      "margin": "7.74",
+      "flag": true
+    },
+    "TST022": {
+      "reference": "94.0",
+      "comparison": "96.5",
+      "drop": "-2.5",
+      "margin": "-9.5",
+      "flag": false
+    },
+    "TST023": {
+      "reference": "94.0",
+      "comparison": "100.0",
+      "drop": "-6.0",
+      "margin": "-13.0",
+      "flag": false
+    },
+    "TST024": {
+      "reference": "97.67",
+      "comparison": "97.67",
+      "drop": "0.00",
+      "margin": "-7.00",
+      "flag": false
+    },
+    "TST025": {
+      "reference": "100.0",
+      "comparison": "95.33",
+      "drop": "4.67",
+      "margin": "-2.33",
+      "flag": false
+    },
+    "TST026": {
+      "reference": "94.0",
+      "comparison": "95.33",
+      "drop": "-1.33",
+      "margin": "-8.33",
+      "flag": false
+    },
+    "TST027": {
+      "reference": "91.83",
+      "comparison": "82.93",
+      "drop": "8.90",
+      "margin": "1.90",
+      "flag": true
+    },
+    "TST028": {
+      "reference": "95.33",
+      "comparison": "85.33",
+      "drop": "10.00",
+      "margin": "3.00",
+      "flag": true
+    },
+    "TST029": {
+      "reference": "100.0",
+      "comparison": "96.5",
+      "drop": "3.5",
+      "margin": "-3.5",
+      "flag": false
+    },
+    "TST030": {
+      "reference": "95.33",
+      "comparison": "97.67",
+      "drop": "-2.34",
+      "margin": "-9.34",
+      "flag": false
+    },
+    "TST031": {
+      "reference": "96.5",
+      "comparison": "89.17",
+      "drop": "7.33",
+      "margin": "0.33",
+      "flag": true
+    },
+    "TST032": {
+      "reference": "91.83",
+      "comparison": "89.0",
+      "drop": "2.83",
+      "margin": "-4.17",
+      "flag": false
+    },
+    "TST033": {
+      "reference": "96.5",
+      "comparison": "93.17",
+      "drop": "3.33",
+      "margin": "-3.67",
+      "flag": false
+    },
+    "TST034": {
+      "reference": "100.0",
+      "comparison": "88.33",
+      "drop": "11.67",
+      "margin": "4.67",
+      "flag": true
+    },
+    "TST035": {
+      "reference": "100.0",
+      "comparison": "87.0",
+      "drop": "13.0",
+      "margin": "6.0",
+      "flag": true
+    },
+    "TST036": {
+      "reference": "96.5",
+      "comparison": "96.33",
+      "drop": "0.17",
+      "margin": "-6.83",
+      "flag": false
+    },
+    "TST037": {
+      "reference": "95.33",
+      "comparison": "91.83",
+      "drop": "3.50",
+      "margin": "-3.50",
+      "flag": false
+    },
+    "TST038": {
+      "reference": "100.0",
+      "comparison": "91.0",
+      "drop": "9.0",
+      "margin": "2.0",
+      "flag": true
+    },
+    "TST039": {
+      "reference": "96.33",
+      "comparison": "91.83",
+      "drop": "4.50",
+      "margin": "-2.50",
+      "flag": false
+    },
+    "TST040": {
+      "reference": "96.5",
+      "comparison": "95.33",
+      "drop": "1.17",
+      "margin": "-5.83",
+      "flag": false
+    }
+  }
+}
