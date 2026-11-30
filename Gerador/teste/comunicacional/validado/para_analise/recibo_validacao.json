@@ -1,0 +1,7 @@
+{
+  "base": "teste",
+  "messages": 8000,
+  "profiles": 40,
+  "messages_sha256": "b32029faa81e3558d83f6bb766228812cdff6af3bf41c25feabb0b8690d0c78b",
+  "freeze_sha256": "ec89a1c4cbaf5ab8ea7f42f84d773972d3763f8e00768118909a6b1f01e06a6c"
+}
