@@ -6,6 +6,12 @@ O WorkSense foi desenvolvido como Trabalho de Conclusão de Curso de Ciência da
 
 A avaliação experimental foi realizada com **dados simulados**, em etapas de desenvolvimento, calibração e teste independente. Os scores representam características dos registros analisados. Não medem diretamente desempenho, produtividade ou estado emocional e não devem ser utilizados para diagnósticos, classificação de colaboradores ou decisões punitivas.
 
+## Artigo acadêmico
+
+O artigo apresenta a fundamentação teórica, a metodologia, os experimentos, os resultados e as limitações do WorkSense.
+
+[Consultar o artigo completo (PDF)](docs/TCC_WorkSense_2026.pdf)
+
 ## Como o projeto funciona
 
 O WorkSense possui três camadas:
