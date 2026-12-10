@@ -10,7 +10,7 @@ A avaliação experimental foi realizada com **dados simulados**, em etapas de d
 
 O artigo apresenta a fundamentação teórica, a metodologia, os experimentos, os resultados e as limitações do WorkSense.
 
-[Consultar o artigo completo (PDF)](docs/TCC_WorkSense__2026.pdf)
+[Consultar o artigo completo (PDF)](docs/TCC_WorkSense_2026.pdf)
 
 ## Como o projeto funciona
 
