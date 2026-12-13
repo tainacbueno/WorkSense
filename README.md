@@ -6,6 +6,8 @@ O WorkSense foi desenvolvido como Trabalho de Conclusão de Curso de Ciência da
 
 A avaliação experimental foi realizada com **dados simulados**, em etapas de desenvolvimento, calibração e teste independente. Os scores representam características dos registros analisados. Não medem diretamente desempenho, produtividade ou estado emocional e não devem ser utilizados para diagnósticos, classificação de colaboradores ou decisões punitivas.
 
+**Reprodução dos experimentos:** [comece pelo guia geral (Etapa 00)](Reproducao/Etapa00/00_Guia_Geral.md).
+
 ## Artigo acadêmico
 
 O artigo apresenta a fundamentação teórica, a metodologia, os experimentos, os resultados e as limitações do WorkSense.
@@ -196,6 +198,7 @@ As variações demonstram a dependência das sinalizações em relação aos par
 
 | Caminho | Conteúdo |
 | --- | --- |
+| [`Reproducao/`](Reproducao/) | Guias e scripts de reprodução, conferência e rastreabilidade |
 | [`Scripts/`](Scripts/) | Notebooks de processamento, cálculo dos scores e scripts auxiliares |
 | [`Logs/`](Logs/) | Dados e resultados da base DEV |
 | [`Testes/`](Testes/) | Testes e relatórios de desenvolvimento |
@@ -223,80 +226,22 @@ As variações demonstram a dependência das sinalizações em relação aos par
 
 ## Como consultar e reproduzir as análises
 
-### Ambiente e preparação
+O [guia geral de reprodução (Etapa 00)](Reproducao/Etapa00/00_Guia_Geral.md) organiza a execução dos experimentos a partir das bases preservadas e reúne os links para cada etapa.
 
-O ambiente analítico utilizado no estudo foi Python 3.15.2, no Windows 10 de 64 bits, com inferência em CPU. As versões das dependências estão em [`requirements.txt`](requirements.txt), e o registro do ambiente congelado está em [`docs/ambiente_pln_congelado.json`](docs/ambiente_pln_congelado.json).
+1. Configure o ambiente conforme a [Etapa 01](Reproducao/Etapa01/01_Configuracao.md), incluindo as dependências complementares. Para nova inferência de PLN, prepare também os modelos e confira a compatibilidade com o ambiente experimental.
+2. Escolha entre a reprodução por etapas, descrita no guia geral, e a [execução centralizada (Etapa 10)](Reproducao/Etapa10/10_Rastreabilidade.md).
 
-Clone o repositório, incluindo o histórico e as tags, e prepare um ambiente Python compatível com o registro experimental. Os comandos abaixo são exemplos para execução a partir da raiz do repositório:
-
-```powershell
-git clone https://github.com/tainacbueno/WorkSense.git
-cd WorkSense
-git fetch --tags
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-```
-
-A reexecução do PLN requer os modelos utilizados no estudo e acesso aos respectivos arquivos de modelo. Consulte o registro de ambiente e os protocolos antes de executar o processamento. O agente Qwen2.5-3B-Instruct e a API da Cerebras não são necessários para recalcular scores e métricas a partir dos arquivos arquivados.
-
-### Base de desenvolvimento (DEV)
-
-Os notebooks principais estão em `Scripts/` e utilizam os arquivos de `Logs/`:
-
-| Ordem | Notebook | Entrada principal | Saída principal |
-| --- | --- | --- | --- |
-| 1 | `Pré-Processamento.ipynb` | `mensagens_simuladas_4perfis_v2.json` | `indicadores_chat.json` |
-| 2 | `extrairInfosLogTrello.ipynb` | `trello_log_simulado_4perfis.json` | Eventos normalizados e indicadores operacionais |
-| 3 | `calculosDeScore.ipynb` | Arquivos de indicadores | Scores comunicacionais e operacionais |
-
-Para reproduzir as tabelas exploratórias sem reexecutar a inferência dos modelos de PLN, utilize os indicadores arquivados e o script:
+Com o ambiente virtual ativo, execute a partir da raiz do repositório:
 
 ```powershell
-python -B Scripts/reproduzir_tabelas.py --saida reproducao_dev
+python -B Reproducao/Etapa10/reproduzir_resultados.py --saida "../WorkSense-Resultados/Etapa10/rapido"
 ```
 
-A pasta de saída deve ser nova. Se executar os notebooks, trabalhe em uma cópia do repositório para evitar sobrescrever os resultados arquivados em `Logs/`.
+Esse modo recalcula os resultados a partir dos indicadores comunicacionais arquivados e reprocessa os logs profissionais nas etapas correspondentes, sem nova inferência de PLN. O modo `--modo completo` inclui a reexecução do PLN e os testes comunicacionais adicionais. Consulte a Etapa 10 para os requisitos, comandos e relatórios de cada modo.
 
-### Calibração e avaliação independente (CAL e TST)
+Utilize uma pasta de saída nova, externa ao repositório. Os procedimentos preservam os arquivos históricos e não substituem os parâmetros congelados. A execução centralizada não inclui a integração operacional.
 
-É possível recalcular o limiar comunicacional e a avaliação integrada utilizando os scores, as predições e os rótulos arquivados, sem gerar novas bases.
-
-Os comandos a seguir utilizam PowerShell e gravam os resultados em uma pasta nova. Os hashes informados são os valores registrados antes da revelação dos rótulos em [`Gerador/teste/hashes_predicoes.txt`](Gerador/teste/hashes_predicoes.txt).
-
-```powershell
-New-Item -ItemType Directory reproducao_tst
-
-python -B Gerador/avaliar_sinalizacoes_v2.py calibrar `
-  --scores Gerador/calibracao/resultados/chat_scores.json `
-  --saida reproducao_tst/limiar_comunicacional.json
-
-$hc = 'b1ef538d99d563f18c6b1a4b9c8552224f775c4c778fbe8a208b3958b54cd23f'
-$hp = '798b6c8ec788f89c93623a856b39af9473e145c896813340a6d830a32cefc83e'
-
-python -B Gerador/avaliar_sinalizacoes_v2.py avaliar `
-  --rotulos Gerador/teste/rotulos_revelados.json `
-  --congelamento Gerador/teste/congelamento_integrado.json `
-  --pred-com Gerador/teste/comunicacional/resultados/pred_com.json `
-  --pred-prof Gerador/teste/profissional/validado/pred_prof.json `
-  --sha-com $hc --sha-prof $hp `
-  --saida reproducao_tst/avaliacao_integrada.json
-```
-
-Para reproduzir as análises complementares a partir dos dados arquivados:
-
-```powershell
-python -B Gerador/comparar_indicadores_isolados.py --saida reproducao_tst/comparacao_indicadores
-python -B Gerador/sensibilidade_tst.py --saida reproducao_tst/sensibilidade
-```
-
-Utilize caminhos de saída ainda inexistentes. Os scripts verificam a integridade das entradas e dos registros de congelamento aplicáveis. Em caso de divergência de hashes, confira a versão dos arquivos e a configuração dos finais de linha, preservando os arquivos originais e as verificações do código.
-
-### Geração de dados e processamento de PLN
-
-Os procedimentos de geração e processamento estão documentados nos [protocolos experimentais](docs/indice_protocolos.md). A geração comunicacional utiliza a API da Cerebras e requer credenciais próprias, parâmetros e registros do experimento. A geração de novas mensagens constitui uma nova simulação; não deve ser confundida com a reprodução das análises sobre as bases arquivadas.
-
-Os documentos elaborados durante as etapas anteriores devem ser lidos em conjunto com as decisões posteriores, incluindo a revisão assistida da CAL e a [dispensa da revisão qualitativa da TST](docs/decisao_dispensa_revisao_TST.md). O script `Gerador/processar_tst_sem_revisao.py` foi utilizado para o processamento comunicacional da TST sob essa decisão, reutilizando as funções analíticas congeladas.
+Os [protocolos experimentais](docs/indice_protocolos.md) documentam a geração e validação das bases. Gerar novos dados constitui uma nova simulação; reproduzir as análises utiliza os dados arquivados. A avaliação atual com rótulos já revelados não constitui um novo teste cego.
 
 ## Versionamento experimental
 
