@@ -12,7 +12,7 @@ A configuração destina-se à execução dos módulos analíticos sobre as base
 - Acesso à internet para instalar as dependências e preparar os modelos de PLN.
 - PowerShell para executar os comandos deste guia.
 
-A identificação completa do Python, do sistema operacional, das bibliotecas e dos modelos utilizados nos experimentos está registrada em [`docs/ambiente_pln_congelado.json`](../docs/ambiente_pln_congelado.json).
+A identificação completa do Python, do sistema operacional, das bibliotecas e dos modelos utilizados nos experimentos está registrada em [`docs/ambiente_pln_congelado.json`](../../docs/ambiente_pln_congelado.json).
 
 Os procedimentos oficiais de processamento comunicacional da CAL (calibração) e da TST (teste independente) exigem correspondência com esse registro, inclusive quanto à versão completa do Python e à identificação do sistema operacional. Outros ambientes podem apresentar divergências mesmo com as mesmas versões das bibliotecas. As verificações do método congelado devem ser preservadas.
 
@@ -58,11 +58,11 @@ python -m pip --version
 ## 4. Instalação das dependências
 
 ```powershell
-python -m pip install -r Reproducao/requirements-reproducao.txt
+python -m pip install -r Reproducao/Etapa01/requirements-reproducao.txt
 python -m pip check
 ```
 
-O arquivo [`requirements-reproducao.txt`](requirements-reproducao.txt) utiliza o [`requirements.txt`](../requirements.txt) original e inclui as versões de `tokenizers` e `huggingface-hub` registradas no ambiente experimental. O arquivo de dependências original permanece inalterado.
+O arquivo [`requirements-reproducao.txt`](requirements-reproducao.txt) utiliza o [`requirements.txt`](../../requirements.txt) original e inclui as versões de `tokenizers` e `huggingface-hub` registradas no ambiente experimental. O arquivo de dependências original permanece inalterado.
 
 O comando `pip check` deve retornar `No broken requirements found.`. Eventuais conflitos de versões devem ser resolvidos antes da execução dos módulos analíticos, sem alterar os parâmetros ou as dependências congeladas.
 
@@ -81,7 +81,7 @@ O modelo do spaCy é instalado junto às dependências. Os demais são carregado
 Com acesso à internet, execute:
 
 ```powershell
-python -B Reproducao/verificar_ambiente.py --preparar-modelos
+python -B Reproducao/Etapa01/verificar_ambiente.py --preparar-modelos
 ```
 
 O script verifica os congelamentos e o ambiente de PLN antes de carregar os modelos. Nenhuma base experimental é processada nesta etapa.
@@ -91,7 +91,7 @@ O script verifica os congelamentos e o ambiente de PLN antes de carregar os mode
 Após a preparação, execute:
 
 ```powershell
-python -B Reproducao/verificar_ambiente.py
+python -B Reproducao/Etapa01/verificar_ambiente.py
 ```
 
 O script utiliza as funções originais do projeto para verificar os commits, os hashes SHA-256 dos arquivos congelados, a identificação do ambiente de PLN e a identidade dos modelos. O carregamento é realizado com o modo offline do Hugging Face e do Transformers habilitado no processo Python.
@@ -110,7 +110,7 @@ Ambiente de PLN compatível com o registro experimental; modelos carregados offl
 Para verificar somente os congelamentos, sem carregar as bibliotecas ou os modelos de PLN:
 
 ```powershell
-python -B Reproducao/verificar_ambiente.py --somente-integridade
+python -B Reproducao/Etapa01/verificar_ambiente.py --somente-integridade
 ```
 
 A verificação de identidade utiliza os metadados disponíveis no registro experimental. As revisões exatas dos modelos de sentimento e de embeddings não foram registradas (`commit_hash: null`). A correspondência desses metadados não assegura a identidade dos pesos dos modelos nem a igualdade dos resultados de uma nova inferência. Os resultados reproduzidos devem ser comparados aos registros experimentais preservados.

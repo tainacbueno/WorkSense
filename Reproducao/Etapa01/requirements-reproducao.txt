@@ -1,5 +1,5 @@
 # Dependências do ambiente experimental
--r ../requirements.txt
+-r ../../requirements.txt
 
 # Versões adicionais registradas em docs/ambiente_pln_congelado.json
 tokenizers==0.23.3
