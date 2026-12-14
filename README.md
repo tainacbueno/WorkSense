@@ -84,6 +84,8 @@ Os pesos, as regras de normalização, o tratamento de dados ausentes e as fórm
 
 > [!NOTE]
 > O exemplo abaixo é hipotético e utiliza valores ilustrativos. Ele apresenta o funcionamento das regras adotadas na avaliação independente, sem representar resultados de um perfil real ou experimental.
+>
+> Considera-se que todos os componentes necessários ao cálculo estão disponíveis e que as condições de cobertura exigidas pelas regras de sinalização foram atendidas.
 
 | Dimensão | Score de referência | Score de comparação | Queda | Sinalização |
 | --- | ---: | ---: | ---: | --- |
@@ -270,6 +272,7 @@ A branch `main` reúne os materiais consolidados do estudo. Os commits dos conge
 | --- | --- |
 | [`Reproducao/`](Reproducao/) | Guias e scripts de reprodução, conferência e rastreabilidade |
 | [`Scripts/`](Scripts/) | Notebooks de processamento, cálculo dos scores e scripts auxiliares |
+| [`Integração/`](Integra%C3%A7%C3%A3o/) | Workflow do n8n e documentação da integração operacional |
 | [`Logs/`](Logs/) | Dados e resultados da base DEV |
 | [`Testes/`](Testes/) | Testes e relatórios de desenvolvimento |
 | [`Experimentos/`](Experimentos/) | Verificações técnicas, decomposição dos scores e análises complementares |
@@ -277,7 +280,7 @@ A branch `main` reúne os materiais consolidados do estudo. Os commits dos conge
 | [`Gerador/piloto/`](Gerador/piloto/) | Dados e resultados dos pilotos |
 | [`Gerador/calibracao/`](Gerador/calibracao/) | Dados, revisão assistida, resultados e congelamento da CAL |
 | [`Gerador/teste/`](Gerador/teste/) | Dados e resultados arquivados da TST, predições e rótulos revelados |
-| [`Historico/`](Historico/) | Scripts de etapas anteriores do desenvolvimento |
+| [`Historico/Gerador/`](Historico/Gerador/) | Scripts de etapas anteriores do desenvolvimento |
 | [`docs/`](docs/) | Artigo, protocolos, registros de decisões e ambiente experimental |
 | [`requirements.txt`](requirements.txt) | Dependências utilizadas no ambiente analítico |
 
