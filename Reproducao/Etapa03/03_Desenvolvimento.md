@@ -17,6 +17,8 @@ Os procedimentos originais estão nos notebooks [`Pré-Processamento.ipynb`](../
 
 A composição comunicacional principal utiliza sentimento e interação linguística. A estabilidade semântica é mantida como informação diagnóstica, sem participação no score final. A dimensão profissional considera progressão no fluxo de trabalho, prazo e qualidade.
 
+**OBS:** O termo “diagnóstico”, quando associado à análise semântica neste documento, refere-se à investigação complementar do comportamento dos indicadores comunicacionais, e não implica na realização de laudo sobre os colaboradores.
+
 ### Condições e períodos
 
 | Perfil | Comunicacional | Profissional |
