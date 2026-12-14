@@ -2,199 +2,267 @@
 
 **Ferramenta experimental de apoio à identificação de alterações nos padrões comunicacionais e nos registros profissionais de equipes.**
 
-O WorkSense foi desenvolvido como Trabalho de Conclusão de Curso de Ciência da Computação do Centro Universitário FEI. Motivado pelas dificuldades de acompanhamento dos colaboradores em ambientes de trabalho remoto e híbrido, o projeto investiga a utilização de indicadores extraídos de mensagens e registros de tarefas, comparados ao histórico individual de cada perfil.
+O WorkSense foi desenvolvido como Trabalho de Conclusão de Curso de Ciência da Computação do Centro Universitário FEI, com foco nas dificuldades de acompanhamento de equipes em ambientes de trabalho remoto e híbrido.
 
-A avaliação experimental foi realizada com **dados simulados**, em etapas de desenvolvimento, calibração e teste independente. Os scores representam características dos registros analisados. Não medem diretamente desempenho, produtividade ou estado emocional e não devem ser utilizados para diagnósticos, classificação de colaboradores ou decisões punitivas.
+A ferramenta analisa mensagens enviadas a um assistente conversacional e registros de tarefas, transforma essas informações em duas pontuações (scores) independentes e compara os resultados de cada perfil com seu próprio histórico. Quando uma queda atende aos critérios estabelecidos, é gerada uma sinalização para apoiar a análise humana.
 
-**Reprodução dos experimentos:** [comece pelo guia geral (Etapa 00)](Reproducao/Etapa00/00_Guia_Geral.md).
+A avaliação foi realizada com **dados simulados**. Os resultados demonstram a viabilidade técnica dos procedimentos examinados, mas não estabelecem a eficácia da ferramenta em ambientes profissionais reais.
 
-## Artigo acadêmico
+**Acesso rápido:** [Artigo acadêmico (PDF)](docs/TCC_WorkSense_2026.pdf) · [Guia geral de reprodução](Reproducao/Etapa00/00_Guia_Geral.md) · [Vídeos demonstrativos](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)
 
-O artigo apresenta a fundamentação teórica, a metodologia, os experimentos, os resultados e as limitações do WorkSense.
+## Sumário
 
-[Consultar o artigo completo (PDF)](docs/TCC_WorkSense_2026.pdf)
+- [Problema e proposta](#problema-e-proposta)
+- [Como o WorkSense funciona](#como-o-worksense-funciona)
+- [O que os scores representam](#o-que-os-scores-representam)
+- [Exemplo de sinalização](#exemplo-de-sinalização)
+- [Arquitetura e implementação](#arquitetura-e-implementação)
+- [Metodologia experimental](#metodologia-experimental)
+- [Resultados experimentais](#resultados-experimentais)
+- [Limitações e cuidados de uso](#limitações-e-cuidados-de-uso)
+- [Como reproduzir os experimentos](#como-reproduzir-os-experimentos)
+- [Documentação e evidências](#documentação-e-evidências)
+- [Organização do repositório](#organização-do-repositório)
+- [Autores](#autores)
 
-## Como o projeto funciona
+## Problema e proposta
 
-O WorkSense possui três camadas:
+No trabalho presencial, parte da percepção que um gestor tem da rotina de sua equipe vem das interações informais e do contato cotidiano. No trabalho remoto ou híbrido, essas oportunidades de interação podem ser menores, dificultando a percepção de mudanças na comunicação ou na execução das atividades ao longo do tempo.
+
+Ao mesmo tempo, parte das atividades profissionais passa por ferramentas digitais que registram informações sobre mensagens e tarefas. O WorkSense investiga se essas informações podem ser utilizadas para apoiar a identificação de alterações em relação ao histórico individual de cada colaborador.
+
+A proposta é oferecer ao gestor um recurso para identificar períodos que podem merecer atenção e investigar possíveis mudanças considerando seu contexto. As sinalizações não atribuem causas às variações observadas nem classificam colaboradores.
+
+## Como o WorkSense funciona
+
+A proposta considera duas fontes de informação:
+
+| Fonte | O que é analisado |
+| --- | --- |
+| Mensagens enviadas ao assistente pelo Telegram | Polaridade textual e características da escrita, como a extensão das mensagens e a diversidade do vocabulário. |
+| Registros de tarefas do Trello | Movimentações dos cartões, cumprimento de prazos, reaberturas e pendências de checklist. |
+
+O processamento analítico segue estas etapas:
+
+1. **Extração de indicadores:** os registros são processados para obter informações que possam ser comparadas ao longo do tempo.
+2. **Cálculo dos scores:** os indicadores são combinados em duas pontuações de 0 a 100, uma comunicacional e outra operacional.
+3. **Comparação com o histórico:** os scores de um período de referência são comparados com os de um período posterior do mesmo perfil.
+4. **Sinalização:** quando a queda de uma pontuação atende à regra definida para aquela dimensão, o método registra uma sinalização referente ao período avaliado.
+
+Como as dimensões são independentes, as sinalizações podem ocorrer em uma delas, nas duas ou em nenhuma. Os componentes dos scores e a cobertura dos dados são preservados para auxiliar a interpretação.
+
+## O que os scores representam
+
+### Score comunicacional (SC)
+
+Representa uma combinação da polaridade textual das mensagens e da proximidade de características da escrita em relação ao padrão individual.
+
+| Componente | Informação considerada |
+| --- | --- |
+| Sentimento | Estimativas de polaridade positiva, negativa e neutra das mensagens. |
+| Proximidade Linguística | Afastamento em relação ao histórico individual quanto à extensão das mensagens, à diversidade lexical e à quantidade média de sentenças. |
+
+Uma redução pode ocorrer, por exemplo, quando as mensagens passam a apresentar polaridade mais negativa ou quando características da escrita se afastam do padrão de referência, mesmo que não haja mudança de polaridade.
+
+A polaridade textual não mede diretamente emoções ou bem-estar. A frequência das mensagens e a estabilidade semântica são informações complementares e não participam do score final.
+
+### Score operacional (SO)
+
+Representa características observáveis nos registros de tarefas, considerando três componentes:
+
+| Componente | Informação considerada |
+| --- | --- |
+| Progresso | Passagem dos cartões concluídos pelas etapas intermediárias esperadas do fluxo de trabalho. |
+| Prazo | Entregas, pontualidade e duração dos atrasos. |
+| Qualidade | Reaberturas, retornos de etapa e pendências de checklist. |
+
+Uma redução pode ocorrer, por exemplo, quando aumenta a ocorrência de atrasos ou retrabalho registrado. O componente denominado Qualidade considera ocorrências no fluxo de tarefas e não mede diretamente a qualidade real das entregas.
+
+Os pesos, as regras de normalização, o tratamento de dados ausentes e as fórmulas dos dois scores estão detalhados na [documentação do método analítico](docs/metodo_analitico.md).
+
+## Exemplo de sinalização
+
+> [!NOTE]
+> O exemplo abaixo é hipotético e utiliza valores ilustrativos. Ele apresenta o funcionamento das regras adotadas na avaliação independente, sem representar resultados de um perfil real ou experimental.
+
+| Dimensão | Score de referência | Score de comparação | Queda | Sinalização |
+| --- | ---: | ---: | ---: | --- |
+| Comunicacional | 70 | 64 | 6 pontos | Sim |
+| Operacional | 90 | 90 | 0 ponto | Não |
+
+Na configuração utilizada no teste independente, uma queda comunicacional superior a 4,9915 pontos gera uma sinalização. Na dimensão operacional, a queda deve ser igual ou superior a 7 pontos.
+
+Neste exemplo, apenas a dimensão comunicacional atende à regra. O resultado indica uma redução na pontuação calculada a partir das mensagens, sem uma redução correspondente no score operacional.
+
+Uma nova atividade, uma mudança de assunto ou dificuldades na comunicação com o assistente podem afetar esses indicadores. Caberia ao gestor examinar os componentes e buscar compreender o contexto, sem atribuir uma causa à mudança com base apenas na sinalização.
+
+## Arquitetura e implementação
+
+O WorkSense foi organizado em três camadas:
 
 | Camada | Responsabilidade |
 | --- | --- |
-| Coleta de dados | Registro de interações pelo Telegram e de atividades no Trello, com automação pelo n8n e armazenamento no PostgreSQL. |
-| Pré-processamento | Extração de indicadores comunicacionais e operacionais a partir de arquivos JSON. |
-| Análise | Cálculo independente dos scores, comparação temporal e aplicação das regras de sinalização. |
+| Coleta de dados | Receber interações, registrar informações e executar operações relacionadas às tarefas. |
+| Pré-processamento | Extrair os indicadores comunicacionais e operacionais a partir dos registros em JSON. |
+| Análise | Calcular os scores, comparar os períodos e aplicar as regras de sinalização. |
 
-O fluxo operacional verifica o vínculo entre o usuário do Telegram e o membro do Trello. As mensagens são encaminhadas ao agente conversacional ou interpretadas como comandos de tarefas, conforme as regras do workflow.
+### Fluxo operacional
 
-**Estado da implementação:** o fluxo operacional e os módulos analíticos foram implementados e verificados separadamente. A integração automatizada entre coleta e análise não foi concluída. Nos experimentos, os dados simulados foram fornecidos diretamente ao pré-processamento, e as sinalizações foram registradas em arquivos, sem envio automático de alertas.
+O colaborador interage com um bot pelo Telegram. O workflow do n8n verifica a vinculação do usuário a um membro do Trello e encaminha as mensagens conforme sua finalidade: comandos de tarefas são direcionados ao Trello, enquanto as demais interações são encaminhadas ao agente conversacional. O PostgreSQL armazena os vínculos, o histórico e os registros das interações.
+
+### Fluxo analítico
+
+Os módulos analíticos processam separadamente os registros de mensagens e tarefas fornecidos em arquivos JSON. Os resultados são armazenados em arquivos JSON e CSV, incluindo os indicadores, os scores, as variações e as sinalizações.
+
+> [!IMPORTANT]
+> O fluxo operacional e os módulos analíticos foram implementados e testados separadamente. A integração automatizada entre coleta e análise não foi concluída. Os experimentos utilizaram dados simulados fornecidos diretamente aos módulos de pré-processamento, e as sinalizações foram registradas em arquivos, sem envio automático de alertas.
+
+A arquitetura é apresentada no [artigo acadêmico](docs/TCC_WorkSense_2026.pdf). A [Etapa 09](Reproducao/Etapa09/09_Integracao_Operacional.md) reúne a configuração e os testes do fluxo operacional.
 
 ### Tecnologias utilizadas
 
-| Tecnologia | Uso no WorkSense |
+| Finalidade | Tecnologias |
 | --- | --- |
-| Telegram | Interface de mensagens e comandos |
-| n8n | Automação das interações entre serviços |
-| PostgreSQL | Armazenamento de interações, histórico e vínculos entre usuários |
-| Trello | Registros de atividades e eventos de tarefas |
-| Ollama e Qwen2.5-3B-Instruct | Agente conversacional do fluxo operacional |
-| Python e spaCy (`pt_core_news_sm`) | Processamento linguístico |
-| pysentimiento (`pysentimiento/bertweet-pt-sentiment`) | Estimativa de polaridade textual em português |
-| Sentence Transformers (`paraphrase-multilingual-MiniLM-L12-v2`) | Representações vetoriais e análise semântica complementar |
-| Pandas, NumPy, scikit-learn e Matplotlib | Processamento de dados, cálculos e visualizações |
-| Cerebras (`gpt-oss-120b`) | Geração das mensagens simuladas das bases CAL e TST |
+| Interação e automação | Telegram, n8n, Trello |
+| Armazenamento | PostgreSQL |
+| Agente conversacional | Ollama e Qwen2.5-3B-Instruct |
+| Processamento de texto | Python, spaCy, pysentimiento e Sentence Transformers |
+| Cálculos e visualizações | Pandas, NumPy, scikit-learn e Matplotlib |
+| Geração experimental das bases CAL e TST | Cerebras (`gpt-oss-120b`) |
 
-O agente conversacional não calcula os scores. A Cerebras foi utilizada na geração experimental e não integra o fluxo operacional da ferramenta.
+O agente conversacional não calcula os scores. A Cerebras foi utilizada na geração experimental e não integra o fluxo operacional. Os modelos de PLN e demais detalhes técnicos estão na [documentação do método analítico](docs/metodo_analitico.md) e na [Etapa 01](Reproducao/Etapa01/01_Configuracao.md).
 
-## Delineamento experimental
+## Metodologia experimental
 
-O estudo utilizou três bases:
+### Desenvolvimento, calibração e avaliação independente
 
-| Base | Perfis | Mensagens | Cartões do Trello | Finalidade |
+| Base | Perfis | Mensagens | Cartões | Finalidade |
 | --- | ---: | ---: | ---: | --- |
-| DEV — Desenvolvimento | 4 | 800 | 56 | Desenvolvimento e avaliação exploratória do método |
-| CAL — Calibração | 40 | 8.000 | — | Estabelecimento do limiar comunicacional |
-| TST — Teste independente | 40 | 8.000 | 480 | Avaliação da configuração congelada |
+| DEV — Desenvolvimento | 4 | 800 | 56 | Desenvolver o método e examinar inicialmente os scores e as sinalizações. |
+| CAL — Calibração | 40 | 8.000 | — | Definir o limiar comunicacional considerando oscilações em perfis sem alterações planejadas. |
+| TST — Teste independente | 40 | 8.000 | 480 | Avaliar o método e as regras já fixados sobre uma nova base. |
 
-A DEV foi refinada durante o desenvolvimento, inclusive após a inspeção de resultados preliminares. Seus resultados possuem caráter exploratório. A CAL reúne perfis sem intervenção comunicacional planejada, e a TST foi gerada após o congelamento do método e dos limiares.
+A DEV participou dos refinamentos do método, inclusive após a análise de resultados preliminares. Seus resultados têm caráter exploratório. Os testes piloto auxiliaram a preparação dos procedimentos de geração e processamento.
 
-As condições experimentais da DEV e da TST foram definidas conforme duas dimensões:
+O limiar comunicacional foi calibrado na CAL; o operacional foi definido empiricamente a partir de dois cenários controlados. O método e as regras foram fixados antes da geração da TST, e as predições foram registradas antes da revelação dos rótulos experimentais, com hashes para conferência de integridade.
 
-| Condição | Comunicacional | Operacional |
+### Condições experimentais
+
+A DEV e a TST utilizam quatro combinações de estabilidade e alteração:
+
+| Condição | Comunicação | Dimensão operacional |
 | --- | --- | --- |
 | A | Estável | Estável |
 | B | Alterada | Estável |
 | C | Estável | Alterada |
 | D | Alterada | Alterada |
 
-A DEV possui um perfil por condição; a TST possui dez. A condição estável representa a ausência de intervenção planejada na dimensão correspondente, admitindo oscilações naturais nos dados simulados. Na TST, as alterações operacionais de C e D foram divididas em intensidades leve e acentuada, com cinco perfis de cada intensidade por condição.
+A DEV possui um perfil por condição; a TST, dez. A condição estável representa a ausência de intervenção planejada e admite oscilações nos registros. Na TST, as alterações operacionais de C e D foram divididas em intensidades leve e acentuada, com cinco perfis de cada intensidade por condição.
 
-Os [prompts e regras de geração](docs/prompts_e_regras_de_geracao.md) documentam o template comunicacional, as instruções de estabilidade e alteração utilizadas na CAL e na TST, e as regras programadas da dimensão profissional. Para a DEV, são apresentadas as orientações qualitativas preservadas e as limitações do registro original.
+### Períodos analisados
 
-### Organização temporal
+As três bases utilizam um período de referência de 30 dias corridos (1º a 30 de maio de 2026) e um período de comparação de 15 dias corridos (31 de maio a 14 de junho de 2026). Há 20 dias com mensagens no primeiro período e dez no segundo. Os eventos de tarefas também podem ocorrer nos fins de semana.
 
-As três bases utilizam os mesmos períodos, no fuso `America/Sao_Paulo`:
+As durações foram definidas para os experimentos e não foram validadas como ideais para outras aplicações.
 
-- **Referência (baseline):** 1º a 30 de maio de 2026, com 30 dias corridos e 20 dias com mensagens por perfil.
-- **Comparação:** 31 de maio a 14 de junho de 2026, com 15 dias corridos e dez dias com mensagens por perfil.
-
-A referência individual mais ampla permite comparar o comportamento observado no período subsequente de aproximadamente duas semanas. Eventos operacionais também podem ocorrer nos fins de semana. As durações foram definidas para o delineamento experimental e não foram validadas como ideais para outras aplicações.
-
-## Indicadores e cálculo dos scores
-
-Os scores variam de 0 a 100 e são calculados separadamente para cada dimensão. Os pesos e parâmetros foram definidos empiricamente durante o desenvolvimento, e sua influência foi investigada nas análises complementares.
-
-### Score comunicacional (SC)
-
-| Componente | Peso | Descrição |
-| --- | ---: | --- |
-| Sentimento (S) | 8/15 (53,33%) | Polaridade média diária das mensagens |
-| Proximidade Linguística (PL) | 7/15 (46,67%) | Proximidade das características linguísticas ao histórico individual |
-
-O componente Sentimento utiliza as probabilidades médias diárias de polaridade positiva e negativa estimadas pelo pysentimiento:
-
-`S = 50 + 50 × (p_positiva − p_negativa)`
-
-Valores próximos de 50 podem representar neutralidade ou equilíbrio entre as probabilidades positiva e negativa. O componente expressa polaridade textual, sem normalização pelo baseline.
-
-A Proximidade Linguística combina três indicadores:
-
-| Indicador | Peso dentro da PL |
-| --- | ---: |
-| Extensão média das mensagens (palavras) | 35% |
-| Diversidade lexical (MATTR) | 45% |
-| Média de sentenças por mensagem | 20% |
-
-A referência para palavras e sentenças utiliza a mediana e o desvio absoluto mediano (MAD). A diversidade lexical é calculada pela Moving-Average Type-Token Ratio (MATTR), com janela móvel de 20 lemas sobre mensagens concatenadas em blocos de cinco dias com registros. O valor de cada bloco é compartilhado pelos dias correspondentes. Amostras com menos de 20 lemas não possuem MATTR calculável.
-
-No baseline, exclui-se o dia avaliado das referências de palavras e sentenças e o bloco avaliado da referência lexical. No período de comparação, utiliza-se o baseline completo.
-
-| Parâmetro de normalização | Valor principal |
-| --- | ---: |
-| Escala mínima para palavras | 2 |
-| Escala mínima para sentenças | 0,25 |
-| Escala mínima para MATTR | 0,08 |
-| Escala proporcional à referência | 20% |
-| Multiplicador do MAD | 1,4826 |
-| Divisor da distância normalizada | 3 |
-
-Para palavras e sentenças, a escala de normalização corresponde ao maior valor entre o mínimo fixo, 20% do valor absoluto da referência e o MAD ajustado. Para a MATTR, aplica-se o maior valor entre o mínimo fixo e 20% da referência lexical, sem MAD.
-
-A distância absoluta entre o indicador observado e a referência é dividida pela escala correspondente. A pontuação de proximidade diminui linearmente até zero quando essa distância normalizada alcança três. Assim, afastamentos em ambas as direções reduzem a pontuação de proximidade.
-
-O SC diário combina os componentes pela expressão `SC = (8/15) × S + (7/15) × PL`. O score comunicacional do período corresponde à média dos scores dos dias com pontuação disponível. Os scores diários são retrospectivos, pois as referências e os blocos de MATTR podem incluir registros posteriores ao dia avaliado.
-
-A frequência das mensagens e as classes gramaticais são indicadores complementares, sem peso no score principal. A estabilidade semântica, calculada com embeddings e similaridade de cosseno, também permanece como informação complementar. Sua retirada da composição ocorreu após a inspeção dos resultados da DEV.
-
-### Score operacional (SO)
-
-Os eventos do Trello são normalizados e ordenados cronologicamente para reconstruir atribuições, movimentações, prazos, conclusões, reaberturas e checklists, considerando apenas os eventos ocorridos até o encerramento do período avaliado.
-
-| Componente | Peso | Descrição |
-| --- | ---: | --- |
-| Progresso (PR) | 25% | Proporção de etapas intermediárias percorridas pelos cartões com conclusão registrada no período |
-| Prazo (PZ) | 40% | Entrega, pontualidade e duração dos atrasos |
-| Qualidade (Q) | 35% | Retrabalho e pendências de checklist |
-
-O componente Prazo combina entrega (40%), pontualidade (40%) e gravidade dos atrasos (20%). A entrega considera obrigações elegíveis com vencimento até o encerramento do período. A pontualidade considera as entregas realizadas; quando há obrigações elegíveis, mas nenhuma entrega, sua pontuação é zero. A média de atraso considera apenas atrasos positivos de cartões entregues ou vencidos e ainda abertos. A pontuação de gravidade diminui linearmente até zero ao atingir 48 horas de atraso médio.
-
-O componente Qualidade combina retrabalho (60%) e pendências de checklist (40%). O retrabalho considera reaberturas e retornos de etapa, sem duplicação de cartões; as pendências são avaliadas nos cartões concluídos com checklist observável. Esses indicadores representam ocorrências registradas no fluxo de trabalho, sem estabelecer a qualidade real das entregas.
-
-O score é calculado diretamente por período pela expressão `SO = 0,25 × PR + 0,40 × PZ + 0,35 × Q`. Nos arquivos e scripts do projeto, a dimensão operacional também é identificada como `profissional`.
-
-### Dados ausentes e cobertura
-
-Quando um componente não pode ser calculado, seu peso é redistribuído proporcionalmente entre os componentes disponíveis. Se todos estiverem indisponíveis, o score permanece indisponível.
-
-As saídas registram os scores, seus componentes, a cobertura das evidências (`evidenceCoverage`) e advertências. A cobertura informa a disponibilidade dos dados utilizados; não representa precisão ou confiança estatística. Na avaliação independente, as regras de sinalização exigiram cobertura integral.
-
-## Comparação temporal e regras de sinalização
-
-Para cada dimensão, a queda é calculada pela diferença entre os scores de referência e de comparação:
-
-`queda = score de referência − score de comparação`
-
-Valores positivos representam reduções dos scores. Apenas reduções podem acionar as regras de sinalização adotadas.
-
-| Dimensão | Limiar exploratório na DEV | Regra da avaliação independente |
-| --- | ---: | --- |
-| Comunicacional | 4 pontos | Queda superior a 4,9915 pontos (`>`) |
-| Operacional | 15 pontos | Queda igual ou superior a 7 pontos (`>=`) |
-
-Os limiares de 4 e 15 pontos foram examinados após a observação dos resultados da DEV. Para o teste independente, o limiar comunicacional foi determinado pela segunda maior queda entre os 40 perfis da CAL, com limite inferior de zero e excedência estrita. O limiar operacional de sete pontos foi definido empiricamente a partir de dois cenários controlados com seis cartões concluídos, progressão completa e qualidade inalterada.
-
-As dimensões são avaliadas separadamente, permitindo sinalizações isoladas ou simultâneas. Cada sinalização se refere ao período avaliado e deve ser examinada com os indicadores de origem e seu contexto.
+Os procedimentos de geração estão descritos nos [prompts e regras de geração](docs/prompts_e_regras_de_geracao.md). Os critérios de cálculo, calibração e congelamento estão na [documentação do método analítico](docs/metodo_analitico.md) e nos [protocolos experimentais](docs/indice_protocolos.md).
 
 ## Resultados experimentais
 
-As verificações técnicas sustentaram a consistência dos cálculos, o isolamento temporal e a equivalência entre notebooks e scripts nos casos examinados. Os testes funcionais do fluxo operacional e os testes dos módulos analíticos foram realizados separadamente.
+### Verificação técnica e avaliação exploratória
 
-Na avaliação independente, foram obtidos os seguintes resultados:
+As verificações técnicas sustentaram a consistência dos cálculos, o isolamento temporal e a equivalência entre notebooks e scripts nos casos examinados. Os testes funcionais também confirmaram operações do fluxo operacional, como vinculação de usuários, armazenamento de interações e criação e movimentação de tarefas.
 
-| Indicador | Comunicacional | Operacional |
+Na DEV, as maiores quedas comunicacionais ocorreram nos perfis B e D, e as operacionais nos perfis C e D, em correspondência com as condições planejadas. Como a base foi utilizada no desenvolvimento e os limiares demonstrativos foram examinados após a observação dos resultados, essa correspondência não constitui uma avaliação independente.
+
+### Avaliação independente
+
+| Resultado | Comunicacional | Operacional |
 | --- | ---: | ---: |
-| Verdadeiros positivos | 2 | 11 |
-| Falsos negativos | 18 | 9 |
-| Falsos positivos | 1 | 0 |
-| Verdadeiros negativos | 19 | 20 |
+| Perfis com alteração planejada corretamente sinalizados | 2 de 20 | 11 de 20 |
+| Perfis com alteração planejada não sinalizados | 18 de 20 | 9 de 20 |
+| Perfis estáveis sinalizados | 1 de 20 | 0 de 20 |
+| Perfis estáveis não sinalizados | 19 de 20 | 20 de 20 |
 | Sensibilidade | 10% | 55% |
 | Especificidade | 95% | 100% |
 
-A dimensão comunicacional apresentou baixa capacidade de distinguir as condições planejadas pela ordenação das quedas. A dimensão operacional apresentou maior separação entre os grupos, com três dos dez perfis de alteração leve e oito dos dez de alteração acentuada sinalizados. As duas decisões foram simultaneamente corretas em 16 dos 40 perfis (40%).
+A sensibilidade indica a proporção de perfis com alteração planejada que foram sinalizados. A especificidade indica a proporção de perfis planejados como estáveis que não foram sinalizados.
 
-A comparação com indicadores isolados não demonstrou superioridade dos scores compostos. Pesos iguais reproduziram a sensibilidade e a especificidade do SC original; Prazo e pontualidade isolados apresentaram maior sensibilidade operacional, acompanhada de menor especificidade.
+A dimensão comunicacional apresentou baixa sensibilidade: apenas dois dos 20 perfis com alteração planejada foram sinalizados. A dimensão operacional apresentou maior separação entre as condições, com sinalização de três dos dez perfis com alteração leve e oito dos dez com alteração acentuada. Nenhum perfil operacionalmente estável foi sinalizado nessa base.
 
-### Análise de sensibilidade
+As decisões das duas dimensões corresponderam simultaneamente às condições planejadas em 16 dos 40 perfis (40%). Esses resultados mostram que o método ainda apresenta limitações para distinguir as alterações planejadas, especialmente na dimensão comunicacional.
 
-Foram examinadas 28 configurações comunicacionais e 21 operacionais em cada base (DEV e TST), incluindo a configuração principal. Os parâmetros foram variados isoladamente e, ao modificar um peso, os demais foram redistribuídos proporcionalmente dentro da mesma composição.
+### Análises complementares
 
-Na TST, os limiares permaneceram fixos nas configurações alternativas:
+A comparação com indicadores isolados não demonstrou superioridade dos scores compostos. A composição comunicacional com pesos iguais apresentou a mesma sensibilidade e especificidade do score original. Prazo e pontualidade isolados apresentaram maior sensibilidade operacional, acompanhada de menor especificidade.
+
+A análise de sensibilidade examinou 28 configurações comunicacionais e 21 operacionais em cada base (DEV e TST), modificando um parâmetro por vez. Na TST, os limiares oficiais foram mantidos fixos:
 
 | Métrica | Comunicacional | Operacional |
 | --- | ---: | ---: |
 | Sensibilidade mínima e máxima | 5–30% | 10–75% |
 | Especificidade mínima e máxima | 85–100% | 95–100% |
 
-As variações demonstram a dependência das sinalizações em relação aos parâmetros. As análises foram exploratórias e não foram utilizadas para substituir retrospectivamente a configuração principal.
+Essas variações evidenciam a influência dos parâmetros nas decisões. Nenhuma configuração alternativa foi selecionada retrospectivamente para substituir o método avaliado.
+
+## Limitações e cuidados de uso
+
+- **Dados simulados:** as condições experimentais representam intervenções planejadas, não alterações confirmadas em colaboradores reais. A revisão qualitativa da CAL foi assistida por IA, com conhecimento da condição planejada e conferência humana direcionada. Na TST, essa revisão foi dispensada por restrições de prazo, o que limita a verificação de que as alterações comunicacionais pretendidas estejam efetivamente presentes nos textos.
+- **Indicadores indiretos:** a polaridade textual não mede o estado emocional e os registros de tarefas não medem diretamente produtividade ou desempenho profissional. O classificador de polaridade foi treinado com textos de outro domínio e não foi validado especificamente nas mensagens profissionais simuladas.
+- **Condições operacionais:** as intervenções se concentraram em atrasos, e o componente Progresso permaneceu constante na TST por construção. A ausência de falsos positivos operacionais nesta base não assegura o mesmo resultado em outras condições.
+- **Dependência dos parâmetros:** os pesos e outros parâmetros foram definidos empiricamente durante o desenvolvimento. A avaliação está condicionada à configuração adotada, às características das bases e ao tamanho das amostras.
+- **Escopo da implementação:** a integração automatizada entre coleta e análise e a clareza das sinalizações para usuários não foram avaliadas de ponta a ponta.
+
+Ainda são necessárias avaliações em condições mais variadas e com dados reais. Qualquer utilização futura deve considerar a privacidade dos colaboradores, a finalidade do tratamento dos dados e a supervisão humana. As sinalizações não devem fundamentar diagnósticos ou decisões punitivas.
+
+## Como reproduzir os experimentos
+
+O [guia geral de reprodução (Etapa 00)](Reproducao/Etapa00/00_Guia_Geral.md) reúne os procedimentos, requisitos e links para todas as etapas. A reprodução utiliza os dados já preservados no repositório; não é necessário gerar novas mensagens ou cartões para repetir as análises.
+
+🎥 **[Vídeo do guia geral (Etapa 00)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/00_Guia_Geral.mp4)** · **[Todos os vídeos de reprodução experimental](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)**
+
+Para começar, siga a [configuração do ambiente (Etapa 01)](Reproducao/Etapa01/01_Configuracao.md). Depois, escolha a reprodução por etapas no guia geral ou a [reprodução centralizada (Etapa 10)](Reproducao/Etapa10/10_Rastreabilidade.md). Os testes da [integração operacional (Etapa 09)](Reproducao/Etapa09/09_Integracao_Operacional.md) podem ser consultados separadamente.
+
+Após configurar o ambiente conforme a Etapa 01, execute a partir da raiz do repositório, com o ambiente virtual ativo:
+
+```powershell
+python -B Reproducao/Etapa10/reproduzir_resultados.py --saida "../WorkSense-Resultados/Etapa10/rapido"
+```
+
+O modo rápido utiliza os indicadores comunicacionais arquivados, recalcula os scores e reprocessa os logs profissionais nas etapas correspondentes, sem nova inferência de PLN. O modo `--modo completo` inclui o reprocessamento das mensagens e as verificações adicionais, conforme os requisitos de ambiente descritos na Etapa 01.
+
+Utilize uma pasta de saída nova, externa ao repositório. A execução preserva os registros históricos e os parâmetros congelados. A reprodução centralizada não inclui a integração operacional.
+
+Gerar novos dados constitui uma nova simulação. Reproduzir a avaliação com os rótulos já revelados não constitui um novo teste cego.
+
+## Documentação e evidências
+
+| Material | Acesso |
+| --- | --- |
+| Artigo acadêmico | [TCC_WorkSense_2026.pdf](docs/TCC_WorkSense_2026.pdf) |
+| Método analítico, pesos, fórmulas e regras | [Documentação do método analítico](docs/metodo_analitico.md) |
+| Geração, validação e decisões metodológicas | [Índice de protocolos experimentais](docs/indice_protocolos.md) |
+| Instruções utilizadas para gerar os dados | [Prompts e regras de geração](docs/prompts_e_regras_de_geracao.md) |
+| Verificação dos cálculos e isolamento temporal | [Relatório de verificações](Experimentos/README_verificacoes_20_28.md) |
+| Limiar comunicacional | [limiar_comunicacional.json](Gerador/calibracao/resultados/limiar_comunicacional.json) |
+| Revisão assistida da CAL | [Relatório de revisão](Gerador/calibracao/revisao_assistida_CAL/relatorio_revisao_assistida_CAL.md) |
+| Avaliação independente | [avaliacao_integrada.json](Gerador/teste/avaliacao_integrada.json) |
+| Registro anterior à revelação dos rótulos | [hashes_predicoes.txt](Gerador/teste/hashes_predicoes.txt) |
+| Comparação com indicadores isolados | [comparacao_indicadores/](Gerador/teste/comparacao_indicadores/) |
+| Análise de sensibilidade da TST | [sensibilidade/](Gerador/teste/sensibilidade/) |
+| Dispensa da revisão qualitativa da TST | [Registro da decisão](docs/decisao_dispensa_revisao_TST.md) |
+| Testes funcionais da integração | [Resultados dos testes](Experimentos/integracao_operacional/resultados_testes.md) |
+
+### Versionamento experimental
+
+As tags identificam os congelamentos metodológicos anteriores à geração da CAL e da TST. Os registros incluem os commits e os hashes SHA-256 dos arquivos correspondentes.
+
+| Tag | Finalidade | Registro |
+| --- | --- | --- |
+| [`gerador-calibracao-congelado`](https://github.com/tainacbueno/WorkSense/tree/gerador-calibracao-congelado) | Congelamento anterior à geração da CAL | [congelamento_calibracao.json](Gerador/calibracao/congelamento_calibracao.json) |
+| [`metodo-congelado-final`](https://github.com/tainacbueno/WorkSense/tree/metodo-congelado-final) | Congelamento do método e dos limiares anterior à TST | [congelamento_integrado.json](Gerador/teste/congelamento_integrado.json) |
+
+A branch `main` reúne os materiais consolidados do estudo. Os commits dos congelamentos estão identificados na [documentação do método analítico](docs/metodo_analitico.md).
 
 ## Organização do repositório
 
@@ -210,70 +278,8 @@ As variações demonstram a dependência das sinalizações em relação aos par
 | [`Gerador/calibracao/`](Gerador/calibracao/) | Dados, revisão assistida, resultados e congelamento da CAL |
 | [`Gerador/teste/`](Gerador/teste/) | Dados e resultados arquivados da TST, predições e rótulos revelados |
 | [`Historico/`](Historico/) | Scripts de etapas anteriores do desenvolvimento |
-| [`docs/`](docs/) | Protocolos, registros de decisões e ambiente experimental |
+| [`docs/`](docs/) | Artigo, protocolos, registros de decisões e ambiente experimental |
 | [`requirements.txt`](requirements.txt) | Dependências utilizadas no ambiente analítico |
-
-### Resultados e evidências
-
-| Material | Arquivo ou diretório |
-| --- | --- |
-| Verificações matemáticas e isolamento temporal | [Relatório de verificações](Experimentos/README_verificacoes_20_28.md) |
-| Limiar comunicacional | [limiar_comunicacional.json](Gerador/calibracao/resultados/limiar_comunicacional.json) |
-| Revisão assistida da CAL | [Relatório de revisão](Gerador/calibracao/revisao_assistida_CAL/relatorio_revisao_assistida_CAL.md) |
-| Avaliação independente | [avaliacao_integrada.json](Gerador/teste/avaliacao_integrada.json) |
-| Registro anterior à revelação dos rótulos | [hashes_predicoes.txt](Gerador/teste/hashes_predicoes.txt) |
-| Comparação com indicadores isolados | [comparacao_indicadores/](Gerador/teste/comparacao_indicadores/) |
-| Análise de sensibilidade da TST | [sensibilidade/](Gerador/teste/sensibilidade/) |
-| Dispensa da revisão qualitativa da TST | [decisao_dispensa_revisao_TST.md](docs/decisao_dispensa_revisao_TST.md) |
-
-## Como consultar e reproduzir as análises
-
-O [guia geral de reprodução (Etapa 00)](Reproducao/Etapa00/00_Guia_Geral.md) organiza a execução dos experimentos a partir das bases preservadas e reúne os links para cada etapa.
-
-🎥 **[Vídeos de reprodução experimental](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)**
-
-1. Configure o ambiente conforme a [Etapa 01](Reproducao/Etapa01/01_Configuracao.md), incluindo as dependências complementares. Para nova inferência de PLN, prepare também os modelos e confira a compatibilidade com o ambiente experimental.
-2. Escolha entre a reprodução por etapas, descrita no guia geral, e a [execução centralizada (Etapa 10)](Reproducao/Etapa10/10_Rastreabilidade.md).
-
-Com o ambiente virtual ativo, execute a partir da raiz do repositório:
-
-```powershell
-python -B Reproducao/Etapa10/reproduzir_resultados.py --saida "../WorkSense-Resultados/Etapa10/rapido"
-```
-
-Esse modo recalcula os resultados a partir dos indicadores comunicacionais arquivados e reprocessa os logs profissionais nas etapas correspondentes, sem nova inferência de PLN. O modo `--modo completo` inclui a reexecução do PLN e os testes comunicacionais adicionais. Consulte a Etapa 10 para os requisitos, comandos e relatórios de cada modo.
-
-Utilize uma pasta de saída nova, externa ao repositório. Os procedimentos preservam os arquivos históricos e não substituem os parâmetros congelados. A execução centralizada não inclui a integração operacional.
-
-Os [protocolos experimentais](docs/indice_protocolos.md) documentam a geração e validação das bases. Gerar novos dados constitui uma nova simulação; reproduzir as análises utiliza os dados arquivados. A avaliação atual com rótulos já revelados não constitui um novo teste cego.
-
-## Versionamento experimental
-
-Duas tags identificam os congelamentos metodológicos anteriores às respectivas etapas:
-
-| Tag | Commit | Finalidade |
-| --- | --- | --- |
-| [`gerador-calibracao-congelado`](https://github.com/tainacbueno/WorkSense/tree/gerador-calibracao-congelado) | `c222db5dff6f899a52c0c4d17725e47f72149a26` | Congelamento anterior à geração da CAL |
-| [`metodo-congelado-final`](https://github.com/tainacbueno/WorkSense/tree/metodo-congelado-final) | `dee93687d58ab3d83807adc6b535568248cd414e` | Congelamento do método e dos limiares anterior à TST |
-
-Os registros de congelamento incluem os commits e os hashes SHA-256 dos arquivos correspondentes:
-
-- [congelamento_calibracao.json](Gerador/calibracao/congelamento_calibracao.json)
-- [congelamento_integrado.json](Gerador/teste/congelamento_integrado.json)
-
-As predições da TST tiveram seus hashes registrados antes da revelação dos rótulos. As tags preservam os marcos metodológicos, enquanto a branch `main` reúne os materiais consolidados do estudo após a entrega do artigo.
-
-## Limitações da avaliação
-
-- A DEV participou do desenvolvimento e do refinamento do método; seus resultados não constituem avaliação independente.
-- A revisão qualitativa da CAL foi assistida por IA, com conhecimento da condição planejada e conferência humana direcionada.
-- A revisão qualitativa da TST foi dispensada por restrições de prazo. Os rótulos representam as intervenções planejadas e não confirmam que as alterações comunicacionais pretendidas tenham sido reproduzidas nas mensagens.
-- O classificador de polaridade foi treinado a partir de textos de outro domínio e não foi validado especificamente nas mensagens profissionais simuladas.
-- As intervenções operacionais concentram-se em atrasos, e o componente Progresso permaneceu constante na TST por construção. Os resultados não demonstram capacidade de avaliar desempenho profissional real.
-- A avaliação depende dos parâmetros adotados, das condições de simulação e do tamanho das amostras. A ausência de falsos positivos operacionais na TST não implica sua ausência em novas bases.
-- A integração completa entre coleta e sinalização e a clareza dos resultados para usuários não foram avaliadas.
-
-Os resultados sustentam a viabilidade técnica do processamento nos casos examinados, mas não estabelecem a eficácia da ferramenta em ambientes profissionais reais. As sinalizações destinam-se à interpretação humana, sem atribuição de causas às variações observadas.
 
 ## Autores
 
