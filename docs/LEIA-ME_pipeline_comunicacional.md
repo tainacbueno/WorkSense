@@ -1,103 +1,85 @@
-# WorkSense — preparação do pipeline comunicacional definitivo
+# Pipeline comunicacional do WorkSense
 
-Extraia na raiz do WorkSense. Este pacote só contém arquivos novos. Nenhum dos scripts/notebooks existentes é substituído. Os scripts novos dependem dos 14 scripts ativos já organizados; especialmente a V4 comunicacional e a V2 profissional. Use o mesmo Python/ambiente de PLN usado para o piloto V4.
+Este documento descreve a organização do processamento comunicacional, os controles utilizados na calibração e no teste independente e os registros da execução experimental. A geração de novas bases não é necessária para reproduzir as análises sobre os dados preservados.
 
-## Execute agora (sem geração oficial)
+O procedimento foi desenvolvido a partir do piloto V4, com reutilização das funções analíticas dos notebooks. O [protocolo comunicacional](protocolo_pipeline_comunicacional.md) registra o desenho metodológico anterior à geração oficial. As decisões posteriores e os registros de execução complementam esse protocolo.
+
+## 1. Ambiente e reprodução
+
+A configuração do ambiente, incluindo as versões de Python, bibliotecas e modelos, está documentada na [Etapa 01](../Reproducao/Etapa01/01_Configuracao.md). O registro experimental encontra-se em `docs/ambiente_pln_congelado.json`.
+
+Os procedimentos de reprodução executam os scripts existentes, preservando os dados, parâmetros, resultados e registros de congelamento. Os comandos são executados na raiz do repositório, com o ambiente virtual ativo e diretórios de saída novos, externos ao repositório.
+
+| Procedimento | Guia |
+| --- | --- |
+| Verificação das bases | [Etapa 02](../Reproducao/Etapa02/02_Bases_Experimentais.md) |
+| Equivalência do pipeline com o piloto V4 | [Etapa 04](../Reproducao/Etapa04/04_Verificacoes_Tecnicas.md) |
+| Calibração e congelamento | [Etapa 05](../Reproducao/Etapa05/05_Calibracao.md) |
+| Processamento e avaliação da TST | [Etapa 06](../Reproducao/Etapa06/06_Teste_Independente.md) |
+
+## 2. Verificações anteriores à geração oficial
+
+O script `Gerador/testar_pipeline_comunicacional.py` contém três testes automatizados que utilizam dados fictícios de teste (fixtures), sem chamadas à API ou aos modelos de PLN. Os conjuntos de 40 perfis e 8.000 mensagens utilizados nesses testes não correspondem às bases oficiais.
 
 ```powershell
 python -B Gerador/testar_pipeline_comunicacional.py
 ```
 
-Esperado: `Ran 3 tests ... OK`. São fixtures sem API e sem modelos PLN. Os 40 perfis/8.000 mensagens em cada etapa são fictícios de teste, não dados oficiais.
+A verificação com dados do piloto V4 utilizou as 800 mensagens preservadas, os indicadores extraídos pelo notebook e os 120 scores de referência. O pré-processamento e o cálculo foram reexecutados pelo pipeline em modo piloto. A comparação apresentou três resultados `True`, confirmando igualdade dos indicadores e dos scores nesse conjunto.
 
-Reprocesse as 800 mensagens do piloto V4 com os modelos já instalados no ambiente:
+| Registro | Localização |
+| --- | --- |
+| Mensagens do piloto | `Gerador/piloto/estilo_cerebras_v4/validado/para_analise/mensagens.json` |
+| Indicadores anteriores | `Gerador/piloto/analise_piloto_estilo_v4/Logs/indicadores_chat.json` |
+| Scores de referência | `Gerador/referencia_pipeline_v4/chat_scores.json` |
+| Resultados do reprocessamento | `Gerador/piloto/verificacao_pipeline_v4/` |
 
-```powershell
-$origem = 'Gerador/piloto/estilo_cerebras_v4/validado/para_analise/mensagens.json'
-$anterior = 'Gerador/piloto/analise_piloto_estilo_v4/Logs/indicadores_chat.json'
-$novo = 'Gerador/piloto/verificacao_pipeline_v4'
-python -B Gerador/preprocessar_comunicacional.py --base piloto --mensagens $origem --saida $novo
-python -B Gerador/calcular_score_comunicacional.py --base piloto --indicadores "$novo/indicadores_chat.json" --saida "$novo/chat_scores.json"
-python -B Gerador/testar_pipeline_comunicacional.py --comparar "$novo/indicadores_chat.json" --referencia-indicadores $anterior
-```
+A [Etapa 04](../Reproducao/Etapa04/04_Verificacoes_Tecnicas.md) descreve tanto a comparação a partir dos indicadores arquivados quanto o reprocessamento com os modelos de PLN. A equivalência verifica a implementação no piloto; não demonstra validade científica dos indicadores ou capacidade de detectar alterações em colaboradores reais.
 
-Esperado: três comparações `True` e confirmação da equivalência integral. Caso haja diferenças, preserve os resultados e envie o log; não altere os scores para fazê-los coincidir. Se a pasta de saída já existir, use outro nome. Não use outro interpretador/modelo para contornar dependências. Os 120 scores de referência reais estão em `Gerador/referencia_pipeline_v4/` (resultado anterior, não nova análise). A pasta nova guarda indicadores, scores e registros de execução, sem alterar os pilotos anteriores.
+## 3. Congelamento anterior à calibração
 
-**Pare aqui enquanto a revisão qualitativa V4 estiver pendente.** Os passos seguintes estão documentados para uso posterior, após conferência dos resultados e definição de responsáveis. Não é necessário executá-los agora.
+A revisão qualitativa V4 foi concluída conforme a [decisão registrada](decisao_revisao_v4.md), mantendo-se o gerador com as ressalvas documentadas. O comando `ambiente` de `Gerador/controle_comunicacional.py` registra o ambiente a partir da execução do piloto. O comando `congelar-calibracao` verifica a tag, o commit, os arquivos de método, os registros de ambiente e revisão e a confirmação da revisão V4.
 
-## Depois da revisão — congelar a calibração
+O congelamento anterior à CAL está identificado pela tag `gerador-calibracao-congelado`, commit `c222db5dff6f899a52c0c4d17725e47f72149a26`. O arquivo [congelamento_calibracao.json](../Gerador/calibracao/congelamento_calibracao.json) contém os 19 arquivos protegidos e seus hashes SHA-256. A verificação exige correspondência de bytes com os arquivos versionados. Diferenças CRLF/LF devem ser investigadas sem desativar os controles ou modificar os hashes históricos.
 
-Registrar decisão e ressalvas da revisão V4 em `docs/decisao_revisao_v4.md`, mantendo os registros originais separadamente. Após equivalência, criar registro de ambiente:
+## 4. Geração, validação e calibração (CAL)
 
-```powershell
-python -B Gerador/controle_comunicacional.py ambiente --execucao-piloto "$novo/execucao_pln.json" --saida docs/ambiente_pln_congelado.json
-```
+A CAL contém 40 perfis planejados como comunicacionalmente estáveis, com 200 mensagens por perfil. A geração utiliza `Gerador/gerar_comunicacional_definitivo.py` e a API da Cerebras, após a autorização vinculada ao congelamento CAL. A validação estrutural utiliza `Gerador/validar_base_comunicacional_definitiva.py`.
 
-Adicionar apenas arquivos de método, documentação e registro do ambiente/revisão sem revelar rótulos do teste. Criar commit e tag (exemplo `gerador-calibracao-congelado`) antes de gerar CAL. Incluir no commit todos os arquivos em `CORE` de `Gerador/controle_comunicacional.py`, `docs/protocolo_pipeline_comunicacional.md`, revisão e ambiente. Incluir também os protocolos anteriores efetivamente usados, se presentes, em `--arquivos-metodo`. Conferir `git status` antes de cada commit; não usar `git add .`. A verificação exige igualdade de bytes com os blobs Git; caso CRLF/LF difiram, parar e conferir a configuração Git antes de normalizar qualquer arquivo. Não desativar a verificação. Não executar o comando de confirmação antes de concluir a revisão.
+O procedimento de geração prevê diretório privado com acesso restrito, credencial `CEREBRAS_API_KEY` fornecida ao processo, retomada de execuções interrompidas e, se necessário, seleção dos perfis ainda não concluídos por `--perfis`. A validação exige os 40 perfis. Planos privados, requisições, respostas brutas e credenciais não integram as entradas analíticas disponibilizadas. Esses controles não substituem a organização dos acessos pela equipe.
 
-```powershell
-New-Item -ItemType Directory -Force Gerador/calibracao
-$calFreeze = 'Gerador/calibracao/congelamento_calibracao.json'
-python -B Gerador/controle_comunicacional.py congelar-calibracao --tag gerador-calibracao-congelado --revisao docs/decisao_revisao_v4.md --ambiente docs/ambiente_pln_congelado.json --confirmar-revisao-v4 --saida $calFreeze
-```
+O protocolo original previa a fixação da revisão antes do processamento. Na CAL, a revisão foi realizada com assistência de IA e conferência humana direcionada, conforme os [registros da revisão](../Gerador/calibracao/revisao_assistida_CAL/relatorio_revisao_assistida_CAL.md) e a [minuta de alteração](../Gerador/calibracao/revisao_assistida_CAL/minuta_alteracao_procedimento_CAL.md). A condição estável era conhecida durante a revisão assistida. Não se trata de revisão humana integral, independente ou cega.
 
-## Gerar, revisar e analisar CAL
+A sequência analítica utiliza os seguintes scripts:
 
-O diretório privado deve ficar fora do compartilhamento com analistas/revisores. Exemplo local fora do repo (ajuste às permissões reais; OneDrive pode sincronizar). Não publicar requisições/respostas ou planos privados. Definir `CEREBRAS_API_KEY` no terminal sem registrar o valor em arquivo. Não iniciar sem disponibilidade de quota. Repetir o mesmo comando em caso de interrupção por cota/conexão; se necessário, `--perfis CAL001 CAL002 ...` permite retomar subconjunto, mas validação exige todos os 40.
+| Script | Função |
+| --- | --- |
+| `Gerador/preprocessar_comunicacional.py` | Verifica o recibo, o congelamento e a confirmação da revisão; extrai os indicadores com os modelos em cache. |
+| `Gerador/calcular_score_comunicacional.py` | Calcula os scores e registra a proveniência dos indicadores e da execução de PLN. |
+| `Gerador/avaliar_sinalizacoes_v2.py calibrar` | Determina o limiar comunicacional a partir das quedas observadas na CAL. |
 
-```powershell
-$calPriv = '../WorkSense_Privado/calibracao'
-$calVal = 'Gerador/calibracao/validado'
-$calRes = 'Gerador/calibracao/resultados'
-python -B Gerador/gerar_comunicacional_definitivo.py --base calibracao --congelamento $calFreeze --saida $calPriv
-python -B Gerador/validar_base_comunicacional_definitiva.py --base calibracao --congelamento $calFreeze --origem $calPriv --saida $calVal
-```
+As entradas estão em `Gerador/calibracao/validado/para_analise/`; os indicadores, scores, registros de execução e limiar estão em `Gerador/calibracao/resultados/`. O limiar estabelecido foi 4,9915 pontos, com excedência estrita, a partir da segunda maior queda entre os 40 perfis e limite inferior zero. A reprodução utiliza as entradas e os registros preservados, conforme a Etapa 05.
 
-Entregar somente `$calVal/para_revisao` para revisão. Preservar/fixar avaliações e registro de fidelidade antes de scores. A pasta `relatorio_privado` não deve ser entregue ao analista. Após a revisão:
+## 5. Congelamento integrado anterior à TST
 
-```powershell
-python -B Gerador/preprocessar_comunicacional.py --base calibracao --mensagens "$calVal/para_analise/mensagens.json" --recibo "$calVal/para_analise/recibo_validacao.json" --congelamento $calFreeze --confirmar-revisao-base --saida $calRes
-python -B Gerador/calcular_score_comunicacional.py --base calibracao --indicadores "$calRes/indicadores_chat.json" --execucao-pln "$calRes/execucao_pln.json" --congelamento $calFreeze --saida "$calRes/chat_scores.json"
-python -B Gerador/avaliar_sinalizacoes_v2.py calibrar --scores "$calRes/chat_scores.json" --saida "$calRes/limiar_comunicacional.json"
-```
+O congelamento integrado reúne os arquivos de método comunicacional e profissional, os registros do congelamento CAL, seus dados e resultados, os registros da revisão assistida e a decisão prevista para a revisão TST. O comando `congelar` de `Gerador/preparar_experimento_v2.py` verifica o commit, a tag e os arquivos de método. A interface de geração do plano comunicacional utiliza o gerador V4 original (`Gerador/gerar_comunicacional_estilo_v4.py`), cuja identidade é verificada pelo procedimento integrado.
 
-## Congelamento integrado antes do teste
+O congelamento oficial está identificado pela tag `metodo-congelado-final`, commit `dee93687d58ab3d83807adc6b535568248cd414e`. O [registro integrado](../Gerador/teste/congelamento_integrado.json) contém 77 arquivos protegidos, além dos limiares e regras. O limiar profissional permaneceu em sete pontos, com regra de queda maior ou igual a sete; não foi recalibrado na CAL.
 
-Adicionar ao commit/tag final o registro de congelamento CAL, os dados CAL de `para_analise` (somente depois da revisão e verificação de acesso/credenciais), todos os resultados CAL, os arquivos profissionais V2 e protocolos correspondentes. Não adicionar `relatorio_privado`, planos individuais ou logs privados indiscriminadamente. `--arquivos-metodo` recebe todos os arquivos congelados na primeira etapa e os registros CAL (incluindo mensagens/indicadores, registro PLN e registro de scores). Após conferir commit/tag `metodo-congelado`, registrar o hash e encaminhá-lo ao orientador conforme acordado. Usar a V4 ORIGINAL no parâmetro `--gerador-comunicacional`, pois o plano é criado por ela e a V2 profissional verifica seu hash. O adaptador de liberação também fica congelado.
+O registro do commit e dos hashes permite verificar a sequência do experimento. O script não realiza envio ao orientador nem certifica aprovação externa.
 
-```powershell
-$arquivosCal = (Get-Content $calFreeze -Raw | ConvertFrom-Json).files.PSObject.Properties.Name
-$metodo = @($arquivosCal) + @($calFreeze, "$calVal/para_analise/mensagens.json", "$calVal/para_analise/recibo_validacao.json", "$calRes/indicadores_chat.json", "$calRes/execucao_pln.json", "$calRes/chat_scores_execucao.json")
-# Acrescente os protocolos profissionais e outros registros de método efetivamente usados.
-New-Item -ItemType Directory -Force Gerador/teste
-$finalFreeze = 'Gerador/teste/congelamento_integrado.json'
-python -B Gerador/preparar_experimento_v2.py congelar --tag metodo-congelado --gerador-comunicacional Gerador/gerar_comunicacional_estilo_v4.py --scores-calibracao "$calRes/chat_scores.json" --limiar-comunicacional "$calRes/limiar_comunicacional.json" --arquivos-metodo $metodo --confirmar-revisao-e-congelamento --saida $finalFreeze
-```
+## 6. Geração e processamento da TST
 
-## Teste independente
+A TST foi gerada separadamente após o congelamento integrado. O gerador comunicacional utiliza uma semente privada de atribuição A–D definida previamente. O plano pode ser produzido com `--planejar` antes das chamadas à API; a geração utiliza a mesma semente e o mesmo plano. O procedimento profissional utiliza esse plano e uma semente própria, conforme a [documentação profissional](LEIA-ME_profissional_v2.md). A validação comunicacional utiliza `Gerador/validar_base_comunicacional_definitiva.py` com `--base teste`.
 
-Somente após congelamento completo e registro/envio do hash. Semente privada de atribuição definida uma vez pelo responsável; não experimentar sementes. O plano pode ser registrado antes de iniciar API (`--planejar`), usando a mesma semente e saída na execução. Para o profissional, seguir o LEIA-ME V2 com o plano `$testPriv/plano_privado.json` e `$finalFreeze` como congelamento. O manifesto profissional exige semente própria distinta da atribuição A–D.
+O protocolo inicial previa revisão qualitativa antes do processamento oficial. Em 29/11/2026, após a geração e antes da análise, decidiu-se dispensá-la por restrição de prazo, mantendo a validação estrutural e os 40 perfis com 8.000 mensagens. A [decisão de dispensa](decisao_dispensa_revisao_TST.md) registra a alteração e sua limitação. O script complementar `Gerador/processar_tst_sem_revisao.py` reutiliza as funções congeladas sem exigir a declaração de revisão qualitativa.
 
-```powershell
-$testPriv = '../WorkSense_Privado/teste'
-$testVal = 'Gerador/teste/comunicacional/validado'
-$testRes = 'Gerador/teste/comunicacional/resultados'
-$seed = Read-Host 'Semente privada de atribuição previamente definida (inteiro)'
-python -B Gerador/gerar_comunicacional_definitivo.py --base teste --congelamento $finalFreeze --saida $testPriv --seed-atribuicao $seed --planejar
-python -B Gerador/gerar_comunicacional_definitivo.py --base teste --congelamento $finalFreeze --saida $testPriv --seed-atribuicao $seed
-python -B Gerador/validar_base_comunicacional_definitiva.py --base teste --congelamento $finalFreeze --origem $testPriv --saida $testVal
-```
+O processamento oficial utiliza o ambiente registrado e os modelos em modo offline. Os resultados comunicacionais estão em `Gerador/teste/comunicacional/resultados/`. O comando `predizer` de `Gerador/avaliar_sinalizacoes_v2.py` aplica a regra congelada e produz `pred_com.json`.
 
-Fixar revisão humana antes de processar. Analista recebe apenas arquivos permitidos; pode usar a pasta de análise, o congelamento e os arquivos públicos necessários à sua verificação. Não recebe o plano nem o manifesto. Use mesmo ambiente e cache dos modelos da calibração (modo offline de HF no processamento oficial).
+Os hashes das duas predições foram registrados antes da revelação dos rótulos, conforme [hashes_predicoes.txt](../Gerador/teste/hashes_predicoes.txt). A revelação e a avaliação integrada utilizam os comandos `revelar` e `avaliar`, com verificação dos hashes das predições. Os rótulos e o resultado da avaliação encontram-se em `Gerador/teste/rotulos_revelados.json` e `Gerador/teste/avaliacao_integrada.json`.
 
-```powershell
-python -B Gerador/preprocessar_comunicacional.py --base teste --mensagens "$testVal/para_analise/mensagens.json" --recibo "$testVal/para_analise/recibo_validacao.json" --congelamento $finalFreeze --confirmar-revisao-base --saida $testRes
-python -B Gerador/calcular_score_comunicacional.py --base teste --indicadores "$testRes/indicadores_chat.json" --execucao-pln "$testRes/execucao_pln.json" --congelamento $finalFreeze --saida "$testRes/chat_scores.json"
-python -B Gerador/avaliar_sinalizacoes_v2.py predizer --dimensao comunicacional --scores "$testRes/chat_scores.json" --congelamento $finalFreeze --saida "$testRes/pred_com.json"
-```
+## 7. Limites da reprodução
 
-Registrar hash de ambas as predições antes da revelação; usar comandos V2 profissional para `revelar` e `avaliar`, com os caminhos e hashes reais. Não usar arquivos privados em commits acessíveis ao analista antes de registrar predições. Se qualquer checagem falhar, preserve logs e resolva sem escolher perfis/alterar limiares.
+Os guias atuais reproduzem a análise das bases preservadas e não recriam a geração sintética. O repositório não contém todos os insumos privados originais, sementes e planos necessários para repetir integralmente a geração e a validação contra esses planos. Os controles de identidade dos modelos utilizam os metadados disponíveis; não equivalem à verificação de todos os pesos dos modelos. As revisões exatas dos modelos de polaridade e embeddings não foram registradas.
 
-## Limites desta entrega
-
-Testes automatizados passaram com fixtures fictícias; reprodução do score com indicadores reais do piloto confirmada. A equivalência integral dos indicadores depende da execução no seu ambiente: o ambiente de preparação não dispõe de `pt_core_news_sm`, `pysentimiento` e `sentence-transformers`. A verificação de identidade dos modelos registra revisões quando expostas e exige cache local, não hash de todos os pesos. O controle depende de declarações honestas e organização dos acessos. A revisão qualitativa V4 segue pendente. Nenhuma base oficial foi gerada. Não houve mudança nos scripts existentes.
+A ausência de revisão qualitativa específica da TST limita a confirmação de que as alterações comunicacionais planejadas foram efetivamente reproduzidas nas mensagens. Os rótulos representam as condições atribuídas na simulação. A reprodução com os rótulos já revelados não constitui nova avaliação cega, e os resultados não demonstram eficácia em ambientes profissionais reais.
