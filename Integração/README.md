@@ -1,6 +1,6 @@
 # Integração: fluxo operacional (n8n)
 
-Esta pasta contém o workflow do [n8n](https://n8n.io) que implementa a camada de **coleta de dados** do WorkSense: um bot do Telegram que conversa com um agente de IA local, gerencia tarefas no Trello e registra todas as interações no PostgreSQL.
+Esta pasta contém o workflow do [n8n](https://n8n.io) que implementa a camada de **coleta de dados** do WorkSense: um bot do Telegram que conversa com um agente de IA local, gerencia tarefas no Trello e registra interações e operações no PostgreSQL.
 
 O workflow não calcula scores nem emite sinalizações. Essas etapas pertencem aos módulos analíticos descritos no [README principal](../README.md).
 
@@ -25,7 +25,7 @@ O workflow não calcula scores nem emite sinalizações. Essas etapas pertencem 
 | Mover card | `mover Tela do carrinho para em andamento` | Move o card entre *A FAZER*, *EM ANDAMENTO* e *CONCLUÍDO* |
 | Conversa | qualquer outra mensagem | Responde pelo agente de IA (Ollama, `qwen2.5:3b`), com memória das últimas 6 mensagens |
 
-4. Mensagens, respostas e eventos de cards são gravados na tabela `bot_interactions`.
+4. As mensagens, respostas do agente conversacional e operações de criação e movimentação de cartões previstas no fluxo são registradas na tabela `bot_interactions`. As interações de vinculação de usuários e o conteúdo das respostas de listagem não são armazenados nessa tabela.
 
 ## Pré-requisitos
 
@@ -37,41 +37,24 @@ O workflow não calcula scores nem emite sinalizações. Essas etapas pertencem 
 
 ## Banco de dados
 
-As colunas abaixo foram deduzidas das queries do fluxo. A tabela `chat_memory` é criada automaticamente pelo nó de memória.
+A estrutura do banco de dados utilizada nos testes funcionais está disponível no arquivo [`schema.sql`](../Experimentos/integracao_operacional/configuracao/schema.sql), exportado do PostgreSQL.
 
-```sql
-CREATE TABLE telegram_users (
-  id               SERIAL PRIMARY KEY,
-  telegram_id      TEXT,
-  telegram_name    TEXT,
-  trello_name      TEXT NOT NULL,
-  trello_member_id TEXT NOT NULL
-);
+O esquema contempla as tabelas:
 
-CREATE TABLE bot_interactions (
-  id               SERIAL PRIMARY KEY,
-  created_at       TIMESTAMPTZ DEFAULT now(),
-  telegram_id      TEXT,
-  telegram_name    TEXT,
-  trello_name      TEXT,
-  trello_member_id TEXT,
-  direction        TEXT,
-  action           TEXT,
-  user_message     TEXT,
-  bot_response     TEXT,
-  trello_card_id   TEXT,
-  trello_card_name TEXT,
-  trello_list_to   TEXT,
-  raw_payload      JSONB
-);
-```
+| Tabela | Finalidade |
+| --- | --- |
+| `telegram_users` | Vinculação entre usuários do Telegram e membros do Trello. |
+| `bot_interactions` | Registro das interações e operações previstas no workflow. |
+| `chat_memory` | Armazenamento do histórico utilizado pelo agente conversacional. |
 
-Cada usuário precisa ser pré-cadastrado com `telegram_id` vazio. O vínculo é feito no primeiro contato com o bot:
+Cada usuário precisa ser pré-cadastrado com `telegram_id` vazio. O vínculo é realizado no primeiro contato com o bot:
 
 ```sql
 INSERT INTO telegram_users (trello_name, trello_member_id)
 VALUES ('nome.no.trello', 'ID_DO_MEMBRO_NO_TRELLO');
 ```
+
+As instruções completas de configuração do banco de dados estão disponíveis na [Etapa 09 — Integração operacional](../Reproducao/Etapa09/09_Integracao_Operacional.md).
 
 ## Instalação
 
