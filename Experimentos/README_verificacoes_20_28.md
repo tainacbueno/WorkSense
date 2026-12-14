@@ -1,8 +1,8 @@
-# Correções 20 e 28 — verificações complementares
+# Verificações complementares — cálculos e isolamento temporal (correções 20 e 28)
 
 ## Escopo e evidências
 
-Correção 28 (parecer final, seção VII.A): segunda implementação matemática, sem importar os módulos WorkSense. A especificação foi construída a partir das equações (1) e (2), Tabela I, descrição da seção VI.C do PDF anterior e parâmetros conferidos no código corrigido `score_funcoes_originais.py`. O artigo não contém todas as equações intermediárias. A reprodução local dos pilotos retornou 692 de 720 comparações comunicacionais exatas, com diferença máxima de 0,01 e nenhuma fora da tolerância, e 216 de 216 comparações profissionais exatas. Verifica componentes e subcomponentes que participam dos scores e não a extração de indicadores, cobertura, advertências ou diagnósticos sem peso. Usa Decimal, arredondamento half-even e tolerância de 0,01 ponto para componentes arredondados; todas as diferenças foram preservadas. Nenhum resultado original foi sobrescrito.
+A verificação matemática (correção 28) utiliza uma segunda implementação dos cálculos, sem importar os módulos do WorkSense. A especificação foi construída a partir das equações e da descrição metodológica da versão do artigo disponível durante a revisão, complementadas pelos parâmetros registrados em `Gerador/score_funcoes_originais.py`, pois nem todas as equações intermediárias estavam apresentadas no artigo. A reprodução local dos pilotos retornou 692 de 720 comparações comunicacionais exatas, com diferença máxima de 0,01 e nenhuma fora da tolerância, e 216 de 216 comparações profissionais exatas. Verifica componentes e subcomponentes que participam dos scores e não a extração de indicadores, cobertura, advertências ou indicadores complementares sem peso. Usa Decimal, arredondamento half-even e tolerância de 0,01 ponto para componentes arredondados; todas as diferenças foram preservadas. Nenhum resultado original foi sobrescrito.
 
 | Base | Unidades | Comparações | Exatas | Diferença máxima |
 |---|---:|---:|---:|---:|
@@ -27,24 +27,19 @@ Os 272 scores finais coincidem exatamente. As 59 diferenças são no sentimento,
 
 Teste de regressão com os módulos atuais: log integral versus ações truncadas até o fechamento local do baseline (30/05/2026), com listas do quadro mantidas constantes. Desenvolvimento: 659→363 ações; piloto profissional: 1440→725 ações. Indicadores, scores e eventos normalizados até o corte idênticos. Mais cinco variantes controladas com ações futuras e um teste de fronteira temporal (último segundo local); os oito testes de isolamento temporal profissional foram reproduzidos no ambiente local do projeto, sem divergências nos indicadores e scores do período de referência. O arquivo `reproducao_profissional.json` confirma a aprovação dos oito testes, com todos os registros individuais apresentando `passed: true`. O controle positivo confirma efeito dos eventos na janela estendida, evitando um teste que passaria mesmo ignorando todas as ações. No cenário controlado o score do baseline é 72,50 em todas as variantes. Não comprova ausência de qualquer vazamento em logs reais incompletos ou com configuração de listas alterada; nomes de membros/listas do export podem carregar metadados posteriores. A configuração fixa do quadro é pressuposto do experimento. A mesma quantidade de obrigações por janela implica densidade diferente; indicadores não são produtividade por dia.
 
-A verificação comunicacional adicional usa os modelos reais e compara o processamento da base V4 completa e truncada à referência. A execução inicial não foi realizada neste ambiente por indisponibilidade dos modelos. A autora executou localmente em 28/11/2026: 800 mensagens completas, 530 na referência, igualdade exata das quatro famílias de indicadores e nenhuma divergência nos 80 scores da referência (`reproducao_comunicacional.json`, `passed_exact: true`). É complementar, não exigida pela correção 20. Não testa acompanhamento contínuo: a referência linguística usa os outros dias da janela de referência, e MATTR usa o bloco retrospectivo.
+A verificação comunicacional adicional usa os modelos reais e compara o processamento da base V4 completa e truncada à referência. A execução foi realizada no ambiente analítico do projeto em 28/11/2026, após a preparação dos modelos de PLN: 800 mensagens completas, 530 na referência, igualdade exata das quatro famílias de indicadores e nenhuma divergência nos 80 scores da referência (`reproducao_comunicacional.json`, `passed_exact: true`). Trata-se de uma verificação complementar à correção 20. Não testa acompanhamento contínuo: a referência linguística usa os outros dias da janela de referência, e MATTR usa o bloco retrospectivo.
 
-## Reprodução no WorkSense (PowerShell, raiz do repositório)
+## Reprodução das verificações
 
-Os resultados incluídos foram calculados neste ambiente com os arquivos fornecidos; não são dados oficiais. Os comandos abaixo reproduzem em novos arquivos, não sobrescrevem os resultados enviados. Se os arquivos de desenvolvimento estiverem em outro local, ajuste os argumentos, não o código. Confira hashes e conteúdo dos arquivos de entrada com os relatórios.
+Os resultados foram obtidos com as bases DEV e piloto preservadas, não com as bases oficiais CAL e TST. A reprodução atual está documentada na [Etapa 04 — Verificações técnicas](../Reproducao/Etapa04/04_Verificacoes_Tecnicas.md), que reúne as comparações matemáticas, o isolamento temporal profissional e comunicacional e a equivalência do pipeline V4.
 
-```powershell
-$vc = 'Experimentos/verificacao_calculos'
-$it = 'Experimentos/isolamento_temporal'
-python -B "$vc/verificar_calculos.py" --tipo chat --indicadores 'Gerador/piloto/analise_piloto_estilo_v4/Logs/indicadores_chat.json' --referencia 'Gerador/referencia_pipeline_v4/chat_scores.json' --saida "$vc/reproducao_v4.json"
-python -B "$vc/verificar_calculos.py" --tipo profissional --indicadores 'Gerador/piloto/profissional_v1/validado/indicadores_profissional_periodos.json' --referencia 'Gerador/piloto/profissional_v1/validado/professional_period_scores.json' --saida "$vc/reproducao_profissional_v1.json"
-python -B "$it/testar_isolamento_profissional.py" --logs 'Logs/trello_log_simulado_4perfis.json' 'Gerador/piloto/profissional_v1/para_analise/trello_log.json' --saida "$it/reproducao_profissional.json"
-```
+Os arquivos corrigidos da DEV utilizados nas comparações são `Logs/indicadores_chat.json`, `Logs/chat_scores.json`, `Logs/indicadores_profissional_periodos.json` e `Logs/professional_period_scores.json`. Os resultados e hashes registrados anteriormente permanecem nas pastas `verificacao_calculos/` e `isolamento_temporal/`.
 
-Para as duas verificações de desenvolvimento, use os indicadores corrigidos e scores correspondentes (não a versão anterior à correção 10). No ambiente original deste teste, os pares foram `indicadores_chat(5).json` e `chat_scores(2).json`, `indicadores_profissional_periodos.json` e `professional_period_scores.json`; a localização no repo pode ser diferente. Se quiser reproduzir a checagem adicional comunicacional no ambiente com os modelos de PLN instalados:
+Com o ambiente virtual ativo, na raiz do repositório, os procedimentos podem ser reexecutados em diretórios novos e externos:
 
 ```powershell
-python -B "$it/testar_isolamento_comunicacional.py" --mensagens 'Gerador/piloto/estilo_cerebras_v4/validado/para_analise/mensagens.json' --saida "$it/reproducao_comunicacional.json"
+python -B Reproducao/Etapa04/reproduzir_verificacoes.py --saida "../WorkSense-Resultados/Etapa04/rapidas"
+python -B Reproducao/Etapa04/reproduzir_verificacoes.py --modo isolamento --saida "../WorkSense-Resultados/Etapa04/isolamento"
 ```
 
-Caso haja divergência nessa checagem, examinar os resultados; não regenerar mensagens nem ajustar parâmetros. Repetir a verificação matemática sobre os dados oficiais quando disponíveis, antes de interpretar resultados. Não usar casos ou resultados deste pacote para escolher limiares.
+O segundo comando requer os modelos de PLN preparados conforme a Etapa 01. Os relatórios de eventuais divergências devem ser preservados e investigados, sem regenerar mensagens ou ajustar parâmetros e tolerâncias para obter concordância. As verificações técnicas não constituem avaliação independente da capacidade de sinalização e seus resultados não foram utilizados para selecionar limiares.
