@@ -7,6 +7,7 @@ Este índice reúne os protocolos e os registros de decisão que descrevem a evo
 | Documento | Conteúdo |
 | --- | --- |
 | [Histórico da DEV](historico_base_desenvolvimento.md) | Geração, distribuição, refinamento e limitações da base de desenvolvimento. |
+| [Prompts e regras de geração](prompts_e_regras_de_geracao.md) | Template comunicacional V4, instruções de estabilidade e alteração, aplicação por grupo e regras profissionais. |
 | [Protocolo comunicacional](protocolo_pipeline_comunicacional.md) | Geração, revisão, calibração e teste comunicacional; registro metodológico congelado. |
 | [Protocolo profissional V2](protocolo_profissional_v2.md) | Geração profissional, condições de intervenção e limiar de sete pontos, definido pelos autores sem aprovação específica do orientador. |
 | [Pipeline comunicacional](LEIA-ME_pipeline_comunicacional.md) | Organização do pipeline e procedimentos efetivamente realizados. |

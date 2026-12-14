@@ -68,6 +68,8 @@ As condições experimentais da DEV e da TST foram definidas conforme duas dimen
 
 A DEV possui um perfil por condição; a TST possui dez. A condição estável representa a ausência de intervenção planejada na dimensão correspondente, admitindo oscilações naturais nos dados simulados. Na TST, as alterações operacionais de C e D foram divididas em intensidades leve e acentuada, com cinco perfis de cada intensidade por condição.
 
+Os [prompts e regras de geração](docs/prompts_e_regras_de_geracao.md) documentam o template comunicacional, as instruções de estabilidade e alteração utilizadas na CAL e na TST, e as regras programadas da dimensão profissional. Para a DEV, são apresentadas as orientações qualitativas preservadas e as limitações do registro original.
+
 ### Organização temporal
 
 As três bases utilizam os mesmos períodos, no fuso `America/Sao_Paulo`:

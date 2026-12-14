@@ -15,6 +15,8 @@ A TST avalia as sinalizações do método congelado sobre uma base sintética di
 
 Nos grupos C e D, cinco perfis de cada grupo possuem alteração profissional leve e cinco, acentuada. Os rótulos representam condições planejadas de simulação; não constituem diagnóstico ou observação de alteração em colaboradores reais.
 
+Na dimensão comunicacional, todos os grupos recebem a instrução de estabilidade na referência. Na reanálise, B e D recebem a instrução de alteração, enquanto A e C mantêm a de estabilidade. Na dimensão profissional, as intervenções de prazo de C e D são definidas por regras programadas. Os textos literais, sua aplicação por grupo e as regras de intensidade estão em [Prompts e regras de geração](../../docs/prompts_e_regras_de_geracao.md).
+
 ## Entradas e registros preservados
 
 - [Mensagens TST e recibo de validação](../../Gerador/teste/comunicacional/validado/para_analise/).

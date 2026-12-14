@@ -2,6 +2,8 @@
 
 A calibração comunicacional utiliza a base CAL, composta por 40 perfis sintéticos sem intervenção comunicacional planejada. Cada perfil contém 200 mensagens, distribuídas em 20 dias úteis de referência e 10 de comparação. A finalidade é determinar o limiar de sinalização comunicacional a partir das variações observadas nessa base, antes do teste independente.
 
+Os 40 perfis da CAL utilizam a instrução `STABILITY` em todos os seis blocos de geração. Essa instrução preserva os hábitos individuais de escrita, admitindo reações pontuais e adaptações à demanda. O trecho literal e o template completo estão em [Prompts e regras de geração](../../docs/prompts_e_regras_de_geracao.md#31-instrução-de-estabilidade-comunicacional).
+
 ## Sequência experimental preservada
 
 1. Após a revisão do piloto V4 e a conferência de equivalência do pipeline, foram registrados o método comunicacional, o protocolo e o ambiente de PLN na tag `gerador-calibracao-congelado`.

@@ -68,6 +68,14 @@ A DEV e a TST utilizam quatro condições definidas pelas duas dimensões:
 
 Na DEV, existe um perfil por condição. Na TST, existem dez perfis por condição, com alteração profissional planejada de prazo em dois níveis (leve e acentuada) nos grupos C e D. A condição estável admite variações naturais simuladas. Os rótulos representam as condições atribuídas durante a geração; não são diagnósticos nem medidas observadas de desempenho ou estado emocional.
 
+**Prompts e regras que diferenciam os grupos**
+
+Na geração comunicacional da CAL e da TST, todos os perfis utilizam um template comum. Durante a referência, a instrução `STABILITY` orienta a preservação dos hábitos comunicacionais, admitindo variações pontuais. Na reanálise da TST, A e C mantêm essa instrução; B e D recebem `INTERVENTIONS['alterada']`, que orienta mudanças na forma de interagir com o assistente, incluindo menor paciência com interações que não ajudam ou se prolongam. A CAL utiliza `STABILITY` nos dois períodos.
+
+Na geração profissional da TST, A e B mantêm a política de variações naturais. C e D recebem uma intervenção de prazo na reanálise: um atraso adicional na condição leve ou dois atrasos adicionais na acentuada, com possibilidade de um cartão permanecer aberto nesta última. Essas condições são implementadas por regras programadas, sem prompts de IA.
+
+O documento [Prompts e regras de geração das bases experimentais](../../docs/prompts_e_regras_de_geracao.md) apresenta os trechos literais do gerador comunicacional, o template completo, sua aplicação por grupo e as regras profissionais. Para a DEV, apresenta somente as orientações qualitativas documentadas, pois os prompts originais completos não foram preservados.
+
 A DEV foi refinada durante o desenvolvimento, e sua avaliação tem caráter exploratório. O piloto V4 e o piloto V1 apoiaram o refinamento do procedimento antes da geração oficial. CAL contém apenas perfis planejados como comunicacionalmente estáveis. A TST foi gerada separadamente após o congelamento integrado. Os hashes das predições originais foram registrados antes da revelação dos rótulos, atualmente disponíveis em `Gerador/teste/rotulos_revelados.json`.
 
 Os procedimentos e decisões estão registrados em:
