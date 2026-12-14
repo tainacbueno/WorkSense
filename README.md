@@ -219,7 +219,7 @@ Ainda são necessárias avaliações em condições mais variadas e com dados re
 
 O [guia geral de reprodução (Etapa 00)](Reproducao/Etapa00/00_Guia_Geral.md) reúne os procedimentos, requisitos e links para todas as etapas. A reprodução utiliza os dados já preservados no repositório; não é necessário gerar novas mensagens ou cartões para repetir as análises.
 
-🎥 **[Vídeo do guia geral (Etapa 00)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/00_Guia_Geral.mp4)** · **[Todos os vídeos de reprodução experimental](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)**
+🎥 **[Vídeos de reprodução experimental](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)**
 
 Para começar, siga a [configuração do ambiente (Etapa 01)](Reproducao/Etapa01/01_Configuracao.md). Depois, escolha a reprodução por etapas no guia geral ou a [reprodução centralizada (Etapa 10)](Reproducao/Etapa10/10_Rastreabilidade.md). Os testes da [integração operacional (Etapa 09)](Reproducao/Etapa09/09_Integracao_Operacional.md) podem ser consultados separadamente.
 
