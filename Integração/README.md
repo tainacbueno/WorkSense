@@ -4,10 +4,12 @@ Esta pasta contém o workflow do [n8n](https://n8n.io) que implementa a camada d
 
 O workflow não calcula scores nem emite sinalizações. Essas etapas pertencem aos módulos analíticos descritos no [README principal](../README.md).
 
+> [!NOTE]
+> Para reproduzir os testes funcionais documentados no TCC, consulte a [Etapa 09 — Integração operacional](../Reproducao/Etapa09/09_Integracao_Operacional.md), que utiliza a configuração experimental preservada e o esquema do banco de dados efetivamente utilizado nos testes.
+
 ## Fluxo no n8n
 
 <img width="1455" height="699" alt="image" src="https://github.com/user-attachments/assets/e1a2b0a9-fa67-4260-a77e-1f460ff6e4bc" />
-
 
 ## Como funciona
 
