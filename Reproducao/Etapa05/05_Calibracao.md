@@ -1,5 +1,12 @@
 # Etapa 05 — Calibração e congelamento metodológico
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Mesmo quando a comunicação de uma pessoa permanece relativamente estável, é natural que ocorram pequenas variações ao longo do tempo. Nesta etapa, são analisados 40 perfis simulados sem alterações comunicacionais planejadas para definir quanto a pontuação precisa cair para gerar uma sinalização. A reprodução permite conferir o limite obtido, de 4,9915 pontos, e verificar que o método e as regras foram fixados antes da avaliação independente.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/05_Calibracao.mp4)**
+
 A calibração comunicacional utiliza a base CAL, composta por 40 perfis sintéticos sem intervenção comunicacional planejada. Cada perfil contém 200 mensagens, distribuídas em 20 dias úteis de referência e 10 de comparação. A finalidade é determinar o limiar de sinalização comunicacional a partir das variações observadas nessa base, antes do teste independente.
 
 Os 40 perfis da CAL utilizam a instrução `STABILITY` em todos os seis blocos de geração. Essa instrução preserva os hábitos individuais de escrita, admitindo reações pontuais e adaptações à demanda. O trecho literal e o template completo estão em [Prompts e regras de geração](../../docs/prompts_e_regras_de_geracao.md#31-instrução-de-estabilidade-comunicacional).

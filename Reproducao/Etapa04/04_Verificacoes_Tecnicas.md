@@ -1,5 +1,12 @@
 # Etapa 04 — Verificações técnicas
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Esta etapa verifica se os programas realizam os cálculos conforme o método definido. Os cálculos são conferidos por uma segunda implementação. Também se verifica se os registros de um período posterior alteram indevidamente os resultados do período de referência e se diferentes formas de executar a análise das mensagens produzem resultados equivalentes. Essas verificações avaliam a consistência técnica do método.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/04_Verificacoes_Tecnicas.mp4)**
+
 [Configuração do ambiente](../Etapa01/01_Configuracao.md) · [Bases experimentais](../Etapa02/02_Bases_Experimentais.md) · [Desenvolvimento e avaliação exploratória](../Etapa03/03_Desenvolvimento.md)
 
 ## Finalidade

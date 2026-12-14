@@ -1,5 +1,12 @@
 # 01. Configuração do ambiente analítico
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Antes de reproduzir os experimentos, é necessário preparar o computador para executar os programas utilizados pelo WorkSense. Esta etapa orienta a obtenção dos arquivos do projeto, a instalação das bibliotecas e dos modelos de análise de texto e a verificação de que o ambiente e as versões instaladas correspondem aos registrados no trabalho. Não é necessário configurar o bot do Telegram ou o Trello para reproduzir as análises.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/01_Configuracao.mp4)**
+
 Este guia descreve a instalação das dependências, a preparação dos modelos de Processamento de Linguagem Natural (PLN) e a verificação do ambiente utilizado nos experimentos do WorkSense.
 
 A configuração destina-se à execução dos módulos analíticos sobre as bases experimentais armazenadas no repositório. A integração operacional com Telegram, n8n, PostgreSQL, Trello e Ollama possui configuração própria e não é necessária para reproduzir as análises a partir dos arquivos disponíveis.

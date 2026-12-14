@@ -1,5 +1,12 @@
 # Etapa 08 — Análise de sensibilidade
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Os cálculos do WorkSense utilizam pesos e outros parâmetros que influenciam os scores. Nesta etapa, são examinadas 49 configurações na base de teste independente, modificando um parâmetro por vez e mantendo as regras de sinalização. O objetivo é entender quanto essas escolhas influenciam os resultados e se as decisões de sinalização mudam quando os parâmetros são alterados.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/08_Analise_Sensibilidade.mp4)**
+
 ## Finalidade
 
 A análise de sensibilidade investiga quanto os scores e as sinalizações variam quando parâmetros selecionados do método são modificados. Na DEV, as variações foram examinadas durante o desenvolvimento; na TST, a mesma grade unifatorial foi aplicada após a revelação dos rótulos, com os limiares principais fixos. Nenhuma configuração alternativa foi selecionada para substituir o método congelado.

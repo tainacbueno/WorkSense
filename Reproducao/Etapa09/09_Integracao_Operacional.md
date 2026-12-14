@@ -1,5 +1,12 @@
 # Etapa 09 — Integração operacional
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Esta etapa apresenta a parte do WorkSense que recebe mensagens pelo Telegram, responde aos usuários, registra as interações e permite consultar, criar e movimentar tarefas no Trello. É possível conferir os registros dos testes já realizados ou configurar uma nova instância para repetir os testes funcionais. Essa integração funciona separadamente dos programas que calculam os scores e as sinalizações.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/09_Integracao_Operacional.mp4)**
+
 A integração operacional do WorkSense recebe mensagens pelo Telegram, associa usuários a membros do Trello, encaminha comandos de tarefas por regras do workflow e responde a outras mensagens por meio de um modelo executado pelo Ollama. O PostgreSQL armazena vínculos, memória de conversa e registros das operações previstas no fluxo. Os módulos analíticos são executados separadamente; este workflow não calcula scores nem emite sinalizações.
 
 Esta etapa possui dois procedimentos distintos: a conferência das evidências dos testes de 28/11/2026 e a configuração de uma instância para novos testes funcionais. A primeira pode ser executada sem credenciais ou acesso à rede. A segunda depende dos serviços externos e de um ambiente próprio.

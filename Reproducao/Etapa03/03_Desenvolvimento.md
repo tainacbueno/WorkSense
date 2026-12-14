@@ -1,5 +1,12 @@
 # Etapa 03 — Desenvolvimento e avaliação exploratória (DEV)
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Nesta etapa, é reproduzida a análise dos quatro perfis simulados utilizados durante o desenvolvimento do WorkSense. Os perfis representam diferentes combinações de estabilidade e alteração na comunicação e na execução de tarefas. São examinadas as pontuações (scores), suas variações e as primeiras sinalizações, além dos gráficos e análises que ajudaram a desenvolver o método. Como essa base participou dos ajustes, os resultados têm caráter exploratório.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/03_Desenvolvimento.mp4)**
+
 A base DEV foi utilizada durante o desenvolvimento do WorkSense para examinar o comportamento dos indicadores, dos scores e das sinalizações em quatro condições simuladas. A reprodução utiliza a versão consolidada da base, preservada em `Logs/`.
 
 O refinamento de parte dos dados e a exploração de parâmetros ocorreram após a inspeção de resultados preliminares. Assim, as análises desta etapa são exploratórias; a correspondência entre os scores e as condições planejadas não constitui uma avaliação independente. O histórico da geração, das alterações e das limitações do registro está em [histórico da base de desenvolvimento](../../docs/historico_base_desenvolvimento.md).

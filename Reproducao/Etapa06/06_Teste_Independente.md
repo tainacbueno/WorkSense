@@ -1,5 +1,12 @@
 # 06 — Avaliação independente da TST
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Depois de definir o método e as regras de sinalização, o WorkSense é avaliado em uma nova base com 40 perfis simulados, que não participaram do desenvolvimento ou da calibração. As sinalizações geradas são comparadas com as condições planejadas para cada perfil, permitindo identificar quantas alterações foram sinalizadas corretamente, quantas deixaram de ser sinalizadas e quantas sinalizações ocorreram em perfis planejados como estáveis. Os parâmetros permanecem inalterados durante essa avaliação.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/06_Teste_Independente.mp4)**
+
 [Etapa anterior: calibração e congelamento](../Etapa05/05_Calibracao.md)
 
 ## Finalidade

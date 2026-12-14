@@ -230,6 +230,8 @@ As variações demonstram a dependência das sinalizações em relação aos par
 
 O [guia geral de reprodução (Etapa 00)](Reproducao/Etapa00/00_Guia_Geral.md) organiza a execução dos experimentos a partir das bases preservadas e reúne os links para cada etapa.
 
+🎥 **[Vídeos de reprodução experimental](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)**
+
 1. Configure o ambiente conforme a [Etapa 01](Reproducao/Etapa01/01_Configuracao.md), incluindo as dependências complementares. Para nova inferência de PLN, prepare também os modelos e confira a compatibilidade com o ambiente experimental.
 2. Escolha entre a reprodução por etapas, descrita no guia geral, e a [execução centralizada (Etapa 10)](Reproducao/Etapa10/10_Rastreabilidade.md).
 

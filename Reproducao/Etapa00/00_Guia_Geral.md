@@ -1,22 +1,30 @@
 # Guia geral de reprodução experimental — WorkSense
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Este guia apresenta o caminho para reproduzir os experimentos do WorkSense, desde a preparação do ambiente até a conferência dos resultados. É possível seguir cada etapa separadamente ou executar os procedimentos analíticos em sequência. A reprodução pode aproveitar os resultados intermediários já armazenados ou processar novamente as mensagens desde o início.
+
+🎥 **[Todos os vídeos demonstrativos](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)**
+
 Este guia organiza a reprodução dos experimentos analíticos do WorkSense a partir das bases e dos registros preservados no repositório. Os procedimentos permitem conferir a integridade dos dados, recalcular os indicadores e scores, reproduzir as avaliações e comparar as novas saídas com os resultados históricos.
 
 Para conhecer o projeto, o delineamento experimental, os indicadores e os resultados obtidos, consulte o [README principal](../../README.md). Os [protocolos experimentais](../../docs/indice_protocolos.md) documentam os procedimentos originais de geração, validação e processamento.
 
 ## 1. Percurso de reprodução
 
-| Etapa | Guia | Finalidade |
-|---|---|---|
-| 01 | [Configuração do ambiente](../Etapa01/01_Configuracao.md) | Obter o repositório, instalar as dependências e verificar os congelamentos, o ambiente e os modelos de PLN. |
-| 02 | [Bases experimentais](../Etapa02/02_Bases_Experimentais.md) | Identificar as bases DEV, piloto, CAL e TST e conferir as entradas preservadas. |
-| 03 | [Desenvolvimento e avaliação exploratória](../Etapa03/03_Desenvolvimento.md) | Reproduzir os cálculos, o controle interno comunicacional, as análises exploratórias e os gráficos da DEV. |
-| 04 | [Verificações técnicas](../Etapa04/04_Verificacoes_Tecnicas.md) | Conferir a implementação matemática, a equivalência do pipeline V4 e o isolamento temporal. |
-| 05 | [Calibração e congelamento](../Etapa05/05_Calibracao.md) | Recalcular os scores da CAL e o limiar comunicacional; verificar os congelamentos. |
-| 06 | [Teste independente](../Etapa06/06_Teste_Independente.md) | Reproduzir o processamento, as predições e as métricas da TST. |
-| 07 | [Indicadores isolados](../Etapa07/07_Indicadores_Isolados.md) | Reproduzir a comparação complementar entre os scores e as alternativas. |
-| 08 | [Análise de sensibilidade](../Etapa08/08_Analise_Sensibilidade.md) | Reproduzir a variação unifatorial dos parâmetros na TST. |
-| 10 | [Reprodução centralizada e rastreabilidade](../Etapa10/10_Rastreabilidade.md) | Executar os procedimentos analíticos em sequência e registrar suas entradas e saídas. |
+| Etapa | Guia | Finalidade | Vídeo demonstrativo |
+|---|---|---|---|
+| 01 | [Configuração do ambiente](../Etapa01/01_Configuracao.md) | Obter o repositório, instalar as dependências e verificar os congelamentos, o ambiente e os modelos de PLN. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/01_Configuracao.mp4) |
+| 02 | [Bases experimentais](../Etapa02/02_Bases_Experimentais.md) | Identificar as bases DEV, piloto, CAL e TST e conferir as entradas preservadas. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/02_Bases_Experimentais.mp4) |
+| 03 | [Desenvolvimento e avaliação exploratória](../Etapa03/03_Desenvolvimento.md) | Reproduzir os cálculos, o controle interno comunicacional, as análises exploratórias e os gráficos da DEV. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/03_Desenvolvimento.mp4) |
+| 04 | [Verificações técnicas](../Etapa04/04_Verificacoes_Tecnicas.md) | Conferir a implementação matemática, a equivalência do pipeline V4 e o isolamento temporal. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/04_Verificacoes_Tecnicas.mp4) |
+| 05 | [Calibração e congelamento](../Etapa05/05_Calibracao.md) | Recalcular os scores da CAL e o limiar comunicacional; verificar os congelamentos. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/05_Calibracao.mp4) |
+| 06 | [Teste independente](../Etapa06/06_Teste_Independente.md) | Reproduzir o processamento, as predições e as métricas da TST. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/06_Teste_Independente.mp4) |
+| 07 | [Indicadores isolados](../Etapa07/07_Indicadores_Isolados.md) | Reproduzir a comparação complementar entre os scores e as alternativas. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/07_Indicadores_Isolados.mp4) |
+| 08 | [Análise de sensibilidade](../Etapa08/08_Analise_Sensibilidade.md) | Reproduzir a variação unifatorial dos parâmetros na TST. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/08_Analise_Sensibilidade.mp4) |
+| 09 | [Integração operacional](../Etapa09/09_Integracao_Operacional.md) | Conferir as evidências dos testes funcionais ou configurar uma instância para novos testes. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/09_Integracao_Operacional.mp4) |
+| 10 | [Reprodução centralizada e rastreabilidade](../Etapa10/10_Rastreabilidade.md) | Executar os procedimentos analíticos em sequência e registrar suas entradas e saídas. | [MP4](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/10_Rastreabilidade.mp4) |
 
 A Etapa 10 é uma alternativa à execução manual das etapas analíticas. Não é necessário executar todos os scripts individuais antes de utilizar o centralizador. A integração operacional é tratada separadamente e não é requisito para os experimentos analíticos; os [registros operacionais originais](../../Experimentos/integracao_operacional/resultados_testes.md) permanecem disponíveis para consulta.
 

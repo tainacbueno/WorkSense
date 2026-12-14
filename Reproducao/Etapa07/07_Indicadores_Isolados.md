@@ -1,5 +1,12 @@
 # Etapa 07 — Comparação com indicadores isolados
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Os scores do WorkSense combinam diferentes características das mensagens e dos registros de tarefas. Nesta etapa, seus resultados são comparados aos de alternativas mais simples, como considerar apenas o sentimento das mensagens ou a pontualidade das entregas. A comparação ajuda a entender se a combinação dos indicadores trouxe vantagens nas condições simuladas, sem substituir o método já avaliado.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/07_Indicadores_Isolados.mp4)**
+
 ## Finalidade
 
 A comparação complementar examina o comportamento dos scores compostos e de alternativas mais simples na base TST. Foi executada após a revelação dos rótulos, mantendo as predições principais e os parâmetros congelados. Seus resultados têm caráter exploratório e não substituem a avaliação independente do método original.

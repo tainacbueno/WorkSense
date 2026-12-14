@@ -1,5 +1,12 @@
 # 02 — Bases experimentais
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Os experimentos do WorkSense utilizam mensagens e registros de tarefas simulados. Esta etapa apresenta os conjuntos de dados utilizados no desenvolvimento, nos testes piloto, na calibração e na avaliação independente, explicando a finalidade de cada um. Também permite conferir se os arquivos preservados contêm os registros esperados e permanecem íntegros.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/02_Bases_Experimentais.mp4)**
+
 [← Configuração do ambiente](../Etapa01/01_Configuracao.md)
 
 ## Finalidade

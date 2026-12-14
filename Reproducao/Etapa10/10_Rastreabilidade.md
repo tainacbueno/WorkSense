@@ -1,5 +1,12 @@
 # Reprodução centralizada e rastreabilidade
 
+> [!NOTE]
+> **Resumo da etapa**
+>
+> Esta etapa reúne os procedimentos analíticos das etapas 01 a 08 em uma única execução, evitando a necessidade de executar cada script manualmente. É possível escolher entre aproveitar os indicadores comunicacionais já armazenados ou processar novamente as mensagens com os modelos de análise de texto. Ao final, são registrados os arquivos utilizados, os resultados produzidos e as conferências realizadas, facilitando o acompanhamento de toda a reprodução.
+
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/10_Rastreabilidade.mp4)**
+
 O script `reproduzir_resultados.py` reúne os procedimentos analíticos das etapas 01 a 08 em uma única execução. Cada procedimento utiliza o script auxiliar de sua etapa, com os mesmos dados, critérios de comparação e arquivos de referência. A integração operacional não faz parte desta execução.
 
 ## Pré-requisitos
