@@ -1,13 +1,13 @@
 # 02 — Bases experimentais
 
+[← Etapa 01](../Etapa01/01_Configuracao.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 03 →](../Etapa03/03_Desenvolvimento.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
 > Os experimentos do WorkSense utilizam mensagens e registros de tarefas simulados. Esta etapa apresenta os conjuntos de dados utilizados no desenvolvimento, nos testes piloto, na calibração e na avaliação independente, explicando a finalidade de cada um. Também permite conferir se os arquivos preservados contêm os registros esperados e permanecem íntegros.
 
 🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/02_Bases_Experimentais.mp4)**
-
-[← Configuração do ambiente](../Etapa01/01_Configuracao.md)
 
 ## Finalidade
 
@@ -130,6 +130,6 @@ Conferência das bases preservadas concluída. Nenhum arquivo alterado; rótulos
 
 Em caso de divergência, a execução é interrompida com uma mensagem de erro. Conferir a versão do repositório, os caminhos dos arquivos e a configuração do Git indicada na etapa 01. Não modificar os dados ou os registros de hash para contornar uma divergência.
 
-## Próxima etapa
+---
 
-Reprodução das análises exploratórias da base DEV, a partir das entradas e dos indicadores preservados.
+[← Etapa 01](../Etapa01/01_Configuracao.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 03 →](../Etapa03/03_Desenvolvimento.md)

@@ -1,5 +1,7 @@
 # Etapa 08 — Análise de sensibilidade
 
+[← Etapa 07](../Etapa07/07_Indicadores_Isolados.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 09 →](../Etapa09/09_Integracao_Operacional.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
@@ -91,3 +93,9 @@ Os resultados históricos estão em [`Gerador/teste/sensibilidade`](../../Gerado
 ## Limites da análise
 
 A variação observada nas métricas evidencia dependência dos parâmetros nas condições avaliadas. A grade é unifatorial e finita; não examina interações entre parâmetros, todos os valores possíveis ou outras populações. A análise mantém as janelas temporais e os limiares de sinalização fixos, portanto não avalia sensibilidade a essas escolhas. Os resultados são exploratórios, obtidos após a revelação da TST, e não justificam substituir retrospectivamente os parâmetros congelados. Qualquer configuração selecionada a partir desses resultados exigiria avaliação em uma nova base independente. As métricas referem-se às alterações planejadas nos dados sintéticos, sem validação em colaboradores reais.
+
+A [Etapa 09 — Integração operacional](../Etapa09/09_Integracao_Operacional.md) é independente da reprodução analítica. Para consultar a execução centralizada, siga diretamente para a [Etapa 10](../Etapa10/10_Rastreabilidade.md).
+
+---
+
+[← Etapa 07](../Etapa07/07_Indicadores_Isolados.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 09 →](../Etapa09/09_Integracao_Operacional.md)

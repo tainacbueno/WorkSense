@@ -1,5 +1,7 @@
 # Reprodução centralizada e rastreabilidade
 
+[← Etapa 09](../Etapa09/09_Integracao_Operacional.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [README principal →](../../README.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
@@ -68,3 +70,7 @@ A igualdade de conteúdo e a igualdade de SHA-256 dos resultados reproduzidos s�
 O script interrompe a sequência quando um procedimento retorna código diferente de zero. Os registros anteriores e as saídas parciais são preservados. Consulte `resumo_execucao.json` e o log do procedimento correspondente antes de repetir a execução. Use uma nova pasta de saída para não sobrescrever a anterior. Também é possível executar isoladamente o procedimento indicado no guia da etapa.
 
 O estado `ok` no resumo indica que os procedimentos solicitados terminaram com código zero e que não foram detectadas alterações nas entradas inventariadas. A interpretação científica continua condicionada aos limites dos experimentos e ao modo executado. Um resultado no modo rápido não demonstra a igualdade de uma nova inferência de PLN.
+
+---
+
+[← Etapa 09](../Etapa09/09_Integracao_Operacional.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [README principal →](../../README.md)

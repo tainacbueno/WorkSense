@@ -1,5 +1,7 @@
 # Etapa 07 — Comparação com indicadores isolados
 
+[← Etapa 06](../Etapa06/06_Teste_Independente.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 08 →](../Etapa08/08_Analise_Sensibilidade.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
@@ -69,3 +71,7 @@ A igualdade das métricas entre o score comunicacional original e a alternativa 
 Os arquivos históricos estão em [`Gerador/teste/comparacao_indicadores`](../../Gerador/teste/comparacao_indicadores). Diferenças de finais de linha podem produzir hashes distintos sem alterar o conteúdo. A verificação de igualdade do JSON considera os dados desserializados; a do CSV considera as linhas e campos interpretados. Os arquivos originais e seus hashes não são modificados. Divergências de conteúdo são reportadas como erro.
 
 A reprodução utiliza a mesma TST já revelada e não constitui nova avaliação independente. Os indicadores de desempenho referem-se às alterações planejadas nos dados sintéticos, sem validação em colaboradores reais.
+
+---
+
+[← Etapa 06](../Etapa06/06_Teste_Independente.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 08 →](../Etapa08/08_Analise_Sensibilidade.md)

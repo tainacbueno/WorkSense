@@ -1,13 +1,13 @@
 # Etapa 04 — Verificações técnicas
 
+[← Etapa 03](../Etapa03/03_Desenvolvimento.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 05 →](../Etapa05/05_Calibracao.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
 > Esta etapa verifica se os programas realizam os cálculos conforme o método definido. Os cálculos são conferidos por uma segunda implementação. Também se verifica se os registros de um período posterior alteram indevidamente os resultados do período de referência e se diferentes formas de executar a análise das mensagens produzem resultados equivalentes. Essas verificações avaliam a consistência técnica do método.
 
 🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/04_Verificacoes_Tecnicas.mp4)**
-
-[Configuração do ambiente](../Etapa01/01_Configuracao.md) · [Bases experimentais](../Etapa02/02_Bases_Experimentais.md) · [Desenvolvimento e avaliação exploratória](../Etapa03/03_Desenvolvimento.md)
 
 ## Finalidade
 
@@ -106,3 +106,7 @@ Os testes verificam propriedades distintas: consistência dos cálculos, preserv
 Em caso de falha, conservar os relatórios e os logs. Conferir os arquivos de entrada, as dependências e o registro de ambiente. Não ajustar pesos, limiares, mensagens ou tolerâncias para obter concordância. Caso a inferência não possa ser executada, as evidências arquivadas permanecem disponíveis, mas a comparação a partir delas não substitui um novo processamento.
 
 A descrição técnica complementar e os resultados originais estão disponíveis em [registro das verificações](../../Experimentos/README_verificacoes_20_28.md). Ao terminar, utilizar `git status --short` para confirmar que nenhum resultado novo foi incluído no repositório.
+
+---
+
+[← Etapa 03](../Etapa03/03_Desenvolvimento.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 05 →](../Etapa05/05_Calibracao.md)

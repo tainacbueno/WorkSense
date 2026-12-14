@@ -1,5 +1,7 @@
 # 01. Configuração do ambiente analítico
 
+[← Etapa 00 — Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 02 →](../Etapa02/02_Bases_Experimentais.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
@@ -140,3 +142,7 @@ Ao iniciar uma nova sessão do PowerShell, basta acessar a raiz do repositório 
 ```
 
 O ambiente virtual, as dependências instaladas e o cache dos modelos não integram os resultados experimentais versionados.
+
+---
+
+[← Etapa 00 — Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 02 →](../Etapa02/02_Bases_Experimentais.md)

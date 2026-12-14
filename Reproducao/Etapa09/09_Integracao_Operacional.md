@@ -1,5 +1,7 @@
 # Etapa 09 — Integração operacional
 
+[← Etapa 08](../Etapa08/08_Analise_Sensibilidade.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 10 →](../Etapa10/10_Rastreabilidade.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
@@ -189,3 +191,7 @@ Para relacionar cada linha do usuário à execução, compare `raw_payload.updat
 - Os testes operacionais verificam a coleta e as operações implementadas. Não demonstram capacidade de identificar alterações comunicacionais ou profissionais em pessoas reais. Os experimentos analíticos utilizam as bases sintéticas descritas na [Etapa 02](../Etapa02/02_Bases_Experimentais.md).
 
 A conferência do modo de evidências pode ser repetida sem a infraestrutura original. Uma nova execução funcional exige configuração própria e deve ser registrada como nova execução, preservando os resultados históricos. Nenhuma correção do comportamento do workflow original é aplicada por esta etapa.
+
+---
+
+[← Etapa 08](../Etapa08/08_Analise_Sensibilidade.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 10 →](../Etapa10/10_Rastreabilidade.md)

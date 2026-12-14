@@ -1,5 +1,7 @@
 # Etapa 05 — Calibração e congelamento metodológico
 
+[← Etapa 04](../Etapa04/04_Verificacoes_Tecnicas.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 06 →](../Etapa06/06_Teste_Independente.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
@@ -92,3 +94,7 @@ A igualdade de conteúdo JSON e a igualdade byte a byte são verificadas separad
 ## Limites
 
 A reprodução confirma os cálculos a partir da CAL preservada e, no modo `pln`, permite conferir também o processamento comunicacional. Os congelamentos verificam a integridade do método e dos registros, mas não certificam a independência da revisão qualitativa, o envio de registros a terceiros ou a validade científica do indicador. A CAL é sintética e o limiar depende da distribuição dos perfis simulados. Na etapa de avaliação independente, utilizam-se os limiares oficiais congelados; não se substitui o método por resultados de uma nova calibração.
+
+---
+
+[← Etapa 04](../Etapa04/04_Verificacoes_Tecnicas.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 06 →](../Etapa06/06_Teste_Independente.md)

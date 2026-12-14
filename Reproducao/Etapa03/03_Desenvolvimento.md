@@ -1,5 +1,7 @@
 # Etapa 03 — Desenvolvimento e avaliação exploratória (DEV)
 
+[← Etapa 02](../Etapa02/02_Bases_Experimentais.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 04 →](../Etapa04/04_Verificacoes_Tecnicas.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
@@ -132,3 +134,7 @@ git status --short
 A execução não deve modificar arquivos versionados. O script registra e confere os hashes dos JSONs em `Logs/` e dos notebooks antes e depois do processamento. As saídas permanecem fora do repositório. Se uma execução falhar, consultar a mensagem e os registros da saída existente antes de tentar novamente em outra pasta.
 
 A DEV permanece uma base de desenvolvimento. A reprodução dos cálculos, do controle e das sinalizações demonstrativas verifica os procedimentos e resultados preservados, sem regenerar os dados sintéticos ou substituir a calibração e a avaliação independente posteriores.
+
+---
+
+[← Etapa 02](../Etapa02/02_Bases_Experimentais.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 04 →](../Etapa04/04_Verificacoes_Tecnicas.md)

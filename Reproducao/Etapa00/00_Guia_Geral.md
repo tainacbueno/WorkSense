@@ -1,5 +1,7 @@
 # Guia geral de reprodução experimental — WorkSense
 
+[← README principal](../../README.md) · [Etapa 01 →](../Etapa01/01_Configuracao.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
@@ -84,3 +86,7 @@ Em caso de erro, consulte a saída do comando e o relatório correspondente. Pre
 - A reprodução centralizada abrange os módulos analíticos e suas verificações; não instala serviços externos nem executa o fluxo operacional em tempo real.
 
 Os resultados devem ser interpretados conforme as limitações apresentadas no [README principal](../../README.md) e nos guias individuais.
+
+---
+
+[← README principal](../../README.md) · [Etapa 01 →](../Etapa01/01_Configuracao.md)

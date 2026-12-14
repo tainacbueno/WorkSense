@@ -1,13 +1,13 @@
 # 06 — Avaliação independente da TST
 
+[← Etapa 05](../Etapa05/05_Calibracao.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 07 →](../Etapa07/07_Indicadores_Isolados.md)
+
 > [!NOTE]
 > **Resumo da etapa**
 >
 > Depois de definir o método e as regras de sinalização, o WorkSense é avaliado em uma nova base com 40 perfis simulados, que não participaram do desenvolvimento ou da calibração. As sinalizações geradas são comparadas com as condições planejadas para cada perfil, permitindo identificar quantas alterações foram sinalizadas corretamente, quantas deixaram de ser sinalizadas e quantas sinalizações ocorreram em perfis planejados como estáveis. Os parâmetros permanecem inalterados durante essa avaliação.
 
 🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/06_Teste_Independente.mp4)**
-
-[Etapa anterior: calibração e congelamento](../Etapa05/05_Calibracao.md)
 
 ## Finalidade
 
@@ -104,3 +104,7 @@ As métricas correspondem às alterações planejadas nesta base sintética. A b
 ## Limites da reprodução
 
 Os dados, resultados, registros de integridade e rótulos revelados estão preservados. A regeneração integral das bases e a validação contra planos privados exigiriam os insumos privados originais, que não estão disponibilizados. A reprodução analítica utiliza as entradas preservadas, sem reconstruir esses planos ou substituir os rótulos. Como os rótulos já foram revelados, esta execução não constitui um novo teste cego ou uma avaliação independente adicional.
+
+---
+
+[← Etapa 05](../Etapa05/05_Calibracao.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 07 →](../Etapa07/07_Indicadores_Isolados.md)
