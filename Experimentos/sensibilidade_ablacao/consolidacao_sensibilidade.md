@@ -63,7 +63,7 @@ B e D apresentam reduções comunicacionais em todas as 28 configurações, mas 
 
 Com o limiar profissional atual (queda ≥ 7), nenhuma das 20 alternativas altera as sinalizações da configuração principal nesta base. Esse resultado não demonstra estabilidade em perfis com flutuações benignas, ausentes em A e B nesta base. Com o limiar histórico de 15 pontos, somente a alternativa Prazo 20% muda a decisão (D).
 
-Na comunicação, a regra vigente é queda > limiar calibrado. Ainda não há limiar oficial: a calibração CAL não foi executada. Aplicando retrospectivamente 4 pontos apenas como referência histórica aos scores corrigidos, 5 das 27 alternativas mudam a decisão da configuração principal (B deixa de sinalizar); D permanece sinalizado. Essas alternativas são: mínimo de palavras 6, escala proporcional 25% e 30%, divisor 4 e peso da MATTR 60%. O resultado não substitui a análise com o limiar oficial.
+Na comunicação, a regra prevista era queda > limiar calibrado. No momento desta consolidação histórica, a CAL ainda não havia sido executada e o limiar oficial ainda não estava definido. Aplicando retrospectivamente 4 pontos apenas como referência histórica aos scores corrigidos, 5 das 27 alternativas mudam a decisão da configuração principal (B deixa de sinalizar); D permanece sinalizado. Essas alternativas são: mínimo de palavras 6, escala proporcional 25% e 30%, divisor 4 e peso da MATTR 60%. O resultado refere-se à exploração histórica com quatro pontos; não corresponde à avaliação com o limiar oficial definido posteriormente (4,9915 pontos).
 
 Na configuração principal corrigida, a coincidência com as condições planejadas ocorre para limiares no intervalo [0,6235; 4,3505), considerando queda > limiar. Esse intervalo é descritivo da base e não é uma proposta de calibração.
 
@@ -126,19 +126,24 @@ Na configuração principal corrigida, a coincidência com as condições planej
 | Retrabalho 40% | +0,00 | +0,00 | -23,23 | -18,07 |
 | Retrabalho 80% | +0,00 | +0,00 | -26,03 | -18,07 |
 
-## Pendências para a etapa oficial
+## Relação com a avaliação posterior
 
-Após a calibração comunicacional, utilizar o limiar principal congelado para descrever a estabilidade das decisões diante das perturbações de parâmetros na base de desenvolvimento. Esse cálculo não deve ser utilizado para escolher o limiar ou modificar a configuração principal. O estudo de ablação possui finalidade distinta: utiliza a regra de calibração própria por alternativa comunicacional e o critério fixo de sete pontos para as alternativas profissionais. A avaliação independente desse estudo deve seguir seu protocolo antes da revelação dos rótulos.
+Na consolidação inicial, previa-se examinar as decisões diante de perturbações de parâmetros com o limiar comunicacional ainda a ser calibrado. As tabelas acima preservam os resultados históricos da DEV e não constituem uma avaliação independente. O limiar oficial de 4,9915 pontos foi definido posteriormente sobre a CAL, e o limiar profissional permaneceu em sete pontos.
+
+Na TST, a grade de 28 configurações comunicacionais e 21 profissionais foi examinada com os limiares principais fixos, após a revelação dos rótulos. Os resultados e os procedimentos dessa análise estão na [Etapa 08](../../Reproducao/Etapa08/08_Analise_Sensibilidade.md). A comparação com indicadores isolados, de finalidade distinta, utiliza a regra de calibração por alternativa comunicacional e sete pontos para as alternativas profissionais. Foi realizada após a revelação da TST e está descrita na [Etapa 07](../../Reproducao/Etapa07/07_Indicadores_Isolados.md). Nenhuma das análises substituiu a configuração principal congelada.
 
 ## Rastreabilidade
 
-Arquivos disponíveis no ambiente desta consolidação (os nomes locais no repositório podem diferir):
+Os hashes SHA-256 abaixo identificam os arquivos utilizados na consolidação histórica. Os caminhos indicam os correspondentes no repositório.
 
-- `WorkSense_correcao10.zip` — SHA256 `41e52c178710dd83b03212e5260b2c3871551d66d36609082ba20dcefb19129e`.
-- `indicadores_chat(5).json` — SHA256 `22ee3a9ea9d432eb643e3cd5a2b9a38bcb42c337242f4b8ab938811d7eb219c7`.
-- `chat_scores(2).json` — SHA256 `af16e91ea1db04bce9cbdf6d77b02c057628f16ccf2c8fb08693b252ecec609e`.
-- `sensibilidade_profissional_resultados.csv` — SHA256 `d77e77536be33721c98ceabd40a6fc352230cadd8585c8d421f19d0e0fd3c591`.
-- `relatorio_sensibilidade_correcao10.md` — SHA256 `9d4d208e55c97c49f2220fea9a0730db24006f8cc04025bc9dc4b1941a46b8e3`.
-- `relatorio_sensibilidade_profissional.md` — SHA256 `41b24a836b262fa4dd5379bcf8923b360fb6e6fa5dde190e2620bc48b507e051`.
+| Arquivo | SHA-256 histórico |
+| --- | --- |
+| `Logs/indicadores_chat.json` | `22ee3a9ea9d432eb643e3cd5a2b9a38bcb42c337242f4b8ab938811d7eb219c7` |
+| `Logs/chat_scores.json` | `af16e91ea1db04bce9cbdf6d77b02c057628f16ccf2c8fb08693b252ecec609e` |
+| `Testes/sensibilidade_profissional_resultados.csv` | `d77e77536be33721c98ceabd40a6fc352230cadd8585c8d421f19d0e0fd3c591` |
+| `Testes/relatorio_sensibilidade_linguistica.md` | `9d4d208e55c97c49f2220fea9a0730db24006f8cc04025bc9dc4b1941a46b8e3` |
+| `Testes/relatorio_sensibilidade_profissional.md` | `41b24a836b262fa4dd5379bcf8923b360fb6e6fa5dde190e2620bc48b507e051` |
 
-O script de sensibilidade linguística utilizado é o arquivo `teste_sensibilidade_linguistica.py` contido em `WorkSense_correcao10.zip`. O relatório linguístico anterior à Correção 10 não deve ser usado para os valores atualizados. Os dados profissionais acima são transcritos e agregados a partir do CSV existente.
+A versão do script de sensibilidade linguística corresponde à correção 10, atualmente em `Testes/teste_sensibilidade_linguistica.py`. O registro histórico do arquivo compactado da correção 10 possui SHA-256 `41e52c178710dd83b03212e5260b2c3871551d66d36609082ba20dcefb19129e`; esse pacote não é necessário para a reprodução atual. O relatório linguístico anterior à correção 10 não deve ser utilizado para os valores corrigidos. Os resultados profissionais desta consolidação foram transcritos e agregados a partir do CSV preservado.
+
+A [Etapa 03](../../Reproducao/Etapa03/03_Desenvolvimento.md) documenta a reprodução das análises de sensibilidade da DEV a partir dos indicadores preservados e do log profissional.
