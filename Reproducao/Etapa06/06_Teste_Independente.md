@@ -1,6 +1,27 @@
 # 06 — Avaliação independente da TST
 
-[← Etapa 05](../Etapa05/05_Calibracao.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 07 →](../Etapa07/07_Indicadores_Isolados.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa05/05_Calibracao.md">
+        <strong>05 — Calibração e congelamento</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa07/07_Indicadores_Isolados.md">
+        <strong>07 — Indicadores isolados</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -107,4 +128,25 @@ Os dados, resultados, registros de integridade e rótulos revelados estão prese
 
 ---
 
-[← Etapa 05](../Etapa05/05_Calibracao.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 07 →](../Etapa07/07_Indicadores_Isolados.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa05/05_Calibracao.md">
+        <strong>05 — Calibração e congelamento</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa07/07_Indicadores_Isolados.md">
+        <strong>07 — Indicadores isolados</strong>
+      </a>
+    </td>
+  </tr>
+</table>

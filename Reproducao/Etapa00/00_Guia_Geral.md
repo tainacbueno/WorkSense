@@ -1,6 +1,21 @@
 # Guia geral de reprodução experimental — WorkSense
 
-[← README principal](../../README.md) · [Etapa 01 →](../Etapa01/01_Configuracao.md)
+<table>
+  <tr>
+    <td width="450" align="left">
+      <em>← Voltar ao projeto</em><br>
+      <a href="../../README.md">
+        <strong>README principal</strong>
+      </a>
+    </td>
+    <td width="450" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa01/01_Configuracao.md">
+        <strong>01 — Configuração do ambiente</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -89,4 +104,19 @@ Os resultados devem ser interpretados conforme as limitações apresentadas no [
 
 ---
 
-[← README principal](../../README.md) · [Etapa 01 →](../Etapa01/01_Configuracao.md)
+<table>
+  <tr>
+    <td width="450" align="left">
+      <em>← Voltar ao projeto</em><br>
+      <a href="../../README.md">
+        <strong>README principal</strong>
+      </a>
+    </td>
+    <td width="450" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa01/01_Configuracao.md">
+        <strong>01 — Configuração do ambiente</strong>
+      </a>
+    </td>
+  </tr>
+</table>

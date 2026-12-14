@@ -1,6 +1,21 @@
 # 01. Configuração do ambiente analítico
 
-[← Etapa 00 — Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 02 →](../Etapa02/02_Bases_Experimentais.md)
+<table>
+  <tr>
+    <td width="450" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>00 — Guia geral</strong>
+      </a>
+    </td>
+    <td width="450" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa02/02_Bases_Experimentais.md">
+        <strong>02 — Bases experimentais</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -145,4 +160,19 @@ O ambiente virtual, as dependências instaladas e o cache dos modelos não integ
 
 ---
 
-[← Etapa 00 — Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 02 →](../Etapa02/02_Bases_Experimentais.md)
+<table>
+  <tr>
+    <td width="450" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>00 — Guia geral</strong>
+      </a>
+    </td>
+    <td width="450" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa02/02_Bases_Experimentais.md">
+        <strong>02 — Bases experimentais</strong>
+      </a>
+    </td>
+  </tr>
+</table>

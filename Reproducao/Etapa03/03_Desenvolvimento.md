@@ -1,6 +1,27 @@
 # Etapa 03 — Desenvolvimento e avaliação exploratória (DEV)
 
-[← Etapa 02](../Etapa02/02_Bases_Experimentais.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 04 →](../Etapa04/04_Verificacoes_Tecnicas.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa02/02_Bases_Experimentais.md">
+        <strong>02 — Bases experimentais</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa04/04_Verificacoes_Tecnicas.md">
+        <strong>04 — Verificações técnicas</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -137,4 +158,25 @@ A DEV permanece uma base de desenvolvimento. A reprodução dos cálculos, do co
 
 ---
 
-[← Etapa 02](../Etapa02/02_Bases_Experimentais.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 04 →](../Etapa04/04_Verificacoes_Tecnicas.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa02/02_Bases_Experimentais.md">
+        <strong>02 — Bases experimentais</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa04/04_Verificacoes_Tecnicas.md">
+        <strong>04 — Verificações técnicas</strong>
+      </a>
+    </td>
+  </tr>
+</table>

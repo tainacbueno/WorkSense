@@ -1,6 +1,27 @@
 # Etapa 08 — Análise de sensibilidade
 
-[← Etapa 07](../Etapa07/07_Indicadores_Isolados.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 09 →](../Etapa09/09_Integracao_Operacional.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa07/07_Indicadores_Isolados.md">
+        <strong>07 — Indicadores isolados</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa09/09_Integracao_Operacional.md">
+        <strong>09 — Integração operacional</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -98,4 +119,25 @@ A [Etapa 09 — Integração operacional](../Etapa09/09_Integracao_Operacional.m
 
 ---
 
-[← Etapa 07](../Etapa07/07_Indicadores_Isolados.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 09 →](../Etapa09/09_Integracao_Operacional.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa07/07_Indicadores_Isolados.md">
+        <strong>07 — Indicadores isolados</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa09/09_Integracao_Operacional.md">
+        <strong>09 — Integração operacional</strong>
+      </a>
+    </td>
+  </tr>
+</table>

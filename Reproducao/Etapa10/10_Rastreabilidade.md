@@ -1,6 +1,27 @@
 # Reprodução centralizada e rastreabilidade
 
-[← Etapa 09](../Etapa09/09_Integracao_Operacional.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [README principal →](../../README.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa09/09_Integracao_Operacional.md">
+        <strong>09 — Integração operacional</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Voltar ao projeto →</em><br>
+      <a href="../../README.md">
+        <strong>README principal</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -73,4 +94,25 @@ O estado `ok` no resumo indica que os procedimentos solicitados terminaram com c
 
 ---
 
-[← Etapa 09](../Etapa09/09_Integracao_Operacional.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [README principal →](../../README.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa09/09_Integracao_Operacional.md">
+        <strong>09 — Integração operacional</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Voltar ao projeto →</em><br>
+      <a href="../../README.md">
+        <strong>README principal</strong>
+      </a>
+    </td>
+  </tr>
+</table>

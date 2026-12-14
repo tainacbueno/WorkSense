@@ -1,6 +1,27 @@
 # Etapa 07 — Comparação com indicadores isolados
 
-[← Etapa 06](../Etapa06/06_Teste_Independente.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 08 →](../Etapa08/08_Analise_Sensibilidade.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa06/06_Teste_Independente.md">
+        <strong>06 — Teste independente</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa08/08_Analise_Sensibilidade.md">
+        <strong>08 — Análise de sensibilidade</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -74,4 +95,25 @@ A reprodução utiliza a mesma TST já revelada e não constitui nova avaliaçã
 
 ---
 
-[← Etapa 06](../Etapa06/06_Teste_Independente.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 08 →](../Etapa08/08_Analise_Sensibilidade.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa06/06_Teste_Independente.md">
+        <strong>06 — Teste independente</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa08/08_Analise_Sensibilidade.md">
+        <strong>08 — Análise de sensibilidade</strong>
+      </a>
+    </td>
+  </tr>
+</table>

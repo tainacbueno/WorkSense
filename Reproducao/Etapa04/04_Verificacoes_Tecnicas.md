@@ -1,6 +1,27 @@
 # Etapa 04 — Verificações técnicas
 
-[← Etapa 03](../Etapa03/03_Desenvolvimento.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 05 →](../Etapa05/05_Calibracao.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa03/03_Desenvolvimento.md">
+        <strong>03 — Desenvolvimento e avaliação exploratória</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa05/05_Calibracao.md">
+        <strong>05 — Calibração e congelamento</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -109,4 +130,25 @@ A descrição técnica complementar e os resultados originais estão disponívei
 
 ---
 
-[← Etapa 03](../Etapa03/03_Desenvolvimento.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 05 →](../Etapa05/05_Calibracao.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa03/03_Desenvolvimento.md">
+        <strong>03 — Desenvolvimento e avaliação exploratória</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa05/05_Calibracao.md">
+        <strong>05 — Calibração e congelamento</strong>
+      </a>
+    </td>
+  </tr>
+</table>

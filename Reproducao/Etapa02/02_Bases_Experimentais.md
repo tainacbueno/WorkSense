@@ -1,6 +1,27 @@
 # 02 — Bases experimentais
 
-[← Etapa 01](../Etapa01/01_Configuracao.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 03 →](../Etapa03/03_Desenvolvimento.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa01/01_Configuracao.md">
+        <strong>01 — Configuração do ambiente</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa03/03_Desenvolvimento.md">
+        <strong>03 — Desenvolvimento e avaliação exploratória</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -132,4 +153,25 @@ Em caso de divergência, a execução é interrompida com uma mensagem de erro. 
 
 ---
 
-[← Etapa 01](../Etapa01/01_Configuracao.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 03 →](../Etapa03/03_Desenvolvimento.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa01/01_Configuracao.md">
+        <strong>01 — Configuração do ambiente</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa03/03_Desenvolvimento.md">
+        <strong>03 — Desenvolvimento e avaliação exploratória</strong>
+      </a>
+    </td>
+  </tr>
+</table>

@@ -1,6 +1,27 @@
 # Etapa 09 — Integração operacional
 
-[← Etapa 08](../Etapa08/08_Analise_Sensibilidade.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 10 →](../Etapa10/10_Rastreabilidade.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa08/08_Analise_Sensibilidade.md">
+        <strong>08 — Análise de sensibilidade</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa10/10_Rastreabilidade.md">
+        <strong>10 — Reprodução centralizada e rastreabilidade</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
 > **Resumo da etapa**
@@ -194,4 +215,25 @@ A conferência do modo de evidências pode ser repetida sem a infraestrutura ori
 
 ---
 
-[← Etapa 08](../Etapa08/08_Analise_Sensibilidade.md) · [Guia geral](../Etapa00/00_Guia_Geral.md) · [Etapa 10 →](../Etapa10/10_Rastreabilidade.md)
+<table>
+  <tr>
+    <td width="300" align="left">
+      <em>← Etapa anterior</em><br>
+      <a href="../Etapa08/08_Analise_Sensibilidade.md">
+        <strong>08 — Análise de sensibilidade</strong>
+      </a>
+    </td>
+    <td width="300" align="center">
+      <em>Índice de reprodução</em><br>
+      <a href="../Etapa00/00_Guia_Geral.md">
+        <strong>Guia geral</strong>
+      </a>
+    </td>
+    <td width="300" align="right">
+      <em>Próxima etapa →</em><br>
+      <a href="../Etapa10/10_Rastreabilidade.md">
+        <strong>10 — Reprodução centralizada e rastreabilidade</strong>
+      </a>
+    </td>
+  </tr>
+</table>
