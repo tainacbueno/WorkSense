@@ -29,7 +29,7 @@ git tag --list
 
 A configuração `core.autocrlf=false` evita a conversão automática de finais de linha durante o clone, preservando os bytes dos arquivos versionados utilizados nas verificações SHA-256. As tags `gerador-calibracao-congelado` e `metodo-congelado-final` são necessárias para verificar os respectivos congelamentos.
 
-Os comandos seguintes devem ser executados na raiz do repositório, salvo indicação contrária.
+Após a clonagem, todos os comandos seguintes devem ser executados dentro da pasta `WorkSense` (repositório clonado do GitHub), salvo indicação contrária.
 
 ## 3. Criação do ambiente virtual
 
