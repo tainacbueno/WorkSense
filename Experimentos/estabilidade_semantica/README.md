@@ -6,7 +6,7 @@ Fontes: `Pré-Processamento.ipynb`, `calculosDeScore.ipynb`, `Gerador/pln_funcoe
 
 O modelo `paraphrase-multilingual-MiniLM-L12-v2` produz embeddings normalizados por mensagem. Para cada perfil e dia ativo, calcula-se a média dos embeddings das mensagens, normalizando novamente o vetor resultante. O centróide da referência é a média dos vetores diários da janela de referência, com igual participação de cada dia. Calcula-se a similaridade de cosseno do vetor diário com esse centróide e com o vetor do dia ativo anterior. As similaridades são arredondadas a quatro casas decimais, multiplicadas por 100 e limitadas ao intervalo [0,100]. O componente semântico (ES) combina 60% da similaridade com a referência e 40% da similaridade com o dia ativo anterior; no primeiro dia, sem observação anterior, considera-se somente a referência. O resultado diário é arredondado a duas casas.
 
-O centróide inclui o próprio dia quando este pertence ao baseline. A correção 10 preservou esse procedimento diagnóstico. A autorreferência pode influenciar a comparação semântica entre períodos; ela não afeta os scores atuais, dos quais ES não participa. A análise abaixo não testa causalmente a influência de mudanças de assunto nem demonstra superioridade da composição sem semântica.
+O centróide inclui o próprio dia quando este pertence ao baseline. A correção 10 preservou esse procedimento de análise complementar. A estabilidade semântica examina características dos registros textuais; não representa diagnóstico de colaboradores e não integra o score comunicacional final nem as regras de sinalização. A autorreferência pode influenciar a comparação semântica entre períodos; ela não afeta os scores atuais, dos quais ES não participa. A análise abaixo não testa causalmente a influência de mudanças de assunto nem demonstra superioridade da composição sem semântica.
 
 ## Verificação retrospectiva
 
@@ -25,7 +25,7 @@ A queda de A supera a de B e D. Na base de desenvolvimento, portanto, a semânti
 
 ## Comparação das composições
 
-A configuração anterior utilizava 40% de sentimento, 35% de interação linguística e 25% de estabilidade semântica, conforme confirmação da autora em 28/11/2026. Os arquivos fornecidos `chat_scores.json` (pré-correção 10) e `chat_scores_sem_semantica.json` têm o mesmo SHA-256 e ambos contêm a composição sem semântica, devido a um erro de nomeação relatado pela autora. Os resultados da composição original estão preservados no histórico de commits do repositório, segundo a autora; o commit correspondente não foi consultado nesta análise.
+A configuração anterior utilizava 40% de sentimento, 35% de interação linguística e 25% de estabilidade semântica, conforme o registro histórico de 28/11/2026. Os arquivos históricos `chat_scores.json` (pré-correção 10) e `chat_scores_sem_semantica.json` possuem o mesmo SHA-256 e ambos contêm a composição sem semântica, devido a um erro de nomeação. Há registro de que os resultados da composição original foram preservados no histórico de commits; o commit correspondente não foi identificado nesta análise.
 
 Para comparar o efeito dos pesos nas duas versões da base, aplica-se a composição anterior aos scores e componentes disponíveis, mantendo os demais procedimentos de cada versão.
 
@@ -42,7 +42,7 @@ Valores aproximados a quatro casas; diferenças no último dígito podem decorre
 
 ## Cronologia e limites
 
-O artigo anterior (seção VII.C) registra que a retirada ocorreu durante a avaliação exploratória, após observar o comportamento do indicador, e que não constitui validação independente da nova composição. A seção VI.C já apresenta a composição sem semântica. O parecer situa essa decisão antes da exploração dos limiares. A autora confirmou em 28/11/2026 a sequência: geração e refinamento da base de desenvolvimento, inspeção dos resultados preliminares, identificação do comportamento semântico incompatível com algumas condições planejadas, retirada de ES, renormalização dos pesos restantes e exploração dos limiares. A data exata da retirada e a identificação do commit com os resultados originais não foram verificadas nesta análise. Os números deste relatório são uma conferência posterior sobre a base preservada, não evidência de que essas mesmas médias foram calculadas no momento da decisão. A avaliação confirmatória futura examinará o método já fixado, sem usar seus resultados para decidir novamente sobre a semântica.
+Na versão do artigo utilizada durante a revisão, a retirada da semântica foi descrita como decisão exploratória, anterior à exploração dos limiares. O registro histórico de 28/11/2026 descreve a seguinte sequência: geração e refinamento da base de desenvolvimento, inspeção dos resultados preliminares, identificação do comportamento semântico incompatível com algumas condições planejadas, retirada de ES, renormalização dos pesos restantes e exploração dos limiares. A data exata da retirada e a identificação do commit com os resultados originais não foram verificadas nesta análise. Os números deste relatório são uma conferência posterior sobre a base preservada, não evidência de que essas mesmas médias foram calculadas no momento da decisão. A avaliação independente posterior utilizou a composição já congelada, sem selecionar novamente os componentes a partir dos resultados da TST.
 
 ## Reprodução
 
@@ -52,10 +52,10 @@ Na raiz do repositório:
 python -B Experimentos/estabilidade_semantica/analisar_semantica.py --scores Logs/chat_scores.json --indicadores Logs/indicadores_chat.json
 ```
 
-O script usa apenas a biblioteca padrão do Python, não altera arquivos nem chama APIs. As fontes corrigidas fornecidas nesta análise tinham os hashes SHA-256 abaixo (nomes locais dos anexos; no repositório correspondem aos arquivos corrigidos):
+O script usa apenas a biblioteca padrão do Python, não altera arquivos nem chama APIs. Os hashes SHA-256 a seguir identificam as entradas utilizadas na conferência histórica. Os arquivos corrigidos correspondem às versões de `Logs/` utilizadas na reprodução da DEV:
 
-- `chat_scores(2).json`: `af16e91ea1db04bce9cbdf6d77b02c057628f16ccf2c8fb08693b252ecec609e`
-- `indicadores_chat(5).json`: `22ee3a9ea9d432eb643e3cd5a2b9a38bcb42c337242f4b8ab938811d7eb219c7`
+- `Logs/chat_scores.json` (corrigido): `af16e91ea1db04bce9cbdf6d77b02c057628f16ccf2c8fb08693b252ecec609e`
+- `Logs/indicadores_chat.json` (corrigido): `22ee3a9ea9d432eb643e3cd5a2b9a38bcb42c337242f4b8ab938811d7eb219c7`
 - `chat_scores.json` e `chat_scores_sem_semantica.json` (anteriores): `450fc149bc5f1244d41841a386c513cdeec329dea8203e36e279c9a154f84713`
 - `indicadores_chat.json` (anterior): `db3df896f6defc2972589798c6608ae570d157c6928b81a3bee53784e6837fb5`
 
