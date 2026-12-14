@@ -1,67 +1,71 @@
-# WorkSense — profissional V2 definitiva
+# Pipeline profissional V2 do WorkSense
 
-Extraia na raiz do WorkSense. Os arquivos V1 incluídos são cópias idênticas dos anteriores e permanecem como dependências. Não substitui a V4 comunicacional. Python 3.10+, Git e fuso IANA America/Sao_Paulo (`tzdata` se necessário no Windows). Nenhuma API profissional.
+A versão V2 do procedimento profissional utiliza o mecanismo de geração e processamento desenvolvido na V1, integrando-o ao delineamento da TST comunicacional. As regras, condições de intervenção e níveis de intensidade estão descritos no [protocolo profissional V2](protocolo_profissional_v2.md). Os dados são simulados e representados no formato de exportação do Trello; a geração profissional não utiliza uma API externa.
 
-## Agora: somente verificar e guardar no repositório
+## 1. Ambiente e verificações
+
+O procedimento utiliza Python, Git e o fuso IANA `America/Sao_Paulo`. O ambiente experimental e as dependências estão documentados na [Etapa 01](../Reproducao/Etapa01/01_Configuracao.md).
+
+Os testes automatizados da V1 e da V2 utilizam diretórios temporários e não modificam os dados arquivados:
 
 ```powershell
 python -B Gerador/testar_profissional_v1.py
 python -B Gerador/testar_profissional_v2.py
 ```
 
-Não há base oficial no pacote. Os testes usam pasta temporária, sem modificar o repositório real. O limiar profissional de 7 pontos foi adotado pela autora; não foi confirmado pelo orientador. Consulte `docs/protocolo_profissional_v2.md`. Não é necessário novo piloto profissional.
+A V1 permanece como dependência da V2. Os registros do piloto profissional V1 encontram-se em `Gerador/piloto/profissional_v1/`. As verificações matemáticas e de isolamento temporal estão descritas na [Etapa 04](../Reproducao/Etapa04/04_Verificacoes_Tecnicas.md).
 
-## Depois: quando a comunicação estiver pronta
+O limiar profissional de sete pontos foi definido empiricamente pelos autores, sem aprovação específica do orientador, conforme o protocolo. A CAL destina-se exclusivamente à calibração comunicacional; o limiar profissional não é recalibrado nessa base.
 
-A execução oficial depende de uma versão comunicacional liberada, que preserve a interface `make_plan('teste', assignment_seed)` da V4 e exporte IDs TST001–TST040. A V4 candidata ainda bloqueia a geração oficial. Este pacote NÃO a desbloqueia. Se a versão comunicacional definitiva mudar a interface ou a estrutura do plano, é necessário conferir o adaptador antes de congelar, sem alterar as regras profissionais.
+## 2. Dependência do congelamento integrado
 
-1. Concluir revisão comunicacional, congelar o gerador e gerar/processar 40 CAL. Usar `avaliar_sinalizacoes_v2.py calibrar` para calcular o limiar comunicacional. O limiar profissional não é recalibrado.
-2. Consolidar scripts, notebooks, protocolo, scores CAL e limiar comunicacional em um commit identificado por tag. Registrar o hash e encaminhá-lo ao orientador antes de gerar a base de teste, conforme a orientação já recebida. O CLI confere a tag, commit e igualdade byte a byte de arquivos. No Windows, se houver divergência por CRLF/LF, alinhar os finais de linha com os blobs versionados antes de congelar; não desativar a conferência. O comando não envia o hash nem confirma aprovação externa.
-3. O responsável pela geração mantém o plano comunicacional privado com A–D e a semente de atribuição. A V2 incorpora os níveis profissionais no manifesto sem sortear A–D de novo. As duas dimensões devem usar exatamente a mesma atribuição. O plano e o manifesto ficam fora dos arquivos entregues ao analista até a revelação; use diretório privado, acesso restrito e não inclua em commits públicos anteriores à revelação.
-4. Gerar e validar os 40 perfis profissionais. São 480 cartões; o número de ações e eventos varia pelas ocorrências. Não regenerar por score ou por frequência de sinalizações.
-5. Analista recebe os logs, indicadores e scores validados, registro de congelamento e versão congelada do código. Executa predições em cada dimensão, registra seus SHA256 antes de conhecer rótulos, depois solicita a revelação. Avaliação produz JSON com matrizes, Wilson, intensidade, distribuição, U permutacional, delta de Cliff e margens por perfil, e resultados conjuntos por A–D. O acesso a arquivos privados e o momento do registro dependem da organização da equipe, não são garantidos por um script local.
+A geração oficial depende do plano comunicacional definitivo e da interface `make_plan('teste', assignment_seed)` do gerador V4, que utiliza os identificadores TST001 a TST040. A V2 profissional não substitui nem libera o gerador comunicacional.
 
-### Comandos para a etapa posterior (exemplos; ajustar caminhos reais)
+Antes da geração da TST, foram consolidados os arquivos de método, os protocolos e os registros da CAL em um commit identificado pela tag `metodo-congelado-final` (`dee93687d58ab3d83807adc6b535568248cd414e`). O [congelamento integrado](../Gerador/teste/congelamento_integrado.json) registra os arquivos, hashes e regras do experimento. O comando `congelar` de `Gerador/preparar_experimento_v2.py` verifica a tag, o commit e a correspondência de bytes dos arquivos. Diferenças de finais de linha devem ser investigadas sem desativar as verificações.
 
-```powershell
-python -B Gerador/avaliar_sinalizacoes_v2.py calibrar --scores CAMINHO_CAL_SCORES.json --saida limiar_comunicacional.json
-```
+O registro de versionamento não comprova envio do hash ao orientador nem aprovação externa. O acesso aos insumos privados é controlado pela organização do experimento.
 
-Após commit/tag, definir os caminhos reais dos arquivos congelados. Inclua todos os notebooks/scripts efetivamente usados, parâmetros/dependências e protocolo. O arquivo de congelamento e o plano privado são produzidos depois da tag.
+## 3. Plano, manifesto e geração profissional
 
-```powershell
-$tag = 'metodo-congelado'
-$comm = 'Gerador/GERADOR_COMUNICACIONAL_FINAL.py'
-$cal = 'CAMINHO_CAL_SCORES.json'
-$lim = 'limiar_comunicacional.json'
-python -B Gerador/preparar_experimento_v2.py congelar --tag $tag --gerador-comunicacional $comm --scores-calibracao $cal --limiar-comunicacional $lim --arquivos-metodo docs/protocolo_profissional_v2.md CAMINHO_PREPROCESSAMENTO.ipynb CAMINHO_SCORE.ipynb --confirmar-revisao-e-congelamento --saida congelamento.json
-```
+O plano comunicacional privado define a atribuição dos perfis às condições A–D. O procedimento V2 utiliza essa mesma atribuição na dimensão profissional, sem realizar novo sorteio dos grupos. O manifesto acrescenta as intensidades profissionais leve e acentuada para os grupos C e D.
 
-O comando seguinte usa o plano privado **já produzido pelo gerador comunicacional definitivo**, não o plano piloto. A semente profissional deve ser escolhida antes da geração, ser diferente da de atribuição A–D e ficar registrada em privado. Substituir `SEMENTE_INTEIRA` pelo valor definido; não experimentar sementes buscando resultados melhores. A pasta de destino do manifesto deve existir.
+A semente profissional prevista no protocolo é distinta da semente de atribuição A–D e deve ser definida antes da geração. A seleção de sementes ou a regeneração de perfis em função dos scores ou das sinalizações não integra o procedimento.
 
-```powershell
-$plano = 'PRIVADO/plano_comunicacional.json'
-$manifesto = 'PRIVADO/manifesto_experimental.json'
-$seedProf = Read-Host 'Semente profissional previamente definida (inteiro)'
-python -B Gerador/preparar_experimento_v2.py manifesto --plano-comunicacional $plano --congelamento congelamento.json --seed-profissional $seedProf --saida $manifesto
-python -B Gerador/gerar_profissional_v2.py --manifesto $manifesto --plano-comunicacional $plano --congelamento congelamento.json --saida Gerador/teste/profissional_v2
-python -B Gerador/validar_profissional_v2.py --manifesto $manifesto --plano-comunicacional $plano --congelamento congelamento.json --origem Gerador/teste/profissional_v2 --saida Gerador/teste/profissional_v2/validado
-```
+| Script | Procedimento |
+| --- | --- |
+| `Gerador/preparar_experimento_v2.py manifesto` | Produz o manifesto a partir do plano comunicacional, do congelamento e da semente profissional. |
+| `Gerador/gerar_profissional_v2.py` | Gera os registros profissionais conforme o manifesto e o plano. |
+| `Gerador/validar_profissional_v2.py` | Valida os registros em relação ao manifesto e ao plano, normaliza os eventos, extrai os indicadores e calcula os scores. |
 
-Analista (sem plano/manifesto privado):
+Na geração original, os comandos recebem `--plano-comunicacional`, `--congelamento` e, conforme o procedimento, `--seed-profissional`, `--manifesto`, `--origem` e `--saida`. Os planos, manifestos e sementes privados não fazem parte da reprodução analítica atual. A geração completa exigiria os insumos privados originais e não deve ser substituída por um novo plano apresentado como se fosse o original.
 
-```powershell
-python -B Gerador/avaliar_sinalizacoes_v2.py predizer --dimensao profissional --scores Gerador/teste/profissional_v2/validado/professional_period_scores.json --congelamento congelamento.json --saida pred_prof.json
-python -B Gerador/avaliar_sinalizacoes_v2.py predizer --dimensao comunicacional --scores CAMINHO_TST_CHAT_SCORES.json --congelamento congelamento.json --saida pred_com.json
-```
+A TST profissional contém 40 perfis, 480 cartões e 4.822 ações brutas. As dimensões comunicacional e profissional compartilham os mesmos identificadores e condições planejadas. O número de eventos normalizados pode diferir do número de ações brutas.
 
-Registrar ambos os hashes exibidos antes de revelar. O responsável pela geração usa os hashes do registro anterior, não hashes recalculados após conhecer os rótulos:
+## 4. Entradas e resultados preservados
 
-```powershell
-$hc = 'HASH_COMUNICACIONAL_REGISTRADO'
-$hp = 'HASH_PROFISSIONAL_REGISTRADO'
-python -B Gerador/avaliar_sinalizacoes_v2.py revelar --manifesto $manifesto --plano-comunicacional $plano --congelamento congelamento.json --pred-com pred_com.json --pred-prof pred_prof.json --sha-com $hc --sha-prof $hp --confirmar-hashes-registrados --saida rotulos_revelados.json
-python -B Gerador/avaliar_sinalizacoes_v2.py avaliar --rotulos rotulos_revelados.json --congelamento congelamento.json --pred-com pred_com.json --pred-prof pred_prof.json --sha-com $hc --sha-prof $hp --saida avaliacao_integrada.json
-```
+| Material | Localização |
+| --- | --- |
+| Log operacional da TST | `Gerador/teste/profissional/para_analise/trello_log.json` |
+| Eventos normalizados | `Gerador/teste/profissional/validado/trello_events_normalizados.json` |
+| Indicadores por período | `Gerador/teste/profissional/validado/indicadores_profissional_periodos.json` |
+| Scores profissionais | `Gerador/teste/profissional/validado/professional_period_scores.json` |
+| Registro de integridade | `Gerador/teste/profissional/validado/integridade.json` |
+| Predições profissionais | `Gerador/teste/profissional/validado/pred_prof.json` |
 
-O script V2 deve ser usado para o teste integrado; o CLI estatístico V1 permanece apenas para reproduzir o desenvolvimento. Os resultados profissionais são condicionados ao cenário simulado de dificuldades de prazo; não representam validação em trabalhadores reais. O teste de postos por perfil é uma adaptação exploratória da correção 7, ainda não confirmada pelo orientador.
+O log operacional da TST, disponibilizado posteriormente no repositório, foi reconstruído com conteúdo idêntico ao original, conforme a correspondência do SHA-256 com o valor registrado em `integridade.json`.
+
+## 5. Predição, revelação e avaliação integrada
+
+O comando `predizer` de `Gerador/avaliar_sinalizacoes_v2.py` recebe a dimensão, os scores, o congelamento e o caminho de saída. Aplica as regras congeladas: queda comunicacional superior a 4,9915 pontos e queda profissional igual ou superior a sete pontos, com cobertura integral das evidências.
+
+No experimento original, as predições das duas dimensões foram registradas antes da revelação das condições. Os hashes estão preservados em [hashes_predicoes.txt](../Gerador/teste/hashes_predicoes.txt). O procedimento `revelar` requer o manifesto e o plano privado, os arquivos de predições, os respectivos hashes registrados e a confirmação do registro anterior. O procedimento `avaliar` utiliza os rótulos revelados e verifica novamente as predições e o congelamento.
+
+A avaliação integrada registra as matrizes de confusão, sensibilidade e especificidade com intervalos de Wilson, resultados por intensidade, distribuição das quedas, teste permutacional de postos, delta de Cliff, margens por perfil e resultados conjuntos por condição A–D. O teste de postos é uma análise exploratória, conforme a adaptação metodológica registrada durante a revisão do trabalho, sem confirmação específica do orientador no registro original. O CLI V2 é utilizado no teste integrado; o CLI estatístico V1 permanece associado à análise de desenvolvimento.
+
+Os resultados originais estão em [avaliacao_integrada.json](../Gerador/teste/avaliacao_integrada.json). A reprodução do log profissional, dos indicadores, dos scores e da avaliação está documentada na [Etapa 06](../Reproducao/Etapa06/06_Teste_Independente.md). Os comandos dessa etapa utilizam diretórios de saída externos ao repositório, sem sobrescrever os resultados históricos.
+
+## 6. Limitações
+
+Os resultados profissionais são condicionados às intervenções simuladas, predominantemente relacionadas a prazos. As métricas descrevem a capacidade de sinalização nessas condições, sem estabelecer validade em trabalhadores reais ou equivalência entre os scores e o desempenho profissional.
+
+A reprodução analítica utiliza os registros preservados. A validação integral contra os planos privados exige insumos que não estão disponibilizados no repositório. A reexecução com os rótulos já revelados não constitui nova avaliação cega.
