@@ -5,7 +5,9 @@
 >
 > Este guia apresenta o caminho para reproduzir os experimentos do WorkSense, desde a preparação do ambiente até a conferência dos resultados. É possível seguir cada etapa separadamente ou executar os procedimentos analíticos em sequência. A reprodução pode aproveitar os resultados intermediários já armazenados ou processar novamente as mensagens desde o início.
 
-🎥 **[Todos os vídeos demonstrativos](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)**
+🎥 **[Vídeo demonstrativo desta etapa (MP4)](https://github.com/tainacbueno/WorkSense/releases/download/videos-reproducao/00_Guia_Geral.mp4)**
+
+📂 **[Todos os vídeos demonstrativos](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)**
 
 Este guia organiza a reprodução dos experimentos analíticos do WorkSense a partir das bases e dos registros preservados no repositório. Os procedimentos permitem conferir a integridade dos dados, recalcular os indicadores e scores, reproduzir as avaliações e comparar as novas saídas com os resultados históricos.
 
