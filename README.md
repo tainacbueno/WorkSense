@@ -8,7 +8,7 @@ A ferramenta analisa mensagens enviadas a um assistente conversacional e registr
 
 A avaliação foi realizada com **dados simulados**. Os resultados demonstram a viabilidade técnica dos procedimentos examinados, mas não estabelecem a eficácia da ferramenta em ambientes profissionais reais.
 
-**Acesso rápido:** [Artigo acadêmico (PDF)](docs/TCC_WorkSense_2026.pdf) · [Guia geral de reprodução](Reproducao/Etapa00/00_Guia_Geral.md) · [Vídeos demonstrativos](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)
+**Acesso rápido:** [Guia geral de reprodução](Reproducao/Etapa00/00_Guia_Geral.md) · [Vídeos demonstrativos](https://github.com/tainacbueno/WorkSense/releases/tag/videos-reproducao)
 
 ## Sumário
 
